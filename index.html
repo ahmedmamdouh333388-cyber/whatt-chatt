@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>whatt chatt | تواصل مع أصدقائك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status"></div>
+
+  <section id="loginView" class="login-view">
+    <div class="login-card">
+      <div class="brand-mark"><i>W</i></div>
+      <p class="eyebrow">تواصل بلا حدود</p>
+      <h1>whatt chatt</h1>
+      <p class="muted">مساحتك الخاصة للمحادثات والمكالمات مع أصدقائك.</p>
+      <button id="googleLogin" class="google-btn" type="button">
+        <span class="google-g">G</span> المتابعة باستخدام Google
+      </button>
+      <p id="loginError" class="error-text"></p>
+      <small>بتسجيل الدخول، يمكنك إنشاء يوزر وإضافة أصدقائك.</small>
+    </div>
+  </section>
+
+  <section id="usernameView" class="login-view hidden">
+    <div class="login-card username-card">
+      <div class="brand-mark"><i>W</i></div>
+      <h2>اختار اليوزر بتاعك</h2>
+      <p class="muted">هيظهر لأصدقائك لما يبحثوا عنك في whatt chatt.</p>
+      <div class="username-field">
+        <span>@</span>
+        <input id="usernameInput" maxlength="20" placeholder="مثال: ahmed2009" autocomplete="username">
+      </div>
+      <p class="hint">من 3 إلى 20 حرفًا: حروف إنجليزية أو أرقام أو _ فقط.</p>
+      <button id="saveUsername" class="primary-btn" type="button">تأكيد اليوزر</button>
+      <p id="usernameError" class="error-text"></p>
+    </div>
+  </section>
+
+  <main id="appView" class="app-view hidden">
+    <aside class="sidebar">
+      <header class="side-header">
+        <div class="brand-inline">
+          <div class="mini-logo">W</div>
+          <div><b>whatt chatt</b><small>مساحتك للتواصل</small></div>
+        </div>
+        <div class="header-actions">
+          <button id="notifyBtn" class="icon-btn" type="button" title="تفعيل الإشعارات">♧</button>
+          <button id="signOutBtn" class="icon-btn" type="button" title="تسجيل الخروج">↪</button>
+        </div>
+      </header>
+
+      <section class="my-profile">
+        <div id="myAvatar" class="avatar">W</div>
+        <div class="profile-copy"><b id="myName">مستخدم</b><small id="myHandle">@user</small></div>
+        <span class="online-dot"></span>
+      </section>
+
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="friendSearch" placeholder="ابحث في أصدقائك...">
+      </div>
+
+      <div class="side-tabs">
+        <button class="tab active" data-tab="friends" type="button">المحادثات</button>
+        <button class="tab" data-tab="requests" type="button">الطلبات <span id="requestCount" class="count">0</span></button>
+      </div>
+
+      <div id="friendsList" class="people-list">
+        <div class="empty-state">لسه مفيش محادثات.<br>ضيف صديق وابدأ الكلام.</div>
+      </div>
+      <div id="requestsList" class="people-list hidden"></div>
+
+      <button id="addFriendOpen" class="add-friend-btn" type="button"><span>＋</span> إضافة صديق</button>
+      <div id="adminBadge" class="admin-badge hidden">✦ حساب المطور</div>
+    </aside>
+
+    <section class="chat-area">
+      <div id="welcomePanel" class="welcome-panel">
+        <div class="welcome-art">
+          <div class="bubble-icon">✉</div>
+          <span class="spark s1">✦</span>
+          <span class="spark s2">✧</span>
+        </div>
+        <h2>أهلًا بك في whatt chatt</h2>
+        <p>كل محادثاتك في مكان واحد. اختار صديق من القائمة أو أضف صديق جديد عشان تبدأ محادثة خاصة.</p>
+        <button id="welcomeAdd" class="primary-btn" type="button">＋ إضافة صديق</button>
+      </div>
+
+      <div id="chatPanel" class="chat-panel hidden">
+        <header class="chat-header">
+          <button id="backToList" class="back-btn" type="button" aria-label="العودة للقائمة">‹</button>
+          <div class="chat-person">
+            <div id="chatAvatar" class="avatar">ص</div>
+            <div><b id="chatName">الصديق</b><small id="chatHandle">@friend</small></div>
+          </div>
+          <div class="call-actions">
+            <button id="voiceCall" class="call-btn" type="button" title="مكالمة صوتية">☎</button>
+            <button id="videoCall" class="call-btn" type="button" title="مكالمة فيديو">▣</button>
+          </div>
+        </header>
+
+        <div id="messages" class="messages">
+          <div class="empty-state">ابدأ المحادثة برسالة لطيفة 👋</div>
+        </div>
+
+        <div class="composer">
+          <label class="attach-btn" title="إرسال صورة أو ملف">＋
+            <input id="fileInput" type="file" hidden accept="image/*,video/*,.pdf,.doc,.docx,.txt">
+          </label>
+          <textarea id="messageInput" rows="1" placeholder="اكتب رسالتك هنا..."></textarea>
+          <button id="sendMessage" class="send-btn" type="button" title="إرسال">➤</button>
+        </div>
+        <div class="composer-note">المحادثة خاصة بينك وبين صديقك في whatt chatt بعد قبول طلب الإضافة.</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="addFriendModal" class="modal hidden">
+    <div class="modal-card">
+      <button class="modal-close" data-close="addFriendModal" type="button">×</button>
+      <div class="modal-icon">＋</div>
+      <h3>إضافة صديق</h3>
+      <p class="muted">اكتب اليوزر الخاص بالشخص الذي تريد إضافته.</p>
+      <div class="username-field">
+        <span>@</span>
+        <input id="friendUsername" placeholder="username" maxlength="20">
+      </div>
+      <button id="sendRequest" class="primary-btn" type="button">إرسال طلب الإضافة</button>
+      <p id="friendError" class="error-text"></p>
+    </div>
+  </div>
+
+  <div id="incomingCallModal" class="modal hidden">
+    <div class="modal-card call-modal">
+      <div class="call-pulse">☎</div>
+      <h3 id="incomingCallTitle">مكالمة واردة</h3>
+      <p id="incomingCallFrom" class="muted"></p>
+      <div class="modal-actions">
+        <button id="acceptCall" class="accept-btn" type="button">رد</button>
+        <button id="rejectCall" class="reject-btn" type="button">رفض</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="activeCall" class="active-call hidden">
+    <div class="call-top">
+      <span id="callStatus">جاري الاتصال...</span>
+      <button id="endCall" class="end-call" type="button">إنهاء المكالمة</button>
+    </div>
+    <div class="video-stage">
+      <video id="remoteVideo" autoplay playsinline></video>
+      <video id="localVideo" autoplay muted playsinline></video>
+      <div id="callAudioAvatar" class="call-audio-avatar">W</div>
+    </div>
+  </div>
+
+  <audio id="remoteAudio" autoplay></audio>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
