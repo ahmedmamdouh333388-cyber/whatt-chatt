@@ -1,0 +1,1611 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#075e54">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(self), microphone=(self), geolocation=()">
+<title>whatt chatt .com</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+<link rel="apple-touch-icon" href="logo.jpg">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{--bg:#06110e;--panel:#0d1a16;--panel2:#13231e;--line:#1d352d;--text:#e9edef;--muted:#8ba39b;--wa-green:#17c98e;--wa-teal:#005c4b;--wa-dark-teal:#075e54;--tg-blue:#2aabee;--green:#25d366;--danger:#f15c6d;--amber:#f59e0b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:radial-gradient(circle at 22% 0%,rgba(23,201,142,.26) 0,transparent 42%),radial-gradient(circle at 85% 92%,rgba(7,94,84,.28) 0,transparent 45%),#06110e;color:var(--text);font-family:Cairo,Arial,sans-serif;min-height:100vh;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+button,div,span,p,b,small,label,header,aside,section,main,time{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+textarea,input,[contenteditable="true"]{user-select:text;-webkit-user-select:text;-webkit-touch-callout:default}
+button{cursor:pointer;border:0}.hidden{display:none!important}
+
+/* Static verified badges (360 spin removed as requested) */
+.role-badge{position:relative;display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;flex-shrink:0;vertical-align:middle;background-repeat:no-repeat;background-position:center;background-size:contain;transform:none!important;animation:none!important}
+.role-badge.mini-badge{width:15px;height:15px}
+.role-badge.dev-badge{filter:drop-shadow(0 1px 4px rgba(255,59,78,.5));background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path fill='%23ff3b4e' d='M 45.41 10.85 Q 50.00 6.00 54.59 10.85 Q 59.19 15.71 65.59 13.80 Q 72.00 11.89 73.55 18.40 Q 75.10 24.90 81.60 26.45 Q 88.11 28.00 86.20 34.41 Q 84.29 40.81 89.15 45.41 Q 94.00 50.00 89.15 54.59 Q 84.29 59.19 86.20 65.59 Q 88.11 72.00 81.60 73.55 Q 75.10 75.10 73.55 81.60 Q 72.00 88.11 65.59 86.20 Q 59.19 84.29 54.59 89.15 Q 50.00 94.00 45.41 89.15 Q 40.81 84.29 34.41 86.20 Q 28.00 88.11 26.45 81.60 Q 24.90 75.10 18.40 73.55 Q 11.89 72.00 13.80 65.59 Q 15.71 59.19 10.85 54.59 Q 6.00 50.00 10.85 45.41 Q 15.71 40.81 13.80 34.41 Q 11.89 28.00 18.40 26.45 Q 24.90 24.90 26.45 18.40 Q 28.00 11.89 34.41 13.80 Q 40.81 15.71 45.41 10.85 Z'/><path d='M31 52 L44 65 L71 36' fill='none' stroke='%23ffffff' stroke-width='10.5' stroke-linecap='round' stroke-linejoin='round'/></svg>")}
+.role-badge.lead-badge{filter:drop-shadow(0 1px 4px rgba(56,189,248,.55));background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path fill='%230ea5e9' d='M 45.41 10.85 Q 50.00 6.00 54.59 10.85 Q 59.19 15.71 65.59 13.80 Q 72.00 11.89 73.55 18.40 Q 75.10 24.90 81.60 26.45 Q 88.11 28.00 86.20 34.41 Q 84.29 40.81 89.15 45.41 Q 94.00 50.00 89.15 54.59 Q 84.29 59.19 86.20 65.59 Q 88.11 72.00 81.60 73.55 Q 75.10 75.10 73.55 81.60 Q 72.00 88.11 65.59 86.20 Q 59.19 84.29 54.59 89.15 Q 50.00 94.00 45.41 89.15 Q 40.81 84.29 34.41 86.20 Q 28.00 88.11 26.45 81.60 Q 24.90 75.10 18.40 73.55 Q 11.89 72.00 13.80 65.59 Q 15.71 59.19 10.85 54.59 Q 6.00 50.00 10.85 45.41 Q 15.71 40.81 13.80 34.41 Q 11.89 28.00 18.40 26.45 Q 24.90 24.90 26.45 18.40 Q 28.00 11.89 34.41 13.80 Q 40.81 15.71 45.41 10.85 Z'/><path d='M31 52 L44 65 L71 36' fill='none' stroke='%23ffffff' stroke-width='10.5' stroke-linecap='round' stroke-linejoin='round'/></svg>")}
+.role-badge.mod-badge{filter:drop-shadow(0 1px 4px rgba(34,197,94,.48));background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path fill='%2322c55e' d='M 45.41 10.85 Q 50.00 6.00 54.59 10.85 Q 59.19 15.71 65.59 13.80 Q 72.00 11.89 73.55 18.40 Q 75.10 24.90 81.60 26.45 Q 88.11 28.00 86.20 34.41 Q 84.29 40.81 89.15 45.41 Q 94.00 50.00 89.15 54.59 Q 84.29 59.19 86.20 65.59 Q 88.11 72.00 81.60 73.55 Q 75.10 75.10 73.55 81.60 Q 72.00 88.11 65.59 86.20 Q 59.19 84.29 54.59 89.15 Q 50.00 94.00 45.41 89.15 Q 40.81 84.29 34.41 86.20 Q 28.00 88.11 26.45 81.60 Q 24.90 75.10 18.40 73.55 Q 11.89 72.00 13.80 65.59 Q 15.71 59.19 10.85 54.59 Q 6.00 50.00 10.85 45.41 Q 15.71 40.81 13.80 34.41 Q 11.89 28.00 18.40 26.45 Q 24.90 24.90 26.45 18.40 Q 28.00 11.89 34.41 13.80 Q 40.81 15.71 45.41 10.85 Z'/><path d='M31 52 L44 65 L71 36' fill='none' stroke='%23ffffff' stroke-width='10.5' stroke-linecap='round' stroke-linejoin='round'/></svg>")}
+.role-badge.verified-badge{filter:drop-shadow(0 1px 4px rgba(23,201,142,.45));background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path fill='%2317c98e' d='M 45.41 10.85 Q 50.00 6.00 54.59 10.85 Q 59.19 15.71 65.59 13.80 Q 72.00 11.89 73.55 18.40 Q 75.10 24.90 81.60 26.45 Q 88.11 28.00 86.20 34.41 Q 84.29 40.81 89.15 45.41 Q 94.00 50.00 89.15 54.59 Q 84.29 59.19 86.20 65.59 Q 88.11 72.00 81.60 73.55 Q 75.10 75.10 73.55 81.60 Q 72.00 88.11 65.59 86.20 Q 59.19 84.29 54.59 89.15 Q 50.00 94.00 45.41 89.15 Q 40.81 84.29 34.41 86.20 Q 28.00 88.11 26.45 81.60 Q 24.90 75.10 18.40 73.55 Q 11.89 72.00 13.80 65.59 Q 15.71 59.19 10.85 54.59 Q 6.00 50.00 10.85 45.41 Q 15.71 40.81 13.80 34.41 Q 11.89 28.00 18.40 26.45 Q 24.90 24.90 26.45 18.40 Q 28.00 11.89 34.41 13.80 Q 40.81 15.71 45.41 10.85 Z'/><path d='M31 52 L44 65 L71 36' fill='none' stroke='%23ffffff' stroke-width='10.5' stroke-linecap='round' stroke-linejoin='round'/></svg>")}
+.name-with-badge{display:inline-flex;align-items:center;gap:5px;max-width:100%}.msg-sender-row{display:flex;align-items:center;gap:5px;margin-bottom:4px}.msg-sender-name{font-size:11px;font-weight:800;color:#53bdeb}
+.modern-btn{position:relative;overflow:hidden;transition:transform .14s cubic-bezier(.22,1,.36,1),box-shadow .2s,background .2s,border-color .2s,filter .2s}.modern-btn:hover{filter:brightness(1.08)}.modern-btn:active{transform:scale(.95)!important;filter:brightness(.94)}
+.glass-card{border:1px solid rgba(23,201,142,.25);background:linear-gradient(155deg,rgba(15,31,26,.95),rgba(9,19,16,.97));backdrop-filter:blur(16px);box-shadow:0 24px 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.07)}
+.glass-panel{background:linear-gradient(180deg,rgba(11,26,22,.94) 0,rgba(10,18,16,.96) 100%);backdrop-filter:blur(14px);border:1px solid var(--line)}
+.login-view{min-height:100vh;display:grid;place-items:center;padding:22px}.login-card{width:min(440px,100%);padding:40px 32px;text-align:center;border-radius:26px}.brand-mark{width:76px;height:76px;margin:0 auto 15px;border-radius:22px;background:linear-gradient(135deg,var(--wa-green),var(--wa-dark-teal));display:grid;place-items:center;box-shadow:0 12px 32px rgba(23,201,142,.32)}.eyebrow{color:var(--wa-green);font-size:12px;letter-spacing:1.5px;margin:0;font-weight:800}.login-card h1{font-size:34px;margin:4px 0 6px}.login-card h2{margin:10px 0}.muted,.login-card small{color:var(--muted)}.login-card small{display:block;margin-top:18px;font-size:11px}
+.google-btn,.primary-btn{width:100%;height:50px;border-radius:14px;font-weight:800;margin-top:18px;background:linear-gradient(115deg,var(--wa-green),#10a372);color:#041b15;box-shadow:0 10px 24px rgba(23,201,142,.24)}.google-btn{background:#f7f9fc;color:#172338;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 10px 24px rgba(0,0,0,.25)}.google-g{font:bold 21px Arial;color:#4285f4}.error-text{color:#ff8294;font-size:12px;min-height:18px;margin-top:8px}
+.username-field{display:flex;align-items:center;gap:9px;padding:0 15px;height:50px;border:1px solid var(--line);border-radius:13px;background:#081310;margin-top:14px}.username-field.compact-field{margin-top:6px;height:44px}.username-field span{color:var(--wa-green);font-weight:900}.username-field input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--text);text-align:right;font-size:14px}.flex-1{flex:1}.hint{font-size:11px;color:var(--muted);text-align:right;margin:8px 0 0}
+.app-view{height:100vh;min-height:580px;display:grid;grid-template-columns:360px 1fr;max-width:1520px;margin:auto;padding:14px;gap:14px}.sidebar,.chat-area{border-radius:22px;overflow:hidden;min-height:0}.sidebar{display:flex;flex-direction:column;position:relative}
+.side-header{height:66px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;background:#111715;border-bottom:1px solid rgba(255,255,255,.06);flex-shrink:0}.brand-inline{display:flex;align-items:center;gap:10px}.brand-wordmark{display:flex;flex-direction:column;line-height:1.02;font-weight:800;font-size:18px;color:#19c389;letter-spacing:-.3px;text-align:left;direction:ltr}.brand-bubble-svg{width:34px;height:32px;flex-shrink:0;display:block}.header-actions{display:flex;align-items:center;gap:14px}.top-outline-btn{width:38px;height:38px;border-radius:11px;background:0 0;color:#6c7d78;display:grid;place-items:center;padding:0}.top-outline-btn svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.top-outline-btn:hover,.top-outline-btn.notify-active{color:#19c389}.top-outline-btn:hover{background:rgba(25,195,137,.08)}
+.my-profile{display:flex;align-items:center;justify-content:flex-start;gap:14px;padding:16px 18px;cursor:pointer;border-radius:18px;margin:14px 14px 4px;background:linear-gradient(145deg,rgba(24,38,34,.82),rgba(17,28,25,.88));border:1px solid rgba(255,255,255,.11);transition:background .18s,border-color .18s}.my-profile:hover{border-color:rgba(25,195,137,.4);background:linear-gradient(145deg,rgba(28,46,41,.9),rgba(19,32,28,.95))}.avatar-ring-wrap{position:relative;width:56px;height:56px;border-radius:50%;padding:3px;border:2px solid #19c389;box-shadow:0 0 14px rgba(25,195,137,.22);flex-shrink:0;display:grid;place-items:center}.avatar-ring-wrap .avatar{width:100%;height:100%}.avatar-status-dot{position:absolute;bottom:1px;left:1px;width:12px;height:12px;border-radius:50%;background:#19c389;border:2px solid #121f1c;box-shadow:0 0 8px rgba(25,195,137,.85)}.avatar-status-dot.is-hidden-status{background:#6c7d78;box-shadow:none}
+.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#007a63,#00a884);color:#fff;font-weight:900;flex-shrink:0;overflow:hidden;position:relative}.avatar.group-avatar{background:linear-gradient(135deg,#1f5e78,#2980b9);font-size:16px;font-weight:800}.avatar img{width:100%;height:100%;object-fit:cover;display:block}.large-avatar{width:84px;height:84px;font-size:28px;margin:0 auto 10px}
+.profile-copy{flex:1;min-width:0;text-align:right}.profile-copy b{display:block;font-size:16px;font-weight:800;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.profile-copy small{display:block;color:#95a8a2;font-size:13px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr;text-align:right}
+.search-box{margin:10px 14px;background:var(--panel2);border:1px solid rgba(255,255,255,.05);border-radius:12px;height:40px;display:flex;align-items:center;padding:0 12px;gap:9px;color:var(--muted)}.search-box input{border:0;outline:0;background:none;color:var(--text);width:100%;font-size:12.5px}
+.side-tabs{display:flex;padding:0 16px;border-bottom:1px solid var(--line);gap:22px}.tab{background:none;color:var(--muted);padding:10px 2px;font-size:12.5px;font-weight:700;border-bottom:2.5px solid transparent}.tab.active{color:var(--wa-green);border-color:var(--wa-green)}.count{display:inline-grid;place-items:center;min-width:18px;height:18px;border-radius:10px;background:rgba(23,201,142,.2);color:var(--wa-green);font-size:10px}
+.people-list{overflow:auto;flex:1;padding:8px 8px 86px}.person-row{display:flex;align-items:center;gap:10px;padding:10px 11px;border-radius:14px;cursor:pointer;position:relative;transition:background .16s,transform .14s;-webkit-touch-callout:none}.person-row:hover{background:var(--panel2)}.person-row:active{transform:scale(.98)}.person-row.selected{background:#193029}
+.row-presence-dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}.row-presence-dot.online{background:var(--green)}.row-presence-dot.hidden-online{background:var(--amber);box-shadow:0 0 8px rgba(245,158,11,.7)}.row-presence-dot.offline{background:#5d6f88}.txt-online{color:var(--green);font-weight:700}.txt-hidden-online{color:var(--amber);font-weight:800}.txt-offline{color:var(--muted)}
+.group-tag{font-size:9.5px;padding:1px 6px;border-radius:6px;background:rgba(83,189,235,.16);color:#53bdeb;font-weight:800}.unread-msg-badge{min-width:21px;height:21px;padding:0 6px;border-radius:999px;background:var(--wa-green);color:#052119;font-size:11px;font-weight:900;display:inline-grid;place-items:center;flex-shrink:0}
+.person-row .person-info{min-width:0;flex:1}.person-info b,.person-info small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.person-info b{font-size:13.5px}.person-info small{font-size:10.5px;color:var(--muted)}.empty-state{text-align:center;color:var(--muted);font-size:12px;line-height:2;padding:35px 15px}.admin-badge{text-align:center;padding:6px;color:#f3c96b;font-size:10px;background:#44371a44}
+.fab-container{position:absolute;bottom:18px;left:18px;z-index:14;width:54px;height:54px}.fab-main-btn{position:relative;width:54px;height:54px;border-radius:18px;background:linear-gradient(135deg,#25d366,#12a168);color:#061310;display:grid;place-items:center;box-shadow:0 12px 28px rgba(23,201,142,.38)}.fab-menu{position:absolute;bottom:calc(100% + 12px);left:0;display:flex;flex-direction:column;gap:8px;min-width:188px;padding:8px;border-radius:16px;background:linear-gradient(160deg,rgba(17,34,29,.98),rgba(10,20,17,.99));border:1px solid rgba(37,211,102,.32);box-shadow:0 14px 34px rgba(0,0,0,.55);z-index:20}.fab-menu-item{width:100%;padding:10px 13px;border-radius:11px;background:rgba(255,255,255,.04);color:var(--text);font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:flex-start;gap:9px;text-align:right}.fab-menu-item:hover{background:rgba(37,211,102,.16);color:#5ef29c}.fab-item-icon{width:24px;height:24px;border-radius:8px;background:rgba(37,211,102,.18);color:#25d366;display:grid;place-items:center;font-size:13px;font-weight:900;flex-shrink:0}
+.chat-area{position:relative;display:flex;flex-direction:column;background:#091411}.welcome-panel{margin:auto;text-align:center;max-width:440px;padding:25px}.welcome-panel h2{font-size:23px;margin:10px 0}.welcome-panel p{color:var(--muted);font-size:13px;line-height:2}.welcome-art{width:140px;height:140px;border-radius:42px;background:linear-gradient(145deg,rgba(23,201,142,.22),rgba(7,94,84,.25));display:grid;place-items:center;margin:0 auto 22px;position:relative}.bubble-icon{font-size:60px;color:var(--wa-green)}.spark{position:absolute;color:var(--wa-green);font-size:24px}.s1{top:4px;right:4px}.s2{bottom:6px;left:6px}.welcome-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}.welcome-btns .primary-btn,.welcome-btns .secondary-btn{width:auto;padding:0 22px;height:46px;margin-top:0;display:inline-flex;align-items:center;justify-content:center}
+
+/* WhatsApp-style Chat Header */
+.chat-panel{display:flex;flex-direction:column;height:100%;min-height:0;position:relative}
+.chat-header{height:64px;flex-shrink:0;padding:0 12px;display:flex;align-items:center;justify-content:space-between;background:#111b18;border-bottom:1px solid rgba(255,255,255,.07);position:relative;z-index:12}
+.chat-person{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
+.chat-person-meta{min-width:0;display:flex;flex-direction:column;justify-content:center}
+.chat-name-row{display:inline-flex;align-items:center;gap:6px;max-width:100%}
+.chat-person b{font-size:15px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat-sub-row{display:flex;align-items:center;gap:6px;margin-top:1px}
+.chat-person small{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.presence-pill{font-size:10px;font-weight:700;padding:1px 7px;border-radius:999px;line-height:1.4}
+.presence-pill.online{background:rgba(37,211,102,.16);color:#5df293}.presence-pill.hidden-online{background:rgba(245,158,11,.16);color:#fcd34d;border:1px solid rgba(245,158,11,.35)}.presence-pill.offline{background:rgba(134,150,160,.14);color:var(--muted)}.presence-pill.group-pill{background:rgba(83,189,235,.16);color:#53bdeb}
+.call-actions{display:flex;align-items:center;gap:4px}
+.wa-hdr-btn{width:40px;height:40px;border-radius:50%;background:transparent;color:#e9edef;display:grid;place-items:center;padding:0}
+.wa-hdr-btn:hover{background:rgba(255,255,255,.08)}
+.wa-hdr-btn svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* WhatsApp Selection Action Bar */
+.selection-action-bar{position:absolute;inset:0;z-index:25;background:#111b18;display:flex;align-items:center;justify-content:space-between;padding:0 10px;border-bottom:1px solid rgba(23,201,142,.25)}
+.sel-left{display:flex;align-items:center;gap:12px}.sel-count{font-size:16px;font-weight:800;color:#fff;min-width:20px;text-align:center}
+.sel-right{display:flex;align-items:center;gap:2px;position:relative}
+.sel-more-menu{position:fixed;top:62px;left:14px;z-index:9999;min-width:210px;background:#182420;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:6px 0;box-shadow:0 14px 36px rgba(0,0,0,.65);text-align:right}
+.sel-more-item{width:100%;padding:11px 16px;background:transparent;color:#e9edef;font-size:13.5px;font-weight:700;display:flex;align-items:center;justify-content:space-between;text-align:right}
+.sel-more-item:hover{background:rgba(255,255,255,.07)}
+.sel-more-item.danger{color:#ff7b8b}
+
+/* Pinned Message Banner */
+.pinned-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(17,33,28,.96);border-bottom:1px solid rgba(23,201,142,.28);cursor:pointer;z-index:10;flex-shrink:0}
+.pinned-banner-right{display:flex;align-items:center;gap:9px;min-width:0;flex:1}
+.pinned-pin-ico{color:var(--wa-green);font-size:14px;flex-shrink:0}
+.pinned-banner-text{min-width:0;flex:1}.pinned-banner-text b{display:block;font-size:11px;color:var(--wa-green)}.pinned-banner-text p{margin:0;font-size:12.5px;color:#e9edef;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pinned-unpin-btn{background:transparent;color:var(--muted);font-size:16px;padding:4px 6px;border-radius:8px}.pinned-unpin-btn:hover{color:#ff8294;background:rgba(255,255,255,.06)}
+
+/* Messages Area */
+.messages{flex:1;overflow:auto;padding:16px 18px;display:flex;flex-direction:column;gap:10px;background-color:#091411;background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 0);background-size:22px 22px;position:relative}
+.message{position:relative;max-width:min(76%,520px);padding:9px 13px 7px;border-radius:12px;background:var(--panel2);align-self:flex-start;overflow-wrap:anywhere;box-shadow:0 2px 6px rgba(0,0,0,.22);transition:background .15s,box-shadow .15s}
+.message.mine{align-self:flex-end;background:var(--wa-teal)}
+.message.selected-msg{background:rgba(23,201,142,.28)!important;box-shadow:0 0 0 2px rgba(23,201,142,.7)}
+.message p{margin:0;font-size:13.5px;line-height:1.78;white-space:pre-wrap}
+.edited-tag{font-size:10px;opacity:.75;font-style:italic}.deleted-text{color:#ffb4c0!important;font-style:italic}
+.fwd-label{font-size:10.5px;color:#a7d8c9;font-style:italic;margin-bottom:3px;display:flex;align-items:center;gap:4px}
+.reply-quote-box{border-right:3px solid var(--wa-green);background:rgba(0,0,0,.22);border-radius:8px;padding:5px 9px;margin-bottom:6px;cursor:pointer}
+.reply-quote-box b{display:block;font-size:11px;color:#5ef29c}.reply-quote-box span{display:block;font-size:11.5px;color:#d6e5e0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pinned-tag-inline{font-size:10px;color:#fcd34d;margin-left:4px}
+.msg-meta{display:flex;align-items:center;justify-content:flex-start;gap:5px;margin-top:4px}.message time{font-size:9.5px;color:#b5c6d8}.read-receipt{font-size:11px;font-weight:900;letter-spacing:-1px}.read-receipt.sent{color:#a4b7cc}.read-receipt.seen{color:#53bdeb}.message a{color:#80e8e0}.message img{max-width:235px;max-height:220px;border-radius:10px;display:block}.msg-video{max-width:255px;max-height:220px;border-radius:10px;display:block;background:#000}.msg-audio{width:225px;max-width:100%;height:38px;display:block}
+
+/* WhatsApp Reactions Below Message */
+.msg-reactions-row{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.msg-react-pill{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:999px;background:rgba(14,26,22,.88);border:1px solid rgba(255,255,255,.14);color:#e9edef;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.28)}
+.msg-react-pill.my-react{background:rgba(23,201,142,.26);border-color:rgba(23,201,142,.72);color:#7cf7cb}
+
+/* WhatsApp Reaction Picker Popup (shown on double-tap or long-press) */
+.wa-reaction-popup{position:fixed;z-index:9998;display:flex;align-items:center;gap:4px;padding:6px 10px;border-radius:999px;background:#1a2622;border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 32px rgba(0,0,0,.65)}
+.wa-react-emoji-btn{width:34px;height:34px;border-radius:50%;background:transparent;font-size:21px;display:grid;place-items:center;padding:0;transition:transform .14s}
+.wa-react-emoji-btn:hover{transform:scale(1.24);background:rgba(255,255,255,.08)}
+.wa-react-plus-btn{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.1);color:#e9edef;font-size:18px;font-weight:800;display:grid;place-items:center;padding:0}
+.more-emoji-popover{position:fixed;z-index:10002;background:#14221d;border:1px solid rgba(23,201,142,.4);border-radius:16px;padding:8px;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;box-shadow:0 14px 34px rgba(0,0,0,.7)}
+.more-emoji-item{width:32px;height:32px;border-radius:9px;background:0 0;font-size:17px;display:grid;place-items:center}.more-emoji-item:hover{background:rgba(23,201,142,.2);transform:scale(1.1)}
+
+/* Floating Typing / Recording Bubble (Bottom Right like screenshots) */
+.floating-activity-bubble{position:absolute;bottom:90px;right:16px;z-index:16;display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:34px;padding:0 14px;border-radius:18px 18px 4px 18px;background:#1a2b25;border:1px solid rgba(23,201,142,.28);box-shadow:0 6px 18px rgba(0,0,0,.45);color:#e9edef;pointer-events:none}
+.typing-dots{display:inline-flex;align-items:center;gap:4px}
+.typing-dots span{width:6px;height:6px;border-radius:50%;background:#b8cec6;animation:waDotBounce 1.2s infinite ease-in-out}
+.typing-dots span:nth-child(2){animation-delay:.18s}.typing-dots span:nth-child(3){animation-delay:.36s}
+@keyframes waDotBounce{0%,80%,100%{transform:translateY(0);opacity:.45}40%{transform:translateY(-4px);opacity:1}}
+.floating-activity-bubble svg{width:18px;height:18px;stroke:#25d366;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Reply Preview Bar above Composer */
+.reply-preview-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:#11201b;border-top:1px solid rgba(23,201,142,.28);border-right:4px solid var(--wa-green)}
+.reply-preview-info{min-width:0;flex:1}.reply-preview-info b{display:block;font-size:11.5px;color:#5ef29c}.reply-preview-info span{display:block;font-size:12px;color:#d0e0da;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reply-preview-close{background:transparent;color:var(--muted);font-size:18px;padding:2px 6px}
+
+/* WhatsApp Composer (Camera + Attach + Mic circle, NO sticker icon) */
+.composer{display:flex;align-items:center;gap:8px;padding:8px 12px 6px;background:transparent;position:relative;z-index:12}
+.composer-pill{flex:1;min-height:46px;border-radius:24px;background:#1a2723;border:1px solid rgba(255,255,255,.07);display:flex;align-items:center;padding:0 10px 0 14px;gap:6px}
+.composer-pill textarea{flex:1;resize:none;max-height:110px;min-height:24px;padding:9px 4px;border-radius:16px;background:transparent;border:0;outline:0;color:var(--text);font-size:13.5px;line-height:1.4}
+.wa-icon-btn{width:34px;height:34px;border-radius:50%;background:transparent;color:#9eb3ac;display:grid;place-items:center;padding:0;flex-shrink:0}
+.wa-icon-btn:hover{background:rgba(255,255,255,.06);color:#e9edef}
+.wa-icon-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.wa-mic-send-btn{width:48px;height:48px;border-radius:50%;background:#25d366;color:#052116;display:grid;place-items:center;flex-shrink:0;box-shadow:0 6px 18px rgba(37,211,102,.32)}
+.wa-mic-send-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.composer-note{text-align:center;color:var(--muted);font-size:9.5px;padding:1px 10px 7px;background:transparent}
+.voice-rec-bar{flex:1;height:46px;border-radius:24px;background:#1a2723;border:1px solid rgba(241,92,109,.55);display:flex;align-items:center;gap:8px;padding:0 12px}
+.rec-dot{width:9px;height:9px;border-radius:50%;background:var(--danger);animation:pulseText 1s infinite}#recTimer{font-size:12px;font-weight:800;color:#ff9aa9;direction:ltr}.rec-label{font-size:11px;color:var(--text);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rec-cancel{width:30px;height:30px;border-radius:50%;background:#4c2231;color:#ffd6de;font-size:13px;display:grid;place-items:center}.rec-send{width:34px;height:34px;border-radius:50%;background:var(--wa-green);color:#041b15;font-size:14px;font-weight:900;display:grid;place-items:center}
+@keyframes pulseText{0%,100%{opacity:1}50%{opacity:.55}}
+
+/* Modals & Settings */
+.modal{position:fixed;inset:0;background:rgba(2,10,8,.82);backdrop-filter:blur(6px);z-index:200;display:grid;place-items:center;padding:18px;overflow-y:auto}.modal-card{width:min(460px,100%);border-radius:22px;padding:24px;position:relative;text-align:center;max-height:90dvh;overflow-y:auto}.modal-close{position:absolute;top:12px;left:14px;background:none;color:#a8bad0;font-size:26px}.modal-icon{width:54px;height:54px;border-radius:50%;background:rgba(23,201,142,.2);color:var(--wa-green);font-size:28px;display:grid;place-items:center;margin:auto}.modal-card h3{margin:10px 0 4px}.modal-card .primary-btn{margin-top:16px}
+.inline-add-row{display:flex;align-items:center;gap:8px;margin-top:6px}.inline-add-row .username-field{margin-top:0;flex:1}.chips-container{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;min-height:26px}.member-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--panel2);font-size:11.5px;color:#e9edef}.chip-rm{background:none;color:#ff8294;font-weight:900;padding:0 2px}
+.group-members-section{margin-top:14px;text-align:right}.group-members-list{display:flex;flex-direction:column;gap:7px;margin-top:8px;max-height:220px;overflow-y:auto}.group-member-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:12px;background:var(--panel2)}.group-member-row small{color:var(--muted);font-size:11px}.admin-role-tag{font-size:10px;padding:1px 7px;border-radius:999px;background:rgba(23,201,142,.22);color:#4ef2be;font-weight:800}.mini-action-btn{padding:5px 10px;border-radius:9px;background:#0d1a16;color:#53bdeb;font-size:11px;font-weight:800}
+.field-label{display:block;text-align:right;font-size:11.5px;color:var(--muted);margin-top:12px}.profile-photo-editor{margin:14px 0 8px;padding:12px;border-radius:16px;background:rgba(8,19,16,.65);border:1px solid var(--line)}.photo-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.secondary-btn{padding:8px 14px;border-radius:11px;background:var(--panel2);color:var(--wa-green);font-size:12px;font-weight:700}.ghost-danger-btn{padding:8px 12px;border-radius:11px;background:#44202d;color:#ffb4c2;font-size:12px;font-weight:700}
+
+.settings-grid-menu{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px;text-align:right}
+.settings-rect-card{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:14px 16px;border-radius:16px;background:rgba(19,35,30,.92);border:1px solid rgba(23,201,142,.22);color:var(--text);text-align:right;transition:.18s}
+.settings-rect-card:hover{border-color:rgba(23,201,142,.6);background:rgba(24,45,38,.95);transform:translateY(-1px)}
+.settings-rect-card.dev-card{border-color:rgba(42,171,238,.38);background:rgba(11,24,44,.72)}
+.settings-rect-card.danger-card{border-color:rgba(241,92,109,.35);background:rgba(68,26,38,.45)}
+.rect-left{display:flex;align-items:center;gap:12px;min-width:0}.rect-icon{width:40px;height:40px;border-radius:12px;background:rgba(23,201,142,.16);color:var(--wa-green);display:grid;place-items:center;font-size:18px;flex-shrink:0}
+.dev-card .rect-icon{background:rgba(42,171,238,.18);color:#53bdeb}.danger-card .rect-icon{background:rgba(241,92,109,.18);color:#ff8294}
+.rect-text b{display:block;font-size:13.5px;color:#fff}.rect-text small{display:block;font-size:11px;color:var(--muted);margin-top:2px}.rect-arrow{font-size:18px;color:var(--muted);font-weight:900}
+.settings-back-bar{display:flex;align-items:center;gap:8px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}.settings-back-btn{padding:5px 12px;border-radius:10px;background:var(--panel2);color:var(--wa-green);font-size:12px;font-weight:800}.settings-subpage{text-align:right}
+.settings-quick-section{margin-top:12px;padding:14px;border-radius:16px;background:rgba(8,19,16,.65);border:1px solid var(--line);text-align:right}.settings-section-title{font-size:12px;font-weight:800;color:var(--wa-green);margin-bottom:10px}.settings-tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.settings-tool-btn{padding:11px 10px;border-radius:12px;background:var(--panel2);border:1px solid rgba(255,255,255,.06);color:#e9edef;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px}
+
+/* Developer Panel + Standalone Device Ban Box */
+.dev-panel{margin-top:6px;padding:14px;border-radius:18px;background:rgba(11,24,44,.82);border:1px solid rgba(42,171,238,.35);text-align:right}.dev-actions-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.dev-verify-btn{padding:10px;border-radius:12px;background:linear-gradient(135deg,#2aabee,#39d7ce);color:#051524;font-weight:800;font-size:12px}.dev-unverify-btn{padding:10px;border-radius:12px;background:#223856;color:#d9e9ff;font-weight:700;font-size:12px}
+.dev-lead-add-btn{padding:10px;border-radius:12px;background:linear-gradient(135deg,#0ea5e9,#0284c7);color:#fff;font-weight:800;font-size:12px}.dev-lead-rem-btn{padding:10px;border-radius:12px;background:#173554;color:#bae6fd;font-weight:700;font-size:12px}
+.dev-mod-add-btn{padding:10px;border-radius:12px;background:linear-gradient(135deg,#17c98e,#0f8a6e);color:#041b15;font-weight:800;font-size:12px}.dev-mod-rem-btn{padding:10px;border-radius:12px;background:#4e2332;color:#ffd3dc;font-weight:700;font-size:12px}
+.dev-full-btn{grid-column:1 / -1;padding:10px;border-radius:12px;font-size:12px;font-weight:800}.dev-status-msg{font-size:11.5px;color:#8ee8ff;min-height:16px;margin:8px 0 0}
+
+/* Standalone Device Ban Card */
+.device-ban-box{margin-top:14px;padding:14px;border-radius:16px;background:rgba(38,11,18,.78);border:1.5px solid rgba(239,68,68,.52);text-align:right}
+.device-ban-title{font-size:13px;font-weight:900;color:#ff7b8b;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.device-ban-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.dev-ban-temp-btn{padding:10px;border-radius:12px;background:linear-gradient(135deg,#f59e0b,#b45309);color:#08110e;font-weight:900;font-size:12px}
+.dev-ban-perm-btn{padding:10px;border-radius:12px;background:linear-gradient(135deg,#dc2626,#7f1d1d);color:#fff;font-weight:900;font-size:12px}
+.dev-unban-btn{grid-column:1 / -1;padding:10px;border-radius:12px;background:#1e3a5f;color:#bae6fd;font-weight:800;font-size:12px}
+
+.verified-list-box{margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08)}.verified-list-title{font-size:11px;color:var(--muted);margin-bottom:6px}.verified-users-chips{display:flex;flex-wrap:wrap;gap:6px}.verified-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:rgba(42,171,238,.15);border:1px solid rgba(42,171,238,.35);font-size:11px;color:#dff4ff}.muted-chip{font-size:11px;color:var(--muted)}
+.all-users-list{display:flex;flex-direction:column;gap:8px;max-height:260px;overflow-y:auto;margin-top:8px}.all-user-row{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border-radius:12px;background:rgba(8,19,16,.85);border:1px solid rgba(42,171,238,.22);text-align:right}.all-user-row-top{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.all-user-row b{font-size:13px;color:#fff}.all-user-row small{font-size:11px;color:#8ee8ff;direction:ltr;text-align:right;word-break:break-all}
+.blocked-item-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-radius:12px;background:var(--panel2);margin-top:6px}.blocked-item-row b{font-size:13px;display:block}.blocked-item-row small{font-size:11px;color:var(--muted)}
+.dev-maint-box{margin-top:12px;padding:12px;border-radius:14px;background:rgba(6,15,24,.7);border:1px solid rgba(239,68,68,.28)}.maint-presets{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}.maint-preset-btn{flex:1;padding:6px 8px;border-radius:9px;background:#162436;color:#cbd5e1;font-size:11px;font-weight:700}
+.dev-maint-btn{width:100%;padding:12px 14px;border-radius:13px;background:linear-gradient(135deg,#ef4444,#b91c1c);color:#fff;font-weight:900;font-size:13px;margin-top:8px}.dev-maint-btn.is-active{background:linear-gradient(135deg,#10b981,#047857)}
+
+/* Maintenance & Banned Overlays */
+.maintenance-overlay{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at 50% 15%,rgba(23,201,142,.22),transparent 48%),linear-gradient(180deg,#030807 0,#071411 55%,#030706 100%);backdrop-filter:blur(20px);display:grid;place-items:center;padding:22px;text-align:center;overflow-y:auto}
+.maintenance-card{position:relative;width:min(460px,100%);padding:34px 26px 28px;border-radius:30px;border:1px solid rgba(23,201,142,.38);background:linear-gradient(165deg,rgba(12,28,24,.96) 0,rgba(6,15,12,.98) 100%)}
+.maint-countdown-box{margin-top:20px;padding:16px 14px;border-radius:20px;background:rgba(4,12,10,.82);border:1px solid rgba(23,201,142,.28)}.maint-countdown-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;direction:ltr}.maint-time-unit{padding:12px 8px;border-radius:14px;background:rgba(23,201,142,.12);border:1px solid rgba(23,201,142,.25)}.maint-time-unit b{display:block;font-size:28px;font-weight:900;color:#fff}.maint-time-unit small{display:block;font-size:10.5px;color:var(--muted)}
+.maint-login-btn{width:100%;margin-top:16px;height:46px;border-radius:14px;background:rgba(23,201,142,.18);border:1px solid rgba(23,201,142,.42);color:#e9edef;font-size:13px;font-weight:800}.maint-login-hint{margin-top:8px!important;font-size:11px!important;color:#799189!important}
+.banned-overlay{position:fixed;inset:0;z-index:100001;background:radial-gradient(circle at 50% 30%,rgba(239,68,68,.24),transparent 52%),#05070a;backdrop-filter:blur(22px);display:grid;place-items:center;padding:24px;text-align:center}
+.banned-card{width:min(420px,100%);padding:34px 26px;border-radius:26px;border:1px solid rgba(239,68,68,.45);background:linear-gradient(165deg,rgba(36,12,18,.96),rgba(14,7,9,.98))}.banned-card h2{color:#ff6b7c;margin:10px 0 8px;font-size:22px}.banned-card p{color:#d1b8be;font-size:13px;line-height:1.8}
+
+/* Forward Modal & Pin Duration Modal */
+.forward-user-list{display:flex;flex-direction:column;gap:8px;max-height:280px;overflow-y:auto;margin-top:12px;text-align:right}
+.forward-user-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:14px;background:var(--panel2);border:1px solid rgba(255,255,255,.06)}
+.pin-options-grid{display:flex;flex-direction:column;gap:9px;margin-top:14px}
+.pin-opt-btn{width:100%;padding:12px 14px;border-radius:13px;background:var(--panel2);border:1px solid rgba(23,201,142,.3);color:#fff;font-weight:800;font-size:13.5px}.pin-opt-btn:hover{background:rgba(23,201,142,.2)}
+
+.contact-action-btns{display:flex;flex-direction:column;gap:9px;margin-top:16px}.contact-act-btn{width:100%;padding:12px 14px;border-radius:13px;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px}
+.modal-actions{display:flex;gap:10px;margin-top:20px}.modal-actions.vertical-actions{flex-direction:column}.modal-actions button{flex:1;padding:12px;border-radius:13px;font-weight:800}.accept-btn{background:var(--wa-green);color:#041b15}.reject-btn{background:#6b263b;color:#ffe0e7}.neutral-action-btn{background:var(--panel2);color:var(--text)}
+.call-pulse{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;margin:auto;background:#1c665c;color:#8dffcf;font-size:24px;font-weight:800}.active-call{position:fixed;inset:0;z-index:3000;background:#07101d;display:flex;flex-direction:column;padding:16px}.call-top{display:flex;justify-content:space-between;align-items:center;padding:8px 5px 16px}.end-call{background:#c93650;color:#fff;border-radius:12px;padding:10px 18px;font-weight:800}.video-stage{position:relative;flex:1;display:grid;place-items:center;overflow:hidden;border-radius:20px;background:#111f32}.video-stage video{width:100%;height:100%;object-fit:contain}.video-stage #localVideo{position:absolute;right:18px;bottom:18px;width:min(25%,180px);height:150px;border:2px solid #6f91ad;border-radius:14px;background:#000}.call-audio-avatar-wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}.call-audio-avatar-img{width:118px;height:118px;border-radius:50%;object-fit:cover;border:3px solid #25d366}.call-audio-label{font-size:15px;font-weight:800;color:#e9edef}
+.toast{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:100005;background:var(--panel2);border:1px solid var(--wa-green);color:#fff;border-radius:13px;padding:11px 18px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;max-width:90vw;text-align:center}.toast.show{opacity:1}.admin-badge.hidden{display:none}
+.request-actions{display:flex;gap:6px;margin-top:7px}.request-actions button{border-radius:8px;padding:4px 10px;font-size:10px;font-weight:700}.accept-small{background:#1c775d;color:#d7fff0}.reject-small{background:#592a3a;color:#ffdce2}.back-btn{display:none;background:transparent;color:#e9edef;width:36px;height:36px;border-radius:50%;font-size:22px}
+@media(max-width:760px){.app-view{height:100dvh;min-height:0;padding:0;display:block}.sidebar{height:100%;border-radius:0;border:0}.chat-area{position:fixed;inset:0;z-index:5;border:0;border-radius:0}.chat-header{height:64px;padding:0 8px}.messages{padding:14px}.message{max-width:86%}.app-view.chat-open .sidebar{display:none}.app-view.chat-open .chat-area{display:flex}.app-view:not(.chat-open) .chat-area{display:none}.side-header{height:66px}.video-stage #localVideo{width:32%;height:120px}.back-btn{display:grid;place-items:center}}
+.group-gear-shield{position:relative}.group-gear-shield .shield-base{font-size:12px;line-height:1}.owner-role-tag{font-size:10px;padding:1px 7px;border-radius:999px;background:rgba(243,201,107,.22);color:#ffd875;font-weight:800}.leave-group-btn{padding:5px 10px;border-radius:9px;background:#5c2232;color:#ffd4de;font-size:11px;font-weight:800}.member-row-btns{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.group-owner-controls{margin-top:8px}.group-perm-box{margin-top:12px;padding:10px;border-radius:14px;background:rgba(8,19,16,.65);border:1px solid var(--line)}.perm-toggle-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.perm-choice-btn{padding:9px 10px;border-radius:11px;background:var(--panel2);color:var(--muted);font-size:11.5px;font-weight:800}.perm-choice-btn.active{background:rgba(23,201,142,.24);color:#53f0c4;border:1px solid rgba(23,201,142,.5)}.kick-member-btn{padding:5px 9px;border-radius:9px;background:#6b263b;color:#ffe0e7;font-size:11px;font-weight:800}.group-restrict-bar{padding:9px 14px;background:rgba(241,92,109,.14);border-top:1px solid rgba(241,92,109,.35);color:#ff9aa9;font-size:12px;font-weight:800;text-align:center}.composer.composer-locked{opacity:.55;pointer-events:none}.privacy-box{margin-top:12px;padding:10px 12px;border-radius:12px;background:rgba(8,19,16,.65);border:1px solid var(--line);text-align:right}.privacy-check-row{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text);cursor:pointer}.privacy-check-row input{width:16px;height:16px;accent-color:var(--wa-green)}.brand-logo-img{width:100%;height:100%;object-fit:cover;border-radius:20px;display:block}.welcome-logo-img{width:112px;height:112px;object-fit:cover;border-radius:28px;display:block}.default-brand-av{width:100%;height:100%;object-fit:cover;display:block}
+#introSplashScreen{position:fixed;inset:0;z-index:100000;background:#050d0b;display:flex;align-items:center;justify-content:center;overflow:hidden;opacity:1;transition:opacity .55s,visibility .55s}#introSplashScreen.intro-fade-out{opacity:0;visibility:hidden;pointer-events:none}#introBgVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}.intro-scrim{position:relative;z-index:2;width:100%;height:100%;background:radial-gradient(circle at 50% 45%,rgba(5,13,11,.22) 0,rgba(5,13,11,.68) 100%);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:28px 20px 44px}.intro-badge-box{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}.intro-title{margin:0;font-size:26px;font-weight:900;color:#fff}.intro-sub{margin:0;font-size:13px;font-weight:700;color:#7ee8c6}.intro-progress-wrap{width:min(240px,72vw);height:4px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;margin-top:4px}.intro-progress-bar{width:100%;height:100%;background:linear-gradient(90deg,#17c98e,#25d366);transform-origin:right center;animation:introTimerShrink 5s linear forwards}@keyframes introTimerShrink{0%{transform:scaleX(1)}100%{transform:scaleX(0)}}.intro-skip-btn{margin-top:8px;padding:6px 16px;border-radius:999px;background:rgba(13,26,22,.72);border:1px solid rgba(23,201,142,.45);color:#e9edef;font-size:12px;font-weight:800}
+
+/* WhatsApp Camera & Gallery Sheet */
+.wa-cam-overlay{position:fixed;inset:0;z-index:100020;background:#000;display:flex;flex-direction:column;color:#fff;overflow:hidden}
+.wa-cam-top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:linear-gradient(180deg,rgba(0,0,0,.72),transparent)}
+.wa-cam-btn{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:20px;display:grid;place-items:center;backdrop-filter:blur(8px)}
+.wa-cam-stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;background:#000;overflow:hidden}
+.wa-cam-stage video,.wa-cam-stage img{width:100%;height:100%;object-fit:contain;transition:transform .2s,filter .2s}
+.wa-cam-mode-badge{position:absolute;top:12px;left:50%;transform:translateX(-50%);padding:4px 12px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.16);font-size:11.5px;font-weight:800;color:#7cf7cb}
+.wa-cam-bottom{position:relative;z-index:3;background:linear-gradient(0deg,rgba(0,0,0,.92) 72%,transparent);padding:10px 12px 18px;display:flex;flex-direction:column;gap:12px}
+.wa-cam-strip{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:2px 4px;scrollbar-width:none}
+.wa-cam-strip::-webkit-scrollbar{display:none}
+.wa-cam-thumb{position:relative;width:66px;height:78px;border-radius:10px;overflow:hidden;flex-shrink:0;border:2px solid transparent;background:#16201d;display:grid;place-items:center}
+.wa-cam-thumb.selected{border-color:#25d366}
+.wa-cam-thumb img,.wa-cam-thumb video{width:100%;height:100%;object-fit:cover}
+.wa-cam-controls{display:flex;align-items:center;justify-content:space-around;padding:2px 10px}
+.wa-shutter-btn{width:74px;height:74px;border-radius:50%;background:transparent;border:4px solid #fff;display:grid;place-items:center;padding:4px}
+.wa-shutter-inner{width:100%;height:100%;border-radius:50%;background:#fff;transition:.15s}
+.wa-shutter-btn.recording .wa-shutter-inner{border-radius:14px;background:#ff3b4e;transform:scale(.68)}
+.wa-cam-tabs{display:flex;align-items:center;justify-content:center;gap:22px;font-size:13px;font-weight:800;color:#9fb3ac}
+.wa-cam-tab{background:transparent;color:#9fb3ac;padding:4px 12px;border-radius:999px}
+.wa-cam-tab.active{background:rgba(255,255,255,.16);color:#fff}
+.wa-edit-bar{display:flex;flex-direction:column;gap:10px;padding:12px 14px 18px;background:#0b1411;border-top:1px solid rgba(255,255,255,.08)}
+.wa-filter-row{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.wa-filter-chip{padding:6px 12px;border-radius:999px;background:#172520;color:#d6e5e0;font-size:11.5px;font-weight:700;flex-shrink:0}
+.wa-filter-chip.active{background:#17c98e;color:#052116}
+.wa-edit-actions{display:flex;align-items:center;gap:8px}
+.wa-caption-input{flex:1;height:44px;border-radius:22px;background:#172520;border:1px solid rgba(255,255,255,.1);color:#fff;padding:0 14px;font-size:13px;outline:none}
+.wa-send-media-btn{width:48px;height:48px;border-radius:50%;background:#25d366;color:#052116;font-size:20px;font-weight:900;display:grid;place-items:center;flex-shrink:0}
+
+</style>
+</head>
+<body>
+<div id="introSplashScreen" aria-hidden="false">
+  <video id="introBgVideo" autoplay muted playsinline loop preload="auto"><source src="intro-bg.mp4" type="video/mp4"></video>
+  <div class="intro-scrim">
+    <div class="intro-badge-box">
+      <h2 class="intro-title">whatt chatt</h2>
+      <p class="intro-sub">جاري إعداد التطبيق ...</p>
+      <div class="intro-progress-wrap"><div class="intro-progress-bar"></div></div>
+      <button id="skipIntroBtn" class="intro-skip-btn modern-btn" type="button">تخطي</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status"></div>
+
+<!-- Device Banned Screen -->
+<div id="bannedOverlay" class="banned-overlay hidden" role="alert">
+  <div class="banned-card">
+    <div style="font-size:48px;">⛔</div>
+    <h2>تم حظر هذا الجهاز</h2>
+    <p id="bannedReasonText">تم حظر جهازك من الدخول إلى <b>whatt chatt</b> بواسطة إدارة التطبيق. لا يمكنك تسجيل الدخول حتى يتم رفع الحظر أو انتهاء مدة الحظر المؤقت.</p>
+  </div>
+</div>
+
+<section id="loginView" class="login-view">
+  <div class="login-card glass-card">
+    <div class="brand-mark"><img src="logo.jpg" alt="whatt chatt logo" class="brand-logo-img"></div>
+    <p class="eyebrow">Ahmed Mamdouh</p>
+    <h1>whatt chatt</h1>
+    <p class="muted">محادثات، مجموعات، مكالمات، وإشعارات لحظية.</p>
+    <button id="googleLogin" class="google-btn modern-btn" type="button"><span class="google-g">G</span> المتابعة باستخدام Google</button>
+    <p id="loginError" class="error-text"></p>
+    <small>بتسجيل الدخول يمكنك إنشاء يوزر وإضافة أصدقائك وتكوين مجموعاتك.</small>
+  </div>
+</section>
+
+<section id="usernameView" class="login-view hidden">
+  <div class="login-card username-card glass-card">
+    <div class="brand-mark"><img src="logo.jpg" alt="whatt chatt logo" class="brand-logo-img"></div>
+    <h2>اختار اليوزر الخاص بك</h2>
+    <p class="muted">هيظهر لأصدقائك لما يبحثوا عنك في whatt chatt.</p>
+    <div class="username-field"><span>@</span><input id="usernameInput" maxlength="40" placeholder="مثال: ahmed_2026" autocomplete="off"></div>
+    <p class="hint">يقبل الحروف والأرقام والرموز</p>
+    <button id="saveUsername" class="primary-btn modern-btn" type="button">تأكيد اليوزر</button>
+    <p id="usernameError" class="error-text"></p>
+  </div>
+</section>
+
+<main id="appView" class="app-view hidden">
+  <aside class="sidebar glass-panel">
+    <header class="side-header">
+      <div class="brand-inline">
+        <svg class="brand-bubble-svg" viewBox="0 0 44 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="wcGrad1" x1="4" y1="3" x2="38" y2="33" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#22d39b"/><stop offset="100%" stop-color="#0b6e4f"/></linearGradient><linearGradient id="wcGrad2" x1="12" y1="8" x2="36" y2="31" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38efba" stop-opacity="0.9"/><stop offset="100%" stop-color="#074d37" stop-opacity="0.95"/></linearGradient></defs>
+          <path d="M9 4H35C38.3137 4 41 6.68629 41 10V25C41 28.3137 38.3137 31 35 31H18L10.5 37.5C9.8 38.1 8.7 37.6 8.7 36.7V31H9C5.68629 31 3 28.3137 3 25V10C3 6.68629 5.68629 4 9 4Z" fill="url(#wcGrad1)" stroke="#3be8b0" stroke-width="1.4"/>
+          <path d="M12 7L35 28H17L12 7Z" fill="url(#wcGrad2)" opacity="0.72"/>
+        </svg>
+        <div class="brand-wordmark"><span>whatt</span><span>chatt</span></div>
+      </div>
+      <div class="header-actions">
+        <button id="settingsOpenBtn" class="top-outline-btn modern-btn" type="button" title="الإعدادات والملف الشخصي">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+        <button id="notifyBtn" class="top-outline-btn modern-btn" type="button" title="تفعيل/إيقاف الإشعارات">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section id="profileCardTrigger" class="my-profile" title="فتح إعدادات الحساب">
+      <div class="avatar-ring-wrap"><div id="myAvatar" class="avatar">W</div><span id="myOnlineStatusDot" class="avatar-status-dot" title="متصل الآن"></span></div>
+      <div class="profile-copy">
+        <div class="name-with-badge"><b id="myName">مستخدم</b><span id="myRoleBadge" class="role-badge hidden" title=""></span></div>
+        <small id="myHandle">@user</small>
+      </div>
+    </section>
+
+    <div class="search-box"><span>⌕</span><input id="friendSearch" placeholder="ابحث في المحادثات أو المجموعات..."></div>
+    <div class="side-tabs">
+      <button class="tab active" data-tab="friends" type="button">المحادثات</button>
+      <button class="tab" data-tab="requests" type="button">طلبات الصداقه <span id="requestCount" class="count">0</span></button>
+    </div>
+    <div id="friendsList" class="people-list"><div class="empty-state">لا توجد محادثات بعد.<br>أضف صديقًا أو أنشئ مجموعة للبدء.</div></div>
+    <div id="requestsList" class="people-list hidden"></div>
+
+    <div class="fab-container" id="fabContainer">
+      <div id="fabMenu" class="fab-menu hidden" role="menu">
+        <button id="fabAddFriendBtn" class="fab-menu-item modern-btn" type="button" role="menuitem"><span class="fab-item-icon">+</span><span>إضافة صديق</span></button>
+        <button id="fabCreateGroupBtn" class="fab-menu-item modern-btn" type="button" role="menuitem"><span class="fab-item-icon">👥</span><span>إنشاء مجموعة</span></button>
+      </div>
+      <button id="fabMainBtn" class="fab-main-btn modern-btn" type="button" title="إضافة صديق أو إنشاء مجموعة" aria-label="إضافة صديق أو إنشاء مجموعة" aria-expanded="false">
+        <svg viewBox="0 0 36 36" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M6 5h24a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3H15l-6.2 5.4c-.7.6-1.8.1-1.8-.8V26H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z"/><path d="M18 11v9M13.5 15.5h9" stroke="#061310" stroke-width="2.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div id="adminBadge" class="admin-badge hidden">Developer Account</div>
+  </aside>
+
+  <section class="chat-area glass-panel">
+    <div id="welcomePanel" class="welcome-panel">
+      <div class="welcome-art"><div class="bubble-icon"><img src="logo.jpg" alt="whatt chatt" class="welcome-logo-img"></div><span class="spark s1">+</span><span class="spark s2">+</span></div>
+      <h2>أهلًا بك في whatt chatt</h2>
+      <p>كل محادثاتك ومجموعاتك ومكالماتك في مكان واحد.</p>
+      <div class="welcome-btns">
+        <button id="welcomeAdd" class="primary-btn modern-btn" type="button">+ إضافة صديق</button>
+        <button id="welcomeGroup" class="secondary-btn modern-btn" type="button">+ إنشاء مجموعة</button>
+      </div>
+    </div>
+
+    <div id="chatPanel" class="chat-panel hidden">
+      <header class="chat-header">
+        <div class="chat-person">
+          <button id="backToList" class="back-btn modern-btn" type="button" aria-label="العودة للقائمة">←</button>
+          <div id="chatAvatar" class="avatar">🔘</div>
+          <div class="chat-person-meta">
+            <div class="chat-name-row">
+              <b id="chatName">الصديق</b>
+              <span id="chatRoleBadge" class="role-badge hidden" title=""></span>
+            </div>
+            <div class="chat-sub-row">
+              <small id="chatHandle">@friend</small>
+              <span id="chatPresenceBadge" class="presence-pill offline">غير متصل</span>
+            </div>
+          </div>
+        </div>
+        <div class="call-actions">
+          <button id="groupAdminsBtn" class="wa-hdr-btn modern-btn group-gear-shield hidden" type="button" title="إدارة المجموعة والأعضاء"><span class="shield-base">إدارة</span></button>
+          <button id="videoCall" class="wa-hdr-btn modern-btn" type="button" title="مكالمة فيديو" aria-label="مكالمة فيديو">
+            <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+          </button>
+          <button id="voiceCall" class="wa-hdr-btn modern-btn" type="button" title="مكالمة صوتية" aria-label="مكالمة صوتية">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </button>
+        </div>
+
+        <!-- WhatsApp Multi-Select Top Action Bar -->
+        <div id="selectionActionBar" class="selection-action-bar hidden">
+          <div class="sel-left">
+            <button id="cancelSelectionBtn" class="wa-hdr-btn" type="button" title="إلغاء التحديد">←</button>
+            <span id="selectedCountLabel" class="sel-count">1</span>
+          </div>
+          <div class="sel-right">
+            <button id="selReplyBtn" class="wa-hdr-btn" type="button" title="رد"><svg viewBox="0 0 24 24"><polyline points="9 17 4 12 9 7"/><path d="M20 18v-2a4 4 0 0 0-4-4H4"/></svg></button>
+            <button id="selStarBtn" class="wa-hdr-btn" type="button" title="مفضلة"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></button>
+            <button id="selDeleteBtn" class="wa-hdr-btn" type="button" title="حذف"><svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg></button>
+            <button id="selForwardBtn" class="wa-hdr-btn" type="button" title="إعادة توجيه"><svg viewBox="0 0 24 24"><polyline points="15 17 20 12 15 7"/><path d="M4 18v-2a4 4 0 0 1 4-4h12"/></svg></button>
+            <button id="selMoreBtn" class="wa-hdr-btn" type="button" title="المزيد"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="19" r="1.6" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Pinned Message Banner -->
+      <div id="pinnedMessageBanner" class="pinned-banner hidden">
+        <div class="pinned-banner-right">
+          <span class="pinned-pin-ico">📌</span>
+          <div class="pinned-banner-text">
+            <b id="pinnedBannerMeta">رسالة مثبتة</b>
+            <p id="pinnedBannerText">...</p>
+          </div>
+        </div>
+        <button id="unpinMessageBtn" class="pinned-unpin-btn" type="button" title="إلغاء التثبيت">×</button>
+      </div>
+
+      <div id="messages" class="messages"><div class="empty-state">ابدأ المحادثة الآن</div></div>
+
+      <!-- Floating Typing / Recording Indicator (Bottom Right like WhatsApp screenshots) -->
+      <div id="floatingActivityBubble" class="floating-activity-bubble hidden" aria-hidden="true"></div>
+
+      <div id="directBlockRestrictionBar" class="group-restrict-bar hidden">لا يعد بإمكانك مراسله هذا الشخص مره اخري</div>
+      <div id="groupWriteRestrictionBar" class="group-restrict-bar hidden">الكتابة في هذه المجموعة متاحة للمشرفين فقط.</div>
+
+      <!-- Reply Preview Bar -->
+      <div id="replyPreviewBar" class="reply-preview-bar hidden">
+        <div class="reply-preview-info">
+          <b id="replyPreviewSender">رد على</b>
+          <span id="replyPreviewText">...</span>
+        </div>
+        <button id="cancelReplyBtn" class="reply-preview-close" type="button" title="إلغاء الرد">×</button>
+      </div>
+
+      <div class="composer">
+        <div class="composer-pill">
+          <label class="wa-icon-btn modern-btn" title="إرفاق ملف" aria-label="إرفاق ملف">
+            <svg viewBox="0 0 24 24"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+            <input id="fileInput" type="file" hidden accept="image/*,video/*,audio/*,.pdf,.doc,.docx,.txt">
+          </label>
+          <label class="wa-icon-btn modern-btn" title="الكاميرا والصور" aria-label="الكاميرا والصور">
+            <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            <input id="cameraInput" type="file" hidden accept="image/*" capture="environment">
+          </label>
+          <textarea id="messageInput" rows="1" placeholder="مراسلة"></textarea>
+        </div>
+        <div id="voiceRecordingBar" class="voice-rec-bar hidden">
+          <span class="rec-dot"></span><span id="recTimer">00:00</span><span class="rec-label">جاري تسجيل مقطع صوتي...</span>
+          <button id="cancelVoiceBtn" class="rec-cancel modern-btn" type="button" title="إلغاء">×</button>
+          <button id="sendVoiceBtn" class="rec-send modern-btn" type="button" title="إرسال التسجيل">➤</button>
+        </div>
+        <button id="voiceRecordBtn" class="wa-mic-send-btn modern-btn" type="button" title="تسجيل رسالة صوتية" aria-label="تسجيل رسالة صوتية">
+          <svg viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+        </button>
+        <button id="sendMessage" class="wa-mic-send-btn modern-btn hidden" type="button" title="إرسال" aria-label="إرسال">
+          <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </div>
+      <div class="composer-note">الوسائط محفوظة محليًا على جهازك (IndexedDB) • اضغط مرتين أو مطولًا للتفاعل • تحديد الرسالة للقائمة العلوية</div>
+    </div>
+  </section>
+</main>
+
+<!-- Selection Overflow Menu (Three Dots) -->
+<div id="selMoreMenu" class="sel-more-menu hidden">
+  <button id="selCopyBtn" class="sel-more-item" type="button"><span>نسخ</span><span>📋</span></button>
+  <button id="selPinBtn" class="sel-more-item" type="button"><span>تثبيت</span><span>📌</span></button>
+  <button id="selEditBtn" class="sel-more-item" type="button"><span>تعديل</span><span>✏️</span></button>
+  <button id="selClearChatBtn" class="sel-more-item danger" type="button"><span>حذف المحادثة</span><span>🗑️</span></button>
+</div>
+
+<!-- Pin Duration Modal -->
+<div id="pinDurationModal" class="modal hidden">
+  <div class="modal-card glass-card">
+    <button class="modal-close" data-close="pinDurationModal" type="button">×</button>
+    <h3>تثبيت الرسالة</h3>
+    <p class="muted">اختر مدة تثبيت الرسالة في أعلى المحادثة:</p>
+    <div class="pin-options-grid">
+      <button type="button" class="pin-opt-btn" data-pin-days="7">تثبيت لمدة 7 أيام</button>
+      <button type="button" class="pin-opt-btn" data-pin-days="30">تثبيت لمدة شهر (30 يوم)</button>
+      <button type="button" class="pin-opt-btn" data-pin-days="0">تثبيت دائم</button>
+    </div>
+  </div>
+</div>
+
+<!-- Forward Message Modal -->
+<div id="forwardModal" class="modal hidden">
+  <div class="modal-card glass-card">
+    <button class="modal-close" data-close="forwardModal" type="button">×</button>
+    <h3>إعادة توجيه إلى</h3>
+    <p class="muted">اختر الصديق أو المجموعة لإرسال الرسالة المحددة.</p>
+    <div id="forwardTargetsList" class="forward-user-list"></div>
+  </div>
+</div>
+
+<!-- Contact Long-Press Options Modal -->
+<div id="contactActionsModal" class="modal hidden">
+  <div class="modal-card glass-card">
+    <button class="modal-close" data-close="contactActionsModal" type="button">×</button>
+    <h3 id="contactActTitle">خيارات جهة الاتصال</h3>
+    <p id="contactActSub" class="muted">@username</p>
+    <label class="field-label" for="customContactNameInput">تغيير الاسم (يظهر لك أنت فقط)</label>
+    <div class="inline-add-row">
+      <div class="username-field compact-field flex-1"><input id="customContactNameInput" maxlength="40" placeholder="اكتب اسمًا مخصصًا..."></div>
+      <button id="saveCustomNameBtn" class="secondary-btn modern-btn" type="button">حفظ</button>
+    </div>
+    <div class="contact-action-btns">
+      <button id="blockContactBtn" class="contact-act-btn reject-btn modern-btn" type="button">حظر المستخدم</button>
+      <button id="deleteContactBtn" class="contact-act-btn ghost-danger-btn modern-btn" type="button">حذف من المحادثات</button>
+    </div>
+  </div>
+</div>
+
+<!-- Create Group Modal -->
+<div id="createGroupModal" class="modal hidden">
+  <div class="modal-card settings-card glass-card">
+    <button class="modal-close" data-close="createGroupModal" type="button">×</button>
+    <h3>إنشاء مجموعة جديدة</h3>
+    <p class="muted">اكتب اسم المجموعة وأضف الأعضاء باليوزر الخاص بهم.</p>
+    <label class="field-label" for="groupNameInput">اسم المجموعة</label>
+    <div class="username-field compact-field"><input id="groupNameInput" maxlength="50" placeholder="مثال: اكتب الاسم اللي عاوزه"></div>
+    <label class="field-label" for="groupMemberHandleInput">إضافة عضو باليوزر</label>
+    <div class="inline-add-row"><div class="username-field compact-field flex-1"><span>@</span><input id="groupMemberHandleInput" maxlength="40" placeholder="اكتب يوزر العضو..."></div><button id="addGroupMemberChipBtn" class="secondary-btn modern-btn" type="button">إضافة</button></div>
+    <div id="draftGroupMembersList" class="chips-container"><span class="muted-chip">سيتم إضافتك تلقائيًا كمنشئ للمجموعة.</span></div>
+    <button id="confirmCreateGroupBtn" class="primary-btn modern-btn" type="button">إنشاء المجموعة</button>
+    <p id="createGroupError" class="error-text"></p>
+  </div>
+</div>
+
+<!-- Group Manage Modal -->
+<div id="groupManageModal" class="modal hidden">
+  <div class="modal-card settings-card glass-card">
+    <button class="modal-close" data-close="groupManageModal" type="button">×</button>
+    <h3 id="manageGroupTitle">إدارة المجموعة</h3>
+    <p class="muted">عرض الأعضاء والمشرفين وإدارة المجموعة.</p>
+    <div id="groupOwnerControlsSection" class="group-owner-controls hidden">
+      <div class="field-label">لوجو المجموعة (لمنشئ المجموعة فقط)</div>
+      <div class="profile-photo-editor"><div id="groupLogoPreview" class="avatar large-avatar group-avatar">مجموعة</div><div class="photo-actions"><label class="secondary-btn modern-btn" for="groupLogoFileInput">إضافة / تغيير لوجو</label><input id="groupLogoFileInput" type="file" hidden accept="image/*"><button id="removeGroupLogoBtn" class="ghost-danger-btn modern-btn" type="button">إزالة اللوجو</button></div></div>
+      <div class="group-perm-box"><div class="field-label">صلاحية الكتابة داخل المجموعة</div><div class="perm-toggle-row"><button id="allowAllSendBtn" class="perm-choice-btn modern-btn active" type="button">السماح للجميع بالكتابة</button><button id="adminsOnlySendBtn" class="perm-choice-btn modern-btn" type="button">المشرفون فقط</button></div></div>
+    </div>
+    <div id="groupNameEditSection" class="group-name-edit hidden"><label class="field-label" for="manageGroupNameInput">تغيير اسم المجموعة (للمنشئ أو المشرف)</label><div class="inline-add-row"><div class="username-field compact-field flex-1"><input id="manageGroupNameInput" maxlength="50" placeholder="اسم المجموعة الجديد..."></div><button id="saveGroupNameBtn" class="secondary-btn modern-btn" type="button">حفظ الاسم</button></div></div>
+    <div id="groupAddMemberSection"><label class="field-label" for="manageAddMemberHandle">إضافة عضو جديد للمجموعة باليوزر</label><div class="inline-add-row"><div class="username-field compact-field flex-1"><span>@</span><input id="manageAddMemberHandle" maxlength="40" placeholder="يوزر العضو الجديد..."></div><button id="manageAddMemberBtn" class="secondary-btn modern-btn" type="button">إضافة عضو</button></div></div>
+    <div class="group-members-section"><div class="field-label">أعضاء المجموعة والمشرفون</div><div id="groupMembersManageList" class="group-members-list"></div></div>
+    <p id="groupManageMsg" class="dev-status-msg"></p>
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div id="settingsModal" class="modal hidden">
+  <div class="modal-card settings-card glass-card">
+    <button class="modal-close" data-close="settingsModal" type="button">×</button>
+    <h3>الإعدادات</h3>
+
+    <div id="settingsMenuView">
+      <p class="muted" style="font-size:12px;">اختر القسم الذي تريد تعديله:</p>
+      <div class="settings-grid-menu">
+        <button class="settings-rect-card modern-btn" type="button" data-open-sub="secProfile">
+          <div class="rect-left"><span class="rect-icon">👤</span><div class="rect-text"><b>الملف الشخصي والخصوصية</b><small>الصورة، الاسم، اليوزر، إخفاء متصل الآن</small></div></div>
+          <span class="rect-arrow">‹</span>
+        </button>
+
+        <button class="settings-rect-card modern-btn" type="button" data-open-sub="secBlocked">
+          <div class="rect-left"><span class="rect-icon">🚫</span><div class="rect-text"><b>الجهات المحظورة</b><small>عرض المحظورين وفك الحظر عن أي شخص</small></div></div>
+          <span class="rect-arrow">‹</span>
+        </button>
+
+        <button class="settings-rect-card modern-btn" type="button" data-open-sub="secTools">
+          <div class="rect-left"><span class="rect-icon">🔔</span><div class="rect-text"><b>الإشعارات والأدوات</b><small>التنبيهات، إضافة صديق، إنشاء مجموعة</small></div></div>
+          <span class="rect-arrow">‹</span>
+        </button>
+
+        <button id="devCardTrigger" class="settings-rect-card dev-card modern-btn hidden" type="button" data-open-sub="secDeveloper">
+          <div class="rect-left"><span class="rect-icon">🛠️</span><div class="rect-text"><b>لوحة المطور والإدارة</b><small>قائد بالنيابة، توثيق، مشرفين، حظر أجهزة، صيانة</small></div></div>
+          <span class="rect-arrow">‹</span>
+        </button>
+
+        <button id="devUsersCardTrigger" class="settings-rect-card dev-card modern-btn hidden" type="button" data-open-sub="secAllUsers">
+          <div class="rect-left"><span class="rect-icon">📋</span><div class="rect-text"><b>اليوزرات المسجلة (الإدارة)</b><small>عرض كل يوزر مع الإيميل وحظر الأجهزة</small></div></div>
+          <span class="rect-arrow">‹</span>
+        </button>
+
+        <button id="signOutBtn" class="settings-rect-card danger-card modern-btn" type="button">
+          <div class="rect-left"><span class="rect-icon">🚪</span><div class="rect-text"><b>تسجيل الخروج</b><small>الخروج من الحساب الحالي</small></div></div>
+          <span class="rect-arrow">‹</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="secProfile" class="settings-subpage hidden">
+      <div class="settings-back-bar"><button class="settings-back-btn modern-btn" type="button" data-back-settings="1">‹ رجوع للإعدادات</button><b style="font-size:13px;">الملف الشخصي والخصوصية</b></div>
+      <div class="profile-photo-editor"><div id="settingsAvatarPreview" class="avatar large-avatar">W</div><div class="photo-actions"><label class="secondary-btn modern-btn" for="avatarFileInput">تغيير صورة البروفايل</label><input id="avatarFileInput" type="file" hidden accept="image/*"><button id="removeAvatarBtn" class="ghost-danger-btn modern-btn" type="button">إزالة الصورة</button></div></div>
+      <label class="field-label" for="settingsDisplayName">الاسم الظاهر</label>
+      <div class="username-field compact-field"><input id="settingsDisplayName" maxlength="40" placeholder="اسمك الظاهر"></div>
+      <label class="field-label" for="settingsUsernameInput">اليوزر</label>
+      <div class="username-field compact-field"><span>@</span><input id="settingsUsernameInput" maxlength="40" placeholder="مثال: ahmed_king"></div>
+      <div class="privacy-box"><label class="privacy-check-row"><input id="hideOnlinePrivacyToggle" type="checkbox"><span>إخفاء حالة "متصل الآن" عن الآخرين</span></label></div>
+      <button id="saveSettingsBtn" class="primary-btn modern-btn" type="button">حفظ الإعدادات</button>
+      <p id="settingsError" class="error-text"></p>
+    </div>
+
+    <div id="secBlocked" class="settings-subpage hidden">
+      <div class="settings-back-bar"><button class="settings-back-btn modern-btn" type="button" data-back-settings="1">‹ رجوع للإعدادات</button><b style="font-size:13px;">الجهات المحظورة</b></div>
+      <div id="blockedUsersList" class="all-users-list"><div class="empty-state" style="padding:20px;">لا توجد جهات محظورة.</div></div>
+    </div>
+
+    <div id="secTools" class="settings-subpage hidden">
+      <div class="settings-back-bar"><button class="settings-back-btn modern-btn" type="button" data-back-settings="1">‹ رجوع للإعدادات</button><b style="font-size:13px;">الإشعارات والأدوات</b></div>
+      <div class="settings-quick-section">
+        <div class="settings-tools-grid">
+          <button id="settingsCreateGroupBtn" class="settings-tool-btn modern-btn" type="button">+ إنشاء مجموعة</button>
+          <button id="settingsAddFriendBtn" class="settings-tool-btn modern-btn" type="button">+ إضافة صديق</button>
+          <button id="settingsToggleNotifyBtn" class="settings-tool-btn modern-btn" type="button" style="grid-column:1/-1;">الإشعارات: مفعّلة</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="secDeveloper" class="settings-subpage hidden">
+      <div class="settings-back-bar"><button class="settings-back-btn modern-btn" type="button" data-back-settings="1">‹ رجوع للإعدادات</button><b style="font-size:13px;">لوحة المطور والإدارة</b></div>
+      <section id="developerPanel" class="dev-panel">
+        <label class="field-label" for="devTargetUsername">يوزر المستخدم</label>
+        <div class="username-field compact-field"><span>@</span><input id="devTargetUsername" maxlength="40" placeholder="اكتب يوزر الشخص هنا..."></div>
+
+        <!-- Acting Lead Controls (Developer Only) -->
+        <div id="ownerOnlyLeadRow" class="dev-actions-grid hidden">
+          <button id="devAddLeadBtn" class="dev-lead-add-btn modern-btn" type="button">إضافة قائد بالنيابة</button>
+          <button id="devRemoveLeadBtn" class="dev-lead-rem-btn modern-btn" type="button">حذف قائد بالنيابة</button>
+        </div>
+
+        <div class="dev-actions-grid">
+          <button id="devVerifyBtn" class="dev-verify-btn modern-btn" type="button">توثيق اليوزر</button>
+          <button id="devUnverifyBtn" class="dev-unverify-btn modern-btn" type="button">إلغاء التوثيق</button>
+          <button id="devAddModBtn" class="dev-mod-add-btn modern-btn" type="button">إضافة مشرف</button>
+          <button id="devRemoveModBtn" class="dev-mod-rem-btn modern-btn" type="button">إزالة مشرف</button>
+          <button id="devDeleteUserBtn" class="reject-btn modern-btn dev-full-btn" type="button">حذف اليوزر نهائيًا</button>
+        </div>
+
+        <!-- Standalone Device Ban Box (Temp auto-expire + Permanent + Unban) -->
+        <div class="device-ban-box">
+          <div class="device-ban-title">⛔ حظر الجهاز (مستقل)</div>
+          <label class="field-label" for="deviceBanMinutesInput" style="margin-top:4px;">مدة الحظر المؤقت (بالدقائق - يفك تلقائيًا)</label>
+          <div class="username-field compact-field">
+            <input id="deviceBanMinutesInput" type="number" min="1" placeholder="مثلاً: 60 أو 1440">
+          </div>
+          <div class="device-ban-grid">
+            <button id="devBanTempBtn" class="dev-ban-temp-btn modern-btn" type="button">حظر مؤقت</button>
+            <button id="devBanPermBtn" class="dev-ban-perm-btn modern-btn" type="button">حظر دائم</button>
+            <button id="devUnbanDeviceBtn" class="dev-unban-btn modern-btn" type="button">فك حظر الجهاز</button>
+          </div>
+        </div>
+
+        <p id="devStatusMsg" class="dev-status-msg"></p>
+
+        <div class="dev-maint-box">
+          <label class="field-label" for="maintMinutesInput" style="margin-top:0;">مدة الصيانة (بالدقائق)</label>
+          <div class="username-field compact-field">
+            <input id="maintMinutesInput" type="number" min="1" placeholder="مثلاً: 60 (لساعة)">
+          </div>
+          <div class="maint-presets">
+            <button type="button" class="maint-preset-btn" data-mins="30">30 دقيقة</button>
+            <button type="button" class="maint-preset-btn" data-mins="60">ساعة</button>
+            <button type="button" class="maint-preset-btn" data-mins="120">ساعتين</button>
+          </div>
+          <button id="toggleMaintenanceBtn" class="dev-maint-btn modern-btn" type="button">تأكيد وإيقاف التطبيق للصيانة</button>
+        </div>
+
+        <div class="verified-list-box"><div class="verified-list-title">القادة بالنيابة:</div><div id="actingLeadsList" class="verified-users-chips">لا يوجد قادة بالنيابة.</div></div>
+        <div class="verified-list-box"><div class="verified-list-title">الحسابات الموثّقة حاليًا:</div><div id="verifiedUsersList" class="verified-users-chips">لا يوجد حسابات موثّقة بعد.</div></div>
+        <div class="verified-list-box"><div class="verified-list-title">المشرفون الحاليون:</div><div id="moderatorsUsersList" class="verified-users-chips">لا يوجد مشرفون حاليًا.</div></div>
+      </section>
+    </div>
+
+    <div id="secAllUsers" class="settings-subpage hidden">
+      <div class="settings-back-bar"><button class="settings-back-btn modern-btn" type="button" data-back-settings="1">‹ رجوع للإعدادات</button><b style="font-size:13px;">كل اليوزرات المسجلة</b></div>
+      <div id="allRegisteredUsersList" class="all-users-list"><div class="empty-state" style="padding:20px;">جاري التحميل...</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- Edit / Delete / Add Friend / Calls Modals -->
+<div id="editMessageModal" class="modal hidden"><div class="modal-card glass-card"><button class="modal-close" data-close="editMessageModal" type="button">×</button><h3>تعديل الرسالة</h3><p class="muted">اكتب النص الجديد للرسالة.</p><div class="username-field compact-field"><input id="editMessageInput" placeholder="تعديل الرسالة..."></div><button id="confirmEditMessageBtn" class="primary-btn modern-btn" type="button">حفظ التعديل</button></div></div>
+<div id="deleteMessageModal" class="modal hidden"><div class="modal-card glass-card"><button class="modal-close" data-close="deleteMessageModal" type="button">×</button><h3>حذف الرسالة</h3><p class="muted">اختر طريقة حذف الرسائل المحددة:</p><div class="modal-actions vertical-actions"><button id="deleteForMeBtn" class="neutral-action-btn modern-btn" type="button">حذف لديّ فقط</button><button id="deleteForEveryoneBtn" class="reject-btn modern-btn" type="button">حذف لدى الجميع</button></div></div></div>
+<div id="addFriendModal" class="modal hidden"><div class="modal-card glass-card"><button class="modal-close" data-close="addFriendModal" type="button">×</button><div class="modal-icon">+</div><h3>إضافة صديق</h3><p class="muted">اكتب اليوزر الخاص بالشخص الذي تريد إضافته.</p><div class="username-field"><span>@</span><input id="friendUsername" placeholder="username" maxlength="40"></div><button id="sendRequest" class="primary-btn modern-btn" type="button">إرسال طلب الإضافة</button><p id="friendError" class="error-text"></p></div></div>
+<div id="incomingCallModal" class="modal hidden"><div class="modal-card call-modal glass-card"><div class="call-pulse">مكالمة</div><h3 id="incomingCallTitle">مكالمة واردة</h3><p id="incomingCallFrom" class="muted"></p><div class="modal-actions"><button id="acceptCall" class="accept-btn modern-btn" type="button">رد</button><button id="rejectCall" class="reject-btn modern-btn" type="button">رفض</button></div></div></div>
+<div id="activeCall" class="active-call hidden"><div class="call-top"><span id="callStatus">جاري الاتصال...</span><button id="endCall" class="end-call modern-btn" type="button">إنهاء المكالمة</button></div><div class="video-stage"><video id="remoteVideo" autoplay playsinline></video><video id="localVideo" autoplay muted playsinline></video><div id="callAudioAvatar" class="call-audio-avatar-wrap"><img id="callPeerPhoto" src="logo.jpg" alt="صورة المتصل" class="call-audio-avatar-img"><span id="callPeerNameLabel" class="call-audio-label">مكالمة صوتية</span></div></div></div>
+
+<!-- Maintenance Overlay -->
+<div id="maintenanceOverlay" class="maintenance-overlay hidden" role="alert" aria-live="assertive">
+  <div class="maintenance-card">
+    <h2>التطبيق تحت الصيانة حاليًا</h2>
+    <p>نعمل حاليًا على ترقية وتطوير خوادم <b>whatt chatt</b> لتقديم أداء أسرع وأكثر أمانًا.</p>
+    <div id="maintCountdownBox" class="maint-countdown-box hidden">
+      <div class="maint-countdown-grid">
+        <div class="maint-time-unit"><b id="maintH">00</b><small>ساعة</small></div>
+        <div class="maint-time-unit"><b id="maintM">00</b><small>دقيقة</small></div>
+        <div class="maint-time-unit"><b id="maintS">00</b><small>ثانية</small></div>
+      </div>
+    </div>
+    <button id="maintLoginBtn" class="maint-login-btn modern-btn" type="button">تسجيل الدخول</button>
+    <p class="maint-login-hint">للمطورين والقادة بالنيابة والمشرفين المصرح لهم</p>
+  </div>
+</div>
+
+
+<div id="waCameraModal" class="wa-cam-overlay hidden" role="dialog" aria-label="الكاميرا والصور">
+  <div class="wa-cam-top">
+    <button id="waCamFlashBtn" class="wa-cam-btn modern-btn" type="button" title="الفلاش">⚡</button>
+    <button id="waCamCloseBtn" class="wa-cam-btn modern-btn" type="button" title="إغلاق">✕</button>
+  </div>
+  <div class="wa-cam-stage">
+    <video id="waCamVideo" autoplay playsinline muted></video>
+    <img id="waCamPreviewImg" class="hidden" alt="معاينة الصورة">
+    <video id="waCamPreviewVideo" class="hidden" controls playsinline></video>
+    <div id="waCamModeBadge" class="wa-cam-mode-badge">كاميرا واتساب • اضغط للتصوير</div>
+  </div>
+  <div id="waCamCapturePanel" class="wa-cam-bottom">
+    <div id="waCamGalleryStrip" class="wa-cam-strip"></div>
+    <div class="wa-cam-controls">
+      <button id="waCamSwitchBtn" class="wa-cam-btn modern-btn" type="button" title="تبديل الكاميرا">🔄</button>
+      <button id="waCamShutterBtn" class="wa-shutter-btn" type="button" title="التقاط"><span class="wa-shutter-inner"></span></button>
+      <label class="wa-cam-btn modern-btn" title="اختيار من المعرض">🖼️
+        <input id="waCamGalleryInput" type="file" hidden accept="image/*,video/*" multiple>
+      </label>
+    </div>
+    <div class="wa-cam-tabs">
+      <button id="waTabVideo" class="wa-cam-tab" type="button">فيديو</button>
+      <button id="waTabPhoto" class="wa-cam-tab active" type="button">صورة</button>
+    </div>
+  </div>
+  <div id="waCamEditPanel" class="wa-edit-bar hidden">
+    <div class="wa-filter-row" id="waFilterRow">
+      <button type="button" class="wa-filter-chip active" data-filter="none">عادي</button>
+      <button type="button" class="wa-filter-chip" data-filter="contrast(1.22) saturate(1.35)">حيوي</button>
+      <button type="button" class="wa-filter-chip" data-filter="grayscale(1)">أبيض وأسود</button>
+      <button type="button" class="wa-filter-chip" data-filter="sepia(.45) contrast(1.08)">دافئ</button>
+      <button type="button" class="wa-filter-chip" data-filter="brightness(1.12) contrast(1.06)">مشرق</button>
+      <button type="button" class="wa-filter-chip" id="waRotateBtn">↻ تدوير 90°</button>
+      <button type="button" class="wa-filter-chip" id="waRetakeBtn">إعادة</button>
+    </div>
+    <div class="wa-edit-actions">
+      <input id="waCaptionInput" class="wa-caption-input" type="text" maxlength="500" placeholder="إضافة تعليق...">
+      <button id="waSendMediaBtn" class="wa-send-media-btn modern-btn" type="button" title="إرسال">➤</button>
+    </div>
+  </div>
+</div>
+
+<audio id="remoteAudio" autoplay playsinline></audio>
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+import{getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+import{getDatabase,ref,get,set,update,push,onValue,onChildAdded,onChildChanged,onChildRemoved,onDisconnect,runTransaction,remove,query,limitToLast}from"https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
+import{getStorage,ref as storageRef,uploadBytes,getDownloadURL}from"https://www.gstatic.com/firebasejs/10.8.0/firebase-storage.js";
+
+const firebaseConfig={apiKey:"AIzaSyCkR3_70VKgKIy4F4FRIhSfXm2eJ-KACm0",authDomain:"what-chatt.firebaseapp.com",databaseURL:"https://what-chatt-default-rtdb.firebaseio.com",projectId:"what-chatt",storageBucket:"what-chatt.firebasestorage.app",messagingSenderId:"530256948322",appId:"1:530256948322:web:6945d8c02a151b068a353b",measurementId:"G-33T2PW2ZL3"};
+const DEVELOPER_EMAIL="ahmedmamdouh333388@gmail.com";
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=getDatabase(app);
+const storage=getStorage(app);
+const provider=new GoogleAuthProvider();
+provider.setCustomParameters({prompt:"select_account"});
+
+const $=id=>document.getElementById(id);
+
+// Prevent accidental text selection & context menu outside inputs
+document.addEventListener("contextmenu",e=>{if(!e.target.closest("input,textarea"))e.preventDefault();});
+document.addEventListener("selectstart",e=>{if(!e.target.closest("input,textarea"))e.preventDefault();});
+
+// Device Fingerprint ID
+let deviceId=localStorage.getItem("whatt_chatt_device_id");
+if(!deviceId){deviceId="dev_"+Date.now().toString(36)+"_"+Math.random().toString(36).slice(2,12);localStorage.setItem("whatt_chatt_device_id",deviceId);}
+
+// Local IndexedDB Media Store (per-device storage for media & voice notes)
+const WC_DB_NAME="whatt_chatt_media_db",WC_STORE="media";
+function openMediaDB(){return new Promise((res,rej)=>{const req=indexedDB.open(WC_DB_NAME,1);req.onupgradeneeded=()=>req.result.createObjectStore(WC_STORE,{keyPath:"id"});req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error);});}
+async function saveLocalMedia(id,blobOrData){try{const d=await openMediaDB();const tx=d.transaction(WC_STORE,"readwrite");tx.objectStore(WC_STORE).put({id,data:blobOrData,savedAt:Date.now()});}catch{}}
+async function getLocalMediaUrl(id){try{const d=await openMediaDB();const tx=d.transaction(WC_STORE,"readonly");const item=await new Promise(r=>{const q=tx.objectStore(WC_STORE).get(id);q.onsuccess=()=>r(q.result);q.onerror=()=>r(null);});if(!item?.data)return null;if(item.data instanceof Blob)return URL.createObjectURL(item.data);return item.data;}catch{return null;}}
+
+let me=null,profile=null,isDeveloper=false,isActingLead=false,isModerator=false,selectedChat=null,activeChatId=null;
+const hasAdminPanelAccess=()=>Boolean(isDeveloper||isActingLead);
+let friendsCache={},groupsCache={},groupsDataCache={},requestCache={},usersCache={},presenceCache={},verifiedMapCache={},actingLeadsMapCache={},moderatorsMapCache={};
+let blockedUsersCache={},blockedByOtherCache={},customNamesCache={},bannedDevicesCache={};
+let maintenanceUnsub=null,actingLeadsUnsub=null,moderatorsUnsub=null,blockedUnsub=null,blockedByOtherUnsub=null,customNamesUnsub=null,bannedDevicesUnsub=null,pinnedMsgUnsub=null,clearChatCutoffUnsub=null;
+let isMaintenanceActive=false,maintEndTime=0,maintCountdownTimer=null;
+let isDeviceBanned=false,deviceBanExpiry=0;
+let unreadCounts={},notifiedMsgIds=new Set(),appBootedAt=Date.now(),draftGroupMembers=[];
+let friendUnsub=null,groupsListUnsub=null,groupDetailUnsub=null,requestUnsub=null,presenceUnsub=null,verifiedUnsub=null,typingUnsub=null,chatListeners=[],incomingCallUnsub=null,activeCallListeners=[],peerBlockUnsub=null;
+let messagesCache={},selectedMsgIds=new Set(),replyingToMsg=null,pinnedMsgData=null,clearChatCutoff=0;
+let pc=null,localStream=null,currentCall=null,pendingCall=null,handledCallSignals=new Set();
+let mediaRecorder=null,audioChunks=[],recInterval=null,recSeconds=0,isRecordingVoice=false,typingTimeout=null,lastActivityState="";
+let pendingDeleteMsg=null,pendingContactTarget=null;
+let notificationsEnabled=localStorage.getItem("whatt_chatt_notify")!=="false";
+
+const isSafeMediaUrl=u=>u&&typeof u==="string"&&/^(https?:\/\/|blob:|data:(image|audio|video)\/)/i.test(u.trim());
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove("show"),3000);}
+const show=id=>$(id)?.classList.remove("hidden");
+const hide=id=>$(id)?.classList.add("hidden");
+const directChatId=(a,b)=>[a,b].sort().join("_");
+const groupChatId=gid=>`group_${gid}`;
+const usernameKey=s=>s.trim().toLowerCase();
+const isValidHandle=s=>{const c=s.trim();return c.length>=2&&c.length<=40;};
+const isSecure=()=>location.protocol==="https:"||location.hostname==="localhost";
+const MAX_RTDB_INLINE_CHARS=45000,MAX_CHAT_FILE_BYTES=5*1024*1024,MAX_VOICE_BYTES=2*1024*1024;
+
+function getContactDisplayName(uid,userObj){if(customNamesCache[uid])return customNamesCache[uid];return userObj?.displayName||userObj?.username||"مستخدم";}
+
+function compressImageToBlob(file,maxSize=860,quality=0.76){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const sc=Math.min(1,maxSize/Math.max(i.width||1,i.height||1)),w=Math.max(1,Math.round((i.width||1)*sc)),h=Math.max(1,Math.round((i.height||1)*sc)),c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(i,0,0,w,h);c.toBlob(b=>b?res(b):rej(new Error("فشل ضغط الصورة")),"image/jpeg",quality);};i.onerror=rej;i.src=r.result;};r.onerror=rej;r.readAsDataURL(file);});}
+function compressImageToDataUrl(file,maxSize=180,quality=0.65){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const sc=Math.min(1,maxSize/Math.max(i.width||1,i.height||1)),w=Math.max(1,Math.round((i.width||1)*sc)),h=Math.max(1,Math.round((i.height||1)*sc)),c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(i,0,0,w,h);res(c.toDataURL("image/jpeg",quality));};i.onerror=rej;i.src=r.result;};r.onerror=rej;r.readAsDataURL(file);});}
+async function uploadMediaToStorageFirst(path,fileOrBlob,{allowTinyAvatarFallback=false,localMediaId=""}={}){
+  if(localMediaId)await saveLocalMedia(localMediaId,fileOrBlob);
+  let p=fileOrBlob,ct=fileOrBlob?.type||"application/octet-stream";
+  if(fileOrBlob instanceof Blob&&ct.startsWith("image/")&&ct!=="image/gif"){try{p=await compressImageToBlob(fileOrBlob,allowTinyAvatarFallback?320:820,allowTinyAvatarFallback?0.78:0.74);ct="image/jpeg";}catch{}}
+  try{const r=storageRef(storage,path);await uploadBytes(r,p,{contentType:ct});return await getDownloadURL(r);}catch(err){if(fileOrBlob instanceof Blob&&fileOrBlob.type?.startsWith("image/")){try{for(const[sz,q]of allowTinyAvatarFallback?[[160,0.62],[120,0.5]]:[[640,0.72],[480,0.62],[340,0.52]]){const t=await compressImageToDataUrl(fileOrBlob,sz,q);const limit=allowTinyAvatarFallback?MAX_RTDB_INLINE_CHARS:850000;if(t.length<=limit)return t;}}catch{}}throw new Error("تعذر رفع الملف: "+(err.code||err.message||"storage/unknown"));}
+}
+
+function getUserBadgeInfo(uid,userObj=null){
+  if(!uid)return null;
+  const em=String(userObj?.email||usersCache?.[uid]?.email||(me&&uid===me.uid?me.email:"")||"").trim().toLowerCase();
+  if(em===DEVELOPER_EMAIL||userObj?.role==="developer"||usersCache?.[uid]?.role==="developer")return{type:"dev",cls:"role-badge dev-badge",label:"مطور"};
+  if(Boolean(actingLeadsMapCache?.[uid])||userObj?.role==="actingLead"||usersCache?.[uid]?.role==="actingLead")return{type:"lead",cls:"role-badge lead-badge",label:"قائد بالنيابة"};
+  if(Boolean(moderatorsMapCache?.[uid])||userObj?.role==="moderator"||usersCache?.[uid]?.role==="moderator")return{type:"mod",cls:"role-badge mod-badge",label:"مشرف"};
+  const vv=verifiedMapCache?.[uid];
+  if(vv===true||(typeof vv==="object"&&vv!==null&&Boolean(vv.verified)))return{type:"verified",cls:"role-badge verified-badge",label:"حساب موثّق"};
+  return null;
+}
+function applyBadgeToElement(el,uid,userObj=null,extra=""){if(!el)return;const info=getUserBadgeInfo(uid,userObj);if(!info){el.className=`role-badge ${extra} hidden`.trim();el.title="";return;}el.className=`${info.cls} ${extra}`.trim();el.title=info.label;}
+function syncVerifiedBadges(){if(profile&&me)applyBadgeToElement($("myRoleBadge"),me.uid,profile);if(selectedChat?.kind==="user")applyBadgeToElement($("chatRoleBadge"),selectedChat.uid,selectedChat);else $("chatRoleBadge")?.classList.add("hidden");}
+function playNotifyBeep(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const ctx=new C(),o=ctx.createOscillator(),g=ctx.createGain();o.type="sine";o.frequency.setValueAtTime(820,ctx.currentTime);o.frequency.exponentialRampToValueAtTime(1120,ctx.currentTime+.12);g.gain.setValueAtTime(.09,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.22);o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.23);}catch{}}
+function renderGroupAvatarElement(el,g){if(!el)return;const logo=g?.photoURL||g?.logoURL||"";if(logo){el.className=el.className.replace("group-avatar","").trim();if(!el.classList.contains("avatar"))el.classList.add("avatar");el.innerHTML=`<img src="${esc(logo)}" alt="لوجو المجموعة" referrerpolicy="no-referrer">`;}else{if(!el.classList.contains("group-avatar"))el.classList.add("group-avatar");el.textContent=(g?.name||"م").slice(0,1);}}
+function renderAvatarElement(el,u,fb="W"){if(!el)return;if(u?.photoURL)el.innerHTML=`<img src="${esc(u.photoURL)}" alt="صورة الحساب" referrerpolicy="no-referrer">`;else el.innerHTML=`<img src="logo.jpg" alt="${esc(fb)}" class="default-brand-av">`;}
+
+function cleanupAllListeners(){[friendUnsub,groupsListUnsub,groupDetailUnsub,requestUnsub,presenceUnsub,verifiedUnsub,actingLeadsUnsub,moderatorsUnsub,maintenanceUnsub,blockedUnsub,blockedByOtherUnsub,customNamesUnsub,bannedDevicesUnsub,typingUnsub,incomingCallUnsub,pinnedMsgUnsub,clearChatCutoffUnsub,...chatListeners,...activeCallListeners].forEach(fn=>{try{fn?.();}catch{}});friendUnsub=groupsListUnsub=groupDetailUnsub=requestUnsub=presenceUnsub=verifiedUnsub=actingLeadsUnsub=moderatorsUnsub=maintenanceUnsub=blockedUnsub=blockedByOtherUnsub=customNamesUnsub=bannedDevicesUnsub=typingUnsub=incomingCallUnsub=pinnedMsgUnsub=clearChatCutoffUnsub=null;chatListeners=[];activeCallListeners=[];}
+function cleanupChatListeners(){if(peerBlockUnsub){try{peerBlockUnsub();}catch{}peerBlockUnsub=null;}if(typingUnsub){try{typingUnsub();}catch{}typingUnsub=null;}if(groupDetailUnsub){try{groupDetailUnsub();}catch{}groupDetailUnsub=null;}if(pinnedMsgUnsub){try{pinnedMsgUnsub();}catch{}pinnedMsgUnsub=null;}if(clearChatCutoffUnsub){try{clearChatCutoffUnsub();}catch{}clearChatCutoffUnsub=null;}chatListeners.forEach(fn=>{try{fn?.();}catch{}});chatListeners=[];messagesCache={};selectedMsgIds.clear();replyingToMsg=null;pinnedMsgData=null;clearChatCutoff=0;syncSelectionBar();syncReplyPreviewBar();syncPinnedBanner();}
+function autoResizeComposer(){const ta=$("messageInput");ta.style.height="auto";ta.style.height=Math.min(ta.scrollHeight,110)+"px";syncComposerSendMicButton();}
+function syncComposerSendMicButton(){const hasText=Boolean($("messageInput")?.value.trim());if(isRecordingVoice){hide("voiceRecordBtn");hide("sendMessage");return;}if(hasText){hide("voiceRecordBtn");show("sendMessage");}else{show("voiceRecordBtn");hide("sendMessage");}}
+
+// Device Ban listener with temporary expiry auto-unban
+onValue(ref(db,`bannedDevices/${deviceId}`),snap=>{
+  if(!snap.exists()||!snap.val()){isDeviceBanned=false;deviceBanExpiry=0;applyDeviceBanUI();return;}
+  const val=snap.val();
+  const exp=typeof val==="object"&&val.expiresAt?Number(val.expiresAt):0;
+  if(exp>0&&Date.now()>=exp){
+    remove(ref(db,`bannedDevices/${deviceId}`)).catch(()=>{});
+    isDeviceBanned=false;deviceBanExpiry=0;applyDeviceBanUI();return;
+  }
+  isDeviceBanned=true;deviceBanExpiry=exp;applyDeviceBanUI();
+});
+function applyDeviceBanUI(){
+  const overlay=$("bannedOverlay");if(!overlay)return;
+  if(isDeviceBanned&&!hasAdminPanelAccess()){
+    if($("bannedReasonText")){
+      if(deviceBanExpiry>0){
+        const remMins=Math.max(1,Math.ceil((deviceBanExpiry-Date.now())/60000));
+        $("bannedReasonText").textContent=`تم حظر جهازك مؤقتًا (المتبقي حوالي ${remMins} دقيقة) وسيتم فك الحظر تلقائيًا.`;
+      }else{
+        $("bannedReasonText").textContent="تم حظر جهازك بشكل دائم من الدخول إلى whatt chatt بواسطة الإدارة.";
+      }
+    }
+    overlay.classList.remove("hidden");
+    if(me)signOut(auth).catch(()=>{});
+  }else overlay.classList.add("hidden");
+}
+
+function showSettingsMainMenu(){show("settingsMenuView");["secProfile","secBlocked","secTools","secDeveloper","secAllUsers"].forEach(id=>hide(id));}
+document.querySelectorAll("[data-open-sub]").forEach(btn=>{btn.addEventListener("click",()=>{const target=btn.dataset.openSub;hide("settingsMenuView");["secProfile","secBlocked","secTools","secDeveloper","secAllUsers"].forEach(id=>hide(id));show(target);if(target==="secBlocked")renderBlockedUsersList();if(target==="secAllUsers")loadAllRegisteredUsers();});});
+document.querySelectorAll("[data-back-settings]").forEach(btn=>btn.addEventListener("click",showSettingsMainMenu));
+document.querySelectorAll(".maint-preset-btn").forEach(btn=>{btn.addEventListener("click",()=>{$("maintMinutesInput").value=btn.dataset.mins;});});
+
+$("googleLogin").addEventListener("click",async()=>{
+  if(isDeviceBanned&&!hasAdminPanelAccess()){applyDeviceBanUI();return;}
+  $("loginError").textContent="";
+  try{$("loginError").textContent="جاري تسجيل الدخول عبر Google...";await signInWithPopup(auth,provider);$("loginError").textContent="";}
+  catch(e){$("loginError").textContent="تعذر تسجيل الدخول: "+(e.code||e.message);}
+});
+$("signOutBtn").addEventListener("click",async()=>{if(me)await set(ref(db,`presence/${me.uid}`),{online:false,lastSeen:Date.now()}).catch(()=>{});hide("settingsModal");signOut(auth);});
+
+onAuthStateChanged(auth,async user=>{
+  cleanupAllListeners();me=user;profile=null;selectedChat=null;activeChatId=null;unreadCounts={};notifiedMsgIds.clear();handledCallSignals.clear();appBootedAt=Date.now();
+  if(!user){isDeveloper=false;isActingLead=false;isModerator=false;applyMaintenanceUI();show("loginView");hide("usernameView");hide("appView");return;}
+  const email=(user.email||"").trim().toLowerCase();
+  isDeveloper=email===DEVELOPER_EMAIL;
+  try{const [ls,ms]=await Promise.all([get(ref(db,`actingLeads/${user.uid}`)),get(ref(db,`moderators/${user.uid}`))]);isActingLead=Boolean(ls.exists()&&ls.val());isModerator=Boolean(ms.exists()&&ms.val());}catch{isActingLead=false;isModerator=false;}
+  if(isDeviceBanned&&!hasAdminPanelAccess()){applyDeviceBanUI();return;}
+  applyMaintenanceUI();
+  try{
+    const snap=await get(ref(db,`users/${user.uid}`));
+    if(snap.exists()&&snap.val().username){
+      profile=snap.val();
+      await update(ref(db,`users/${user.uid}`),{email:user.email||profile.email||"",displayName:profile.displayName||user.displayName||profile.username,photoURL:profile.photoURL!==undefined?profile.photoURL:(user.photoURL||""),deviceId}).catch(()=>{});
+      enterApp();
+    }else{hide("loginView");hide("appView");show("usernameView");}
+  }catch{toast("تعذر تحميل بيانات الحساب.");hide("loginView");hide("appView");show("usernameView");}
+});
+
+$("saveUsername").addEventListener("click",async()=>{
+  const raw=$("usernameInput").value.trim();$("usernameError").textContent="";
+  if(!isValidHandle(raw)){$("usernameError").textContent="اليوزر لازم يكون من 2 إلى 40 حرفًا.";return;}
+  const key=usernameKey(raw);
+  try{
+    const r=await runTransaction(ref(db,`usernames/${key}`),cur=>(cur===null||cur===me.uid)?me.uid:undefined);
+    if(!r.committed){$("usernameError").textContent="اليوزر ده مستخدم بالفعل، جرّب يوزر مختلف.";return;}
+    const data={uid:me.uid,email:me.email||"",username:raw,usernameKey:key,displayName:me.displayName||raw,photoURL:me.photoURL||"",deviceId,createdAt:Date.now()};
+    await set(ref(db,`users/${me.uid}`),data);profile=data;enterApp();
+  }catch(e){$("usernameError").textContent="فشل حفظ اليوزر: "+(e.code||e.message);}
+});
+
+const EXTRA_REACTION_EMOJIS=["🔥","👍","👎","👏","🙏","😍","🥰","😘","🤩","🥳","😎","😢","😡","🤯","🤔","🙄","😴","🤮","💯","🎉","✨","💖","💔","🫶","🤝","👀","🙌","🫡"];
+const WA_TOP_EMOJIS=["❤️","😂","😮","😢","🙏","👍"];
+let activeReactionPopup=null,activeMoreEmojiPop=null;
+function closeReactionPopups(){activeReactionPopup?.remove();activeReactionPopup=null;activeMoreEmojiPop?.remove();activeMoreEmojiPop=null;}
+document.addEventListener("click",e=>{if(!e.target.closest(".wa-reaction-popup,.more-emoji-popover,.sel-more-menu"))closeReactionPopups(),hide("selMoreMenu");});
+
+function openWhatsAppReactionPopup(msgId,anchorEl){
+  closeReactionPopups();
+  const pop=document.createElement("div");pop.className="wa-reaction-popup";
+  pop.innerHTML=WA_TOP_EMOJIS.map(em=>`<button type="button" class="wa-react-emoji-btn" data-emo="${esc(em)}">${esc(em)}</button>`).join("")+`<button type="button" class="wa-react-plus-btn" title="المزيد">+</button>`;
+  pop.querySelectorAll(".wa-react-emoji-btn").forEach(b=>b.addEventListener("click",ev=>{ev.stopPropagation();closeReactionPopups();toggleMessageReaction(msgId,b.dataset.emo);}));
+  pop.querySelector(".wa-react-plus-btn").addEventListener("click",ev=>{
+    ev.stopPropagation();closeReactionPopups();
+    const mp=document.createElement("div");mp.className="more-emoji-popover";
+    mp.innerHTML=EXTRA_REACTION_EMOJIS.map(em=>`<button type="button" class="more-emoji-item" data-emo="${esc(em)}">${esc(em)}</button>`).join("");
+    mp.querySelectorAll(".more-emoji-item").forEach(b=>b.addEventListener("click",ev2=>{ev2.stopPropagation();closeReactionPopups();toggleMessageReaction(msgId,b.dataset.emo);}));
+    document.body.appendChild(mp);activeMoreEmojiPop=mp;
+    const r=anchorEl.getBoundingClientRect();mp.style.left=Math.max(10,Math.min(window.innerWidth-238,r.left-60))+"px";mp.style.top=Math.max(10,r.top-170)+"px";
+  });
+  document.body.appendChild(pop);activeReactionPopup=pop;
+  const r=anchorEl.getBoundingClientRect();
+  pop.style.left=Math.max(12,Math.min(window.innerWidth-270,r.left))+"px";
+  pop.style.top=Math.max(70,r.top-56)+"px";
+}
+
+async function toggleMessageReaction(msgId,em){
+  if(!me||!activeChatId)return;
+  const ro=messagesCache[msgId]?.reactions||{};
+  const alreadySame=Boolean(ro?.[em]?.[me.uid]);
+  const updates={};
+  for(const[k,um]of Object.entries(ro||{})){if(um&&typeof um==="object"&&um[me.uid])updates[`${k}/${me.uid}`]=null;}
+  if(!alreadySame)updates[`${em}/${me.uid}`]=true;
+  if(Object.keys(updates).length)await update(ref(db,`chats/${activeChatId}/messages/${msgId}/reactions`),updates);
+}
+
+function enterApp(){
+  hide("loginView");hide("usernameView");show("appView");
+  syncNotifyButtonUI();refreshMyProfileHeader();
+  if(hasAdminPanelAccess()){show("adminBadge");show("devCardTrigger");show("devUsersCardTrigger");}
+  else{hide("adminBadge");hide("devCardTrigger");hide("devUsersCardTrigger");}
+  if(isDeveloper)show("ownerOnlyLeadRow");else hide("ownerOnlyLeadRow");
+  const presenceRef=ref(db,`presence/${me.uid}`);
+  const hideOnlinePref=Boolean(profile?.hideOnline);
+  set(presenceRef,{online:true,hidden:hideOnlinePref,lastSeen:Date.now(),username:profile.username}).catch(()=>{});
+  onDisconnect(presenceRef).set({online:false,hidden:false,lastSeen:Date.now(),username:profile.username}).catch(()=>{});
+  listenMaintenanceMode();listenVerifiedUsers();listenActingLeads();listenModeratorsList();listenBlockedAndCustom();listenBannedDevices();
+  listenPresence();listenFriends();listenGroups();listenRequests();listenIncomingCalls();
+}
+
+function refreshMyProfileHeader(){
+  if(!profile)return;
+  $("myName").textContent=profile.displayName||profile.username;
+  $("myHandle").textContent="@"+profile.username;
+  renderAvatarElement($("myAvatar"),profile,"W");
+  const dot=$("myOnlineStatusDot");
+  if(dot){const h=Boolean(profile.hideOnline);dot.classList.toggle("is-hidden-status",h);dot.title=h?"حالة الاتصال مخفية":"متصل الآن";}
+  syncVerifiedBadges();
+}
+
+const BLOCKED_MSG_TEXT="لا يعد بإمكانك مراسله هذا الشخص مره اخري";
+function isBlockedInDirectChat(){if(!selectedChat||selectedChat.kind!=="user"||!me)return false;return Boolean(blockedByOtherCache?.[selectedChat.uid]||blockedUsersCache?.[selectedChat.uid]);}
+function syncDirectBlockUI(){
+  const bar=$("directBlockRestrictionBar"),comp=document.querySelector(".composer"),inp=$("messageInput");
+  if(!bar)return;
+  if(selectedChat?.kind==="user"&&isBlockedInDirectChat()){bar.textContent=BLOCKED_MSG_TEXT;bar.classList.remove("hidden");comp?.classList.add("composer-locked");if(inp)inp.disabled=true;updateTypingActivity("");}
+  else{bar.classList.add("hidden");if(selectedChat?.kind==="user"){comp?.classList.remove("composer-locked");if(inp)inp.disabled=false;}}
+}
+function attachPeerBlockListener(peerUid){if(peerBlockUnsub){try{peerBlockUnsub();}catch{}peerBlockUnsub=null;}if(!peerUid)return;peerBlockUnsub=onValue(ref(db,`blockedUsers/${peerUid}/${me.uid}`),s=>{if(s.exists()&&s.val())blockedByOtherCache[peerUid]=true;else delete blockedByOtherCache[peerUid];syncDirectBlockUI();});}
+
+function listenBlockedAndCustom(){
+  if(blockedUnsub)try{blockedUnsub();}catch{}
+  blockedUnsub=onValue(ref(db,`blockedUsers/${me.uid}`),s=>{blockedUsersCache=s.exists()?s.val():{};renderChatSidebarList();renderBlockedUsersList();syncDirectBlockUI();});
+  if(customNamesUnsub)try{customNamesUnsub();}catch{}
+  customNamesUnsub=onValue(ref(db,`customNames/${me.uid}`),s=>{customNamesCache=s.exists()?s.val():{};renderChatSidebarList();if(selectedChat?.kind==="user")$("chatName").textContent=getContactDisplayName(selectedChat.uid,selectedChat);});
+}
+
+function listenBannedDevices(){
+  if(!hasAdminPanelAccess())return;
+  if(bannedDevicesUnsub)try{bannedDevicesUnsub();}catch{}
+  bannedDevicesUnsub=onValue(ref(db,"bannedDevices"),s=>{bannedDevicesCache=s.exists()?s.val():{};});
+}
+
+function updateMaintCountdownTick(){
+  const box=$("maintCountdownBox");
+  if(!isMaintenanceActive||!maintEndTime||maintEndTime<=Date.now()){
+    if(isMaintenanceActive&&maintEndTime&&maintEndTime<=Date.now()&&hasAdminPanelAccess())set(ref(db,"siteSettings/maintenanceMode"),false).catch(()=>{});
+    box?.classList.add("hidden");clearInterval(maintCountdownTimer);maintCountdownTimer=null;return;
+  }
+  box?.classList.remove("hidden");
+  const diff=Math.max(0,maintEndTime-Date.now());
+  const h=Math.floor(diff/3600000),m=Math.floor((diff%3600000)/60000),s=Math.floor((diff%60000)/1000);
+  if($("maintH"))$("maintH").textContent=String(h).padStart(2,"0");
+  if($("maintM"))$("maintM").textContent=String(m).padStart(2,"0");
+  if($("maintS"))$("maintS").textContent=String(s).padStart(2,"0");
+}
+function applyMaintenanceUI(){
+  const overlay=$("maintenanceOverlay"),btn=$("toggleMaintenanceBtn");
+  if(btn){btn.classList.toggle("is-active",isMaintenanceActive);btn.textContent=isMaintenanceActive?"تشغيل التطبيق (إنهاء الصيانة)":"تأكيد وإيقاف التطبيق للصيانة";}
+  if(overlay){if(isMaintenanceActive&&!(hasAdminPanelAccess()||isModerator))overlay.classList.remove("hidden");else overlay.classList.add("hidden");}
+  if(isMaintenanceActive&&maintEndTime>Date.now()){clearInterval(maintCountdownTimer);updateMaintCountdownTick();maintCountdownTimer=setInterval(updateMaintCountdownTick,1000);}
+  else{$("maintCountdownBox")?.classList.add("hidden");clearInterval(maintCountdownTimer);maintCountdownTimer=null;}
+}
+function listenMaintenanceMode(){if(maintenanceUnsub)try{maintenanceUnsub();}catch{}maintenanceUnsub=onValue(ref(db,"siteSettings"),s=>{const d=s.val()||{};isMaintenanceActive=Boolean(d.maintenanceMode);maintEndTime=Number(d.maintenanceEndTime||0);applyMaintenanceUI();},()=>{});}
+
+function listenActingLeads(){if(actingLeadsUnsub)try{actingLeadsUnsub();}catch{}actingLeadsUnsub=onValue(ref(db,"actingLeads"),s=>{actingLeadsMapCache=s.exists()?s.val():{};isActingLead=Boolean(me&&actingLeadsMapCache?.[me.uid]);if(hasAdminPanelAccess()){show("adminBadge");show("devCardTrigger");show("devUsersCardTrigger");listenBannedDevices();}applyMaintenanceUI();renderActingLeadsList();syncVerifiedBadges();renderChatSidebarList();});}
+function renderActingLeadsList(){const box=$("actingLeadsList");if(!box)return;const e=Object.entries(actingLeadsMapCache||{}).filter(([,v])=>Boolean(v));box.innerHTML=e.length?e.map(([u,i])=>`<span class="verified-chip"><span class="role-badge lead-badge mini-badge"></span>${esc(typeof i==="object"&&i.username?"@"+i.username:u.slice(0,8))}</span>`).join(""):'<span class="muted-chip">لا يوجد قادة بالنيابة.</span>';}
+function listenModeratorsList(){if(moderatorsUnsub)try{moderatorsUnsub();}catch{}moderatorsUnsub=onValue(ref(db,"moderators"),s=>{moderatorsMapCache=s.exists()?s.val():{};isModerator=Boolean(me&&moderatorsMapCache?.[me.uid]);applyMaintenanceUI();renderModeratorsAdminList();syncVerifiedBadges();renderChatSidebarList();});}
+function renderModeratorsAdminList(){const box=$("moderatorsUsersList");if(!box)return;const e=Object.entries(moderatorsMapCache||{}).filter(([,v])=>Boolean(v));box.innerHTML=e.length?e.map(([u,i])=>`<span class="verified-chip">${esc(typeof i==="object"&&i.username?"@"+i.username:u.slice(0,8))}</span>`).join(""):'<span class="muted-chip">لا يوجد مشرفون حاليًا.</span>';}
+function listenVerifiedUsers(){if(verifiedUnsub)try{verifiedUnsub();}catch{}verifiedUnsub=onValue(ref(db,"verifiedUsers"),s=>{verifiedMapCache=s.exists()?s.val():{};syncVerifiedBadges();renderChatSidebarList();renderVerifiedUsersAdminList();if(activeChatId)document.querySelectorAll(".message:not(.mine) .msg-sender-role-badge").forEach(el=>applyBadgeToElement(el,el.dataset.uid,usersCache[el.dataset.uid],"msg-sender-role-badge"));});}
+function renderVerifiedUsersAdminList(){const box=$("verifiedUsersList");if(!box)return;const e=Object.entries(verifiedMapCache||{}).filter(([,v])=>v===false?false:(typeof v==="object"&&v!==null?Boolean(v.verified):Boolean(v)));box.innerHTML=e.length?e.map(([u,i])=>`<span class="verified-chip"><span class="role-badge verified-badge mini-badge"></span>${esc(typeof i==="object"&&i.username?"@"+i.username:u.slice(0,8))}</span>`).join(""):'<span class="muted-chip">لا يوجد حسابات موثّقة بعد.</span>';}
+function listenPresence(){if(presenceUnsub)try{presenceUnsub();}catch{}presenceUnsub=onValue(ref(db,"presence"),s=>{presenceCache=s.exists()?s.val():{};renderChatSidebarList();updateActiveChatPresenceBadge();},()=>{});}
+
+function getUserPresenceStatus(uid){
+  if(!uid)return{state:"offline",label:"غير متصل",cls:"offline"};
+  if(me&&uid===me.uid)return profile?.hideOnline?{state:"hidden-online",label:"متصل (مخفي)",cls:"hidden-online"}:{state:"online",label:"متصل",cls:"online"};
+  const p=presenceCache?.[uid];
+  if(!p||!p.online)return{state:"offline",label:"غير متصل",cls:"offline"};
+  if(p.hidden){if(hasAdminPanelAccess())return{state:"hidden-online",label:"متصل (مخفي)",cls:"hidden-online"};return{state:"offline",label:"غير متصل",cls:"offline"};}
+  return{state:"online",label:"متصل",cls:"online"};
+}
+function updateActiveChatPresenceBadge(){
+  const badge=$("chatPresenceBadge");if(!badge||!selectedChat)return;
+  if(selectedChat.kind==="group"){badge.textContent=`${Object.keys(selectedChat.members||{}).length||1} أعضاء`;badge.className="presence-pill group-pill";return;}
+  const st=getUserPresenceStatus(selectedChat.uid);badge.textContent=st.label;badge.className="presence-pill "+st.cls;
+}
+
+const unreadMsgSets={},watchedUnreadChats=new Set();
+function recomputeUnreadCount(cId){unreadCounts[cId]=unreadMsgSets[cId]?unreadMsgSets[cId].size:0;}
+function isMessageTrulyUnread(m){return!(!m||!me||m.sender===me.uid||m.read===true||m.deletedForEveryone||(m.deletedFor&&m.deletedFor[me.uid]));}
+function watchChatUnreadMessages(cId,fbName){
+  if(!cId||!me||watchedUnreadChats.has(cId))return;watchedUnreadChats.add(cId);if(!unreadMsgSets[cId])unreadMsgSets[cId]=new Set();
+  const mr=query(ref(db,`chats/${cId}/messages`),limitToLast(60));
+  const sync=async(k,m,isNew=false)=>{
+    const viewing=activeChatId===cId&&!document.hidden&&document.hasFocus();
+    if(m&&m.sender!==me.uid&&!m.read&&viewing){update(ref(db,`chats/${cId}/messages/${k}`),{read:true,readAt:Date.now()}).catch(()=>{});unreadMsgSets[cId].delete(k);recomputeUnreadCount(cId);renderChatSidebarList();return;}
+    if(isMessageTrulyUnread(m))unreadMsgSets[cId].add(k);else unreadMsgSets[cId].delete(k);
+    recomputeUnreadCount(cId);renderChatSidebarList();
+    if(isNew&&m&&m.sender!==me.uid&&!m.read&&!viewing&&!notifiedMsgIds.has(k)){notifiedMsgIds.add(k);if((m.createdAt||0)>=appBootedAt-15000){const sp=await getUserProfileCached(m.sender);triggerIncomingMessageAlert(sp||{displayName:fbName||"مستخدم"},m);}}
+  };
+  chatListeners.push(onChildAdded(mr,s=>sync(s.key,s.val(),true)),onChildChanged(mr,s=>sync(s.key,s.val(),false)),onChildRemoved(mr,s=>{unreadMsgSets[cId]?.delete(s.key);recomputeUnreadCount(cId);renderChatSidebarList();}));
+}
+
+function listenFriends(){if(friendUnsub)try{friendUnsub();}catch{}friendUnsub=onValue(ref(db,`friends/${me.uid}`),async s=>{friendsCache=s.exists()?s.val():{};for(const[uid,v]of Object.entries(friendsCache)){if(v?.status==="accepted"){const p=await getUserProfileCached(uid);watchChatUnreadMessages(directChatId(me.uid,uid),getContactDisplayName(uid,p));}}await renderChatSidebarList();},()=>{});}
+function listenGroups(){if(groupsListUnsub)try{groupsListUnsub();}catch{}groupsListUnsub=onValue(ref(db,`userGroups/${me.uid}`),async s=>{groupsCache=s.exists()?s.val():{};groupsDataCache={};for(const[gid,m]of Object.entries(groupsCache)){if(!m)continue;try{const gs=await get(ref(db,`groups/${gid}`));if(gs.exists()){groupsDataCache[gid]={id:gid,...gs.val()};watchChatUnreadMessages(groupChatId(gid),gs.val().name||"مجموعة");}}catch{}}await renderChatSidebarList();});}
+async function getUserProfileCached(uid,force=false){if(!uid)return null;if(!force&&usersCache[uid])return usersCache[uid];try{const s=await get(ref(db,`users/${uid}`));if(s.exists()){usersCache[uid]=s.val();return usersCache[uid];}}catch{}return null;}
+
+function attachLongPress(el,callback){
+  let timer=null;
+  const start=e=>{if(e.type==="mousedown"&&e.button!==0)return;timer=setTimeout(()=>callback(),550);};
+  const cancel=()=>{clearTimeout(timer);timer=null;};
+  el.addEventListener("touchstart",start,{passive:true});el.addEventListener("touchend",cancel);el.addEventListener("touchmove",cancel);
+  el.addEventListener("mousedown",start);el.addEventListener("mouseup",cancel);el.addEventListener("mouseleave",cancel);
+  el.addEventListener("contextmenu",e=>{e.preventDefault();cancel();callback();});
+}
+
+function openContactActionsModal(uid,p){pendingContactTarget={uid,profile:p};$("contactActTitle").textContent=getContactDisplayName(uid,p);$("contactActSub").textContent="@"+(p.username||uid.slice(0,6));$("customContactNameInput").value=customNamesCache[uid]||"";show("contactActionsModal");}
+$("saveCustomNameBtn").onclick=async()=>{if(!pendingContactTarget||!me)return;const val=$("customContactNameInput").value.trim();const r=ref(db,`customNames/${me.uid}/${pendingContactTarget.uid}`);try{if(val)await set(r,val);else await remove(r);toast(val?"تم حفظ الاسم المخصص لك فقط.":"تمت استعادة الاسم الأصلي.");hide("contactActionsModal");}catch{toast("تعذر حفظ الاسم.");}};
+$("blockContactBtn").onclick=async()=>{if(!pendingContactTarget||!me)return;const{uid,profile:p}=pendingContactTarget;try{await set(ref(db,`blockedUsers/${me.uid}/${uid}`),{uid,username:p.username||"",displayName:p.displayName||p.username||"",blockedAt:Date.now()});if(selectedChat?.kind==="user"&&selectedChat.uid===uid){cleanupChatListeners();selectedChat=null;activeChatId=null;hide("chatPanel");show("welcomePanel");$("appView").classList.remove("chat-open");}toast(`تم حظر @${p.username||"المستخدم"}`);hide("contactActionsModal");}catch{toast("تعذر حظر المستخدم.");}};
+$("deleteContactBtn").onclick=async()=>{if(!pendingContactTarget||!me)return;const{uid,profile:p}=pendingContactTarget;try{await remove(ref(db,`friends/${me.uid}/${uid}`));if(selectedChat?.kind==="user"&&selectedChat.uid===uid){cleanupChatListeners();selectedChat=null;activeChatId=null;hide("chatPanel");show("welcomePanel");$("appView").classList.remove("chat-open");}toast(`تم حذف @${p.username||"المستخدم"} من قائمة المحادثات.`);hide("contactActionsModal");}catch{toast("تعذر حذف جهة الاتصال.");}};
+
+function renderBlockedUsersList(){
+  const box=$("blockedUsersList");if(!box)return;const entries=Object.entries(blockedUsersCache||{});
+  if(!entries.length){box.innerHTML='<div class="empty-state" style="padding:20px;">لا توجد جهات محظورة.</div>';return;}
+  box.innerHTML="";
+  entries.forEach(([uid,info])=>{const row=document.createElement("div");row.className="blocked-item-row";row.innerHTML=`<div><b>${esc(info.displayName||info.username||"مستخدم")}</b><small>@${esc(info.username||uid.slice(0,6))}</small></div><button type="button" class="secondary-btn modern-btn">فك الحظر</button>`;row.querySelector("button").onclick=async()=>{await remove(ref(db,`blockedUsers/${me.uid}/${uid}`)).catch(()=>{});toast(`تم فك الحظر عن @${info.username||"المستخدم"}`);};box.appendChild(row);});
+}
+
+async function loadAllRegisteredUsers(){
+  if(!hasAdminPanelAccess())return;
+  const box=$("allRegisteredUsersList");if(!box)return;
+  box.innerHTML='<div class="empty-state" style="padding:20px;">جاري تحميل الحسابات...</div>';
+  try{
+    const snap=await get(ref(db,"users"));
+    if(!snap.exists()){box.innerHTML='<div class="empty-state">لا توجد حسابات مسجلة.</div>';return;}
+    const users=Object.values(snap.val()||{});box.innerHTML="";
+    users.forEach(u=>{
+      const row=document.createElement("div");row.className="all-user-row";
+      const devId=u.deviceId||"";
+      const banRec=devId?bannedDevicesCache?.[devId]:null;
+      const isBan=Boolean(banRec&&(!banRec.expiresAt||Number(banRec.expiresAt)>Date.now()));
+      row.innerHTML=`<div class="all-user-row-top"><b>@${esc(u.username||"بدون_يوزر")} (${esc(u.displayName||"")})</b>${devId?`<button type="button" class="${isBan?"dev-unban-btn":"dev-ban-perm-btn"} modern-btn" style="padding:4px 8px;font-size:10px;">${isBan?"فك حظر الجهاز":"حظر الجهاز"}</button>`:""}</div><small>${esc(u.email||"بدون إيميل")}</small>`;
+      const bBtn=row.querySelector("button");
+      if(bBtn&&devId){bBtn.onclick=async()=>{if(isBan){await remove(ref(db,`bannedDevices/${devId}`));toast(`تم فك حظر جهاز @${u.username}`);}else{await set(ref(db,`bannedDevices/${devId}`),{bannedAt:Date.now(),expiresAt:0,permanent:true,username:u.username||"",email:u.email||""});toast(`تم حظر جهاز @${u.username}`);}loadAllRegisteredUsers();};}
+      box.appendChild(row);
+    });
+  }catch{box.innerHTML='<div class="empty-state">تعذر تحميل الحسابات.</div>';}
+}
+
+async function renderChatSidebarList(){
+  const list=$("friendsList");if(!list||!me)return;
+  const q=$("friendSearch").value.trim().toLowerCase(),frag=document.createDocumentFragment();let count=0;
+  for(const[gid]of Object.entries(groupsCache||{})){
+    const g=groupsDataCache[gid];if(!g)continue;const gt=g.name||"مجموعة";if(q&&!gt.toLowerCase().includes(q))continue;
+    const cId=groupChatId(gid),unread=activeChatId===cId?0:(unreadCounts[cId]||0);
+    const row=document.createElement("div");row.className="person-row"+(activeChatId===cId?" selected":"");
+    const av=document.createElement("div");av.className="avatar group-avatar";renderGroupAvatarElement(av,g);
+    const info=document.createElement("div");info.className="person-info";info.innerHTML=`<div class="name-with-badge"><b>${esc(gt)}</b><span class="group-tag">مجموعة</span></div><small>${Object.keys(g.members||{}).length||1} أعضاء</small>`;
+    row.append(av,info);if(unread>0){const b=document.createElement("span");b.className="unread-msg-badge";b.textContent=unread>99?"99+":unread;row.appendChild(b);}
+    row.addEventListener("click",()=>openGroupChat(g));frag.appendChild(row);count++;
+  }
+  const entries=Object.entries(friendsCache).filter(([uid,v])=>v?.status==="accepted"&&!blockedUsersCache[uid]);
+  for(const[uid]of entries){
+    const p=await getUserProfileCached(uid);if(!p)continue;
+    const dispName=getContactDisplayName(uid,p);
+    if(q&&!`${p.username||""} ${dispName}`.toLowerCase().includes(q))continue;
+    const cId=directChatId(me.uid,uid),unread=activeChatId===cId?0:(unreadCounts[cId]||0);
+    const st=getUserPresenceStatus(uid),badgeInfo=getUserBadgeInfo(uid,p);
+    const row=document.createElement("div");row.className="person-row"+(activeChatId===cId?" selected":"");
+    const av=document.createElement("div");av.className="avatar";renderAvatarElement(av,p,"ص");
+    const dot=document.createElement("span");dot.className="row-presence-dot "+st.cls;dot.title=st.label;
+    const info=document.createElement("div");info.className="person-info";
+    info.innerHTML=`<div class="name-with-badge"><b>${esc(dispName)}</b>${badgeInfo?`<span class="${esc(badgeInfo.cls)}" title="${esc(badgeInfo.label)}"></span>`:""}</div><small>@${esc(p.username)} • <span class="txt-${st.cls}">${st.label}</span></small>`;
+    row.append(av,dot,info);if(unread>0){const b=document.createElement("span");b.className="unread-msg-badge";b.textContent=unread>99?"99+":unread;row.appendChild(b);}
+    row.addEventListener("click",()=>openDirectChat(uid,p));
+    attachLongPress(row,()=>openContactActionsModal(uid,p));
+    frag.appendChild(row);count++;
+  }
+  list.innerHTML="";if(!count)list.innerHTML='<div class="empty-state">لا توجد محادثات بعد.<br>أضف صديقًا أو أنشئ مجموعة للبدء.</div>';else list.appendChild(frag);
+}
+$("friendSearch").addEventListener("input",renderChatSidebarList);
+
+function closeFabMenu(){$("fabMenu")?.classList.add("hidden");$("fabMainBtn")?.setAttribute("aria-expanded","false");}
+$("fabMainBtn")?.addEventListener("click",e=>{e.stopPropagation();const m=$("fabMenu");if(!m)return;const o=m.classList.contains("hidden");m.classList.toggle("hidden",!o);$("fabMainBtn")?.setAttribute("aria-expanded",o?"true":"false");});
+document.addEventListener("click",e=>{if($("fabContainer")&&!$("fabContainer").contains(e.target))closeFabMenu();});
+
+function openCreateGroupModal(){closeFabMenu();hide("settingsModal");draftGroupMembers=[];$("groupNameInput").value="";$("groupMemberHandleInput").value="";$("createGroupError").textContent="";renderDraftGroupMembers();show("createGroupModal");$("groupNameInput").focus();}
+$("fabCreateGroupBtn")?.addEventListener("click",openCreateGroupModal);$("welcomeGroup")?.addEventListener("click",openCreateGroupModal);$("settingsCreateGroupBtn")?.addEventListener("click",openCreateGroupModal);
+function renderDraftGroupMembers(){const b=$("draftGroupMembersList");if(!b)return;if(!draftGroupMembers.length){b.innerHTML='<span class="muted-chip">سيتم إضافتك تلقائيًا كمشرف مؤسس.</span>';return;}b.innerHTML=draftGroupMembers.map((m,i)=>`<span class="member-chip">@${esc(m.username)} <button type="button" class="chip-rm" data-idx="${i}">×</button></span>`).join("");b.querySelectorAll(".chip-rm").forEach(btn=>btn.onclick=()=>{draftGroupMembers.splice(Number(btn.dataset.idx),1);renderDraftGroupMembers();});}
+async function findUidByInputUsername(raw){const c=(raw||"").trim().replace(/^@+/,"");if(!c)return null;const k=usernameKey(c),s=await get(ref(db,`usernames/${k}`));if(s.exists()){const uid=s.val(),us=await get(ref(db,`users/${uid}`)),ud=us.exists()?us.val():{};return{uid,username:ud.username||c,displayName:ud.displayName||ud.username||c,key:k,deviceId:ud.deviceId||""};}for(const[uid,u]of Object.entries(usersCache))if(usernameKey(u?.username||"")===k)return{uid,username:u.username,displayName:u.displayName||u.username,key:k,deviceId:u.deviceId||""};return null;}
+
+$("addGroupMemberChipBtn").onclick=async()=>{$("createGroupError").textContent="";const f=await findUidByInputUsername($("groupMemberHandleInput").value);if(!f){$("createGroupError").textContent="لم يتم العثور على مستخدم بهذا اليوزر.";return;}if(f.uid===me.uid){$("createGroupError").textContent="أنت موجود في المجموعة بالفعل.";return;}if(draftGroupMembers.some(m=>m.uid===f.uid)){$("createGroupError").textContent="هذا العضو مضاف بالفعل.";return;}draftGroupMembers.push(f);$("groupMemberHandleInput").value="";renderDraftGroupMembers();};
+$("confirmCreateGroupBtn").onclick=async()=>{$("createGroupError").textContent="";const gName=$("groupNameInput").value.trim();if(gName.length<2){$("createGroupError").textContent="اكتب اسم مجموعة واضح (حرفين على الأقل).";return;}try{const gid=push(ref(db,"groups")).key,members={[me.uid]:true},admins={[me.uid]:true};draftGroupMembers.forEach(m=>members[m.uid]=true);const gp={name:gName,owner:me.uid,members,admins,createdAt:Date.now()},ups={[`groups/${gid}`]:gp};Object.keys(members).forEach(u=>ups[`userGroups/${u}/${gid}`]={name:gName,joinedAt:Date.now()});await update(ref(db),ups);hide("createGroupModal");toast(`تم إنشاء مجموعة "${gName}"`);groupsDataCache[gid]={id:gid,...gp};groupsCache[gid]={name:gName};openGroupChat({id:gid,...gp});}catch(e){$("createGroupError").textContent="تعذر إنشاء المجموعة: "+(e.code||e.message);}};
+
+const canSendInSelectedChat=()=>selectedChat&&me&&(selectedChat.kind!=="group"||!selectedChat.onlyAdminsCanSend||selectedChat.owner===me.uid||selectedChat.admins?.[me.uid]);
+function syncGroupWritePermissionUI(){const b=$("groupWriteRestrictionBar"),c=document.querySelector(".composer"),i=$("messageInput");if(!selectedChat||selectedChat.kind!=="group"){b?.classList.add("hidden");c?.classList.remove("composer-locked");if(i)i.disabled=false;return;}const ok=canSendInSelectedChat();b?.classList.toggle("hidden",ok);c?.classList.toggle("composer-locked",!ok);if(i)i.disabled=!ok;}
+const isGroupCreator=()=>Boolean(selectedChat?.kind==="group"&&me&&selectedChat.owner===me.uid);
+const canManageCurrentGroup=()=>Boolean(selectedChat?.kind==="group"&&me&&(selectedChat.admins?.[me.uid]||selectedChat.owner===me.uid));
+
+$("groupAdminsBtn").onclick=async()=>{if(!selectedChat||selectedChat.kind!=="group")return;$("groupManageMsg").textContent="";$("manageAddMemberHandle").value="";$("manageGroupTitle").textContent=`إدارة: ${selectedChat.name}`;$("groupOwnerControlsSection")?.classList.toggle("hidden",!isGroupCreator());$("groupNameEditSection")?.classList.toggle("hidden",!canManageCurrentGroup());if($("manageGroupNameInput"))$("manageGroupNameInput").value=selectedChat.name||"";renderGroupAvatarElement($("groupLogoPreview"),selectedChat);syncGroupPermissionButtons();$("groupAddMemberSection")?.classList.toggle("hidden",!canManageCurrentGroup());await renderGroupMembersManageList();show("groupManageModal");};
+$("groupLogoFileInput")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f||!isGroupCreator())return;if(!f.type.startsWith("image/")||f.size>5*1024*1024){$("groupManageMsg").textContent="اختر صورة أقل من 5 ميجابايت.";e.target.value="";return;}try{$("groupManageMsg").textContent="جاري رفع اللوجو...";const u=await uploadMediaToStorageFirst(`groupLogos/${selectedChat.id}/${Date.now()}_logo.jpg`,f,{allowTinyAvatarFallback:true});await update(ref(db,`groups/${selectedChat.id}`),{photoURL:u,logoURL:u});selectedChat.photoURL=selectedChat.logoURL=u;if(groupsDataCache[selectedChat.id])groupsDataCache[selectedChat.id].photoURL=groupsDataCache[selectedChat.id].logoURL=u;renderGroupAvatarElement($("groupLogoPreview"),selectedChat);renderGroupAvatarElement($("chatAvatar"),selectedChat);renderChatSidebarList();$("groupManageMsg").textContent="تم تحديث لوجو المجموعة.";}catch{$("groupManageMsg").textContent="تعذر تحديث اللوجو.";}e.target.value="";});
+$("removeGroupLogoBtn")?.addEventListener("click",async()=>{if(!isGroupCreator())return;await update(ref(db,`groups/${selectedChat.id}`),{photoURL:"",logoURL:""});selectedChat.photoURL=selectedChat.logoURL="";renderGroupAvatarElement($("groupLogoPreview"),selectedChat);renderGroupAvatarElement($("chatAvatar"),selectedChat);renderChatSidebarList();toast("تمت إزالة اللوجو");});
+function syncGroupPermissionButtons(){const oa=Boolean(selectedChat?.onlyAdminsCanSend);$("allowAllSendBtn")?.classList.toggle("active",!oa);$("adminsOnlySendBtn")?.classList.toggle("active",oa);}
+$("allowAllSendBtn")?.addEventListener("click",async()=>{if(!isGroupCreator())return;await update(ref(db,`groups/${selectedChat.id}`),{onlyAdminsCanSend:false});selectedChat.onlyAdminsCanSend=false;syncGroupPermissionButtons();syncGroupWritePermissionUI();toast("الكتابة متاحة للجميع");});
+$("adminsOnlySendBtn")?.addEventListener("click",async()=>{if(!isGroupCreator())return;await update(ref(db,`groups/${selectedChat.id}`),{onlyAdminsCanSend:true});selectedChat.onlyAdminsCanSend=true;syncGroupPermissionButtons();syncGroupWritePermissionUI();toast("الكتابة للمشرفين فقط");});
+$("saveGroupNameBtn")?.addEventListener("click",async()=>{if(!canManageCurrentGroup())return;const n=($("manageGroupNameInput")?.value||"").trim();if(n.length<2)return;await update(ref(db,`groups/${selectedChat.id}`),{name:n});selectedChat.name=n;$("chatName").textContent=n;$("manageGroupTitle").textContent=`إدارة: ${n}`;await renderChatSidebarList();toast("تم تغيير اسم المجموعة");});
+async function renderGroupMembersManageList(){const box=$("groupMembersManageList");if(!box||!selectedChat||selectedChat.kind!=="group")return;const members=Object.keys(selectedChat.members||{}),admins=selectedChat.admins||{},cr=isGroupCreator();box.innerHTML="";for(const uid of members){const u=await getUserProfileCached(uid,true)||{username:uid.slice(0,8),displayName:"مستخدم"},ow=selectedChat.owner===uid,ad=Boolean(admins[uid]||ow),sl=uid===me.uid,row=document.createElement("div");row.className="group-member-row";const info=document.createElement("div");info.innerHTML=`<b>${esc(u.displayName||u.username)}</b> <small>@${esc(u.username)}</small> ${ow?'<span class="owner-role-tag">منشئ المجموعة</span>':(ad?'<span class="admin-role-tag">مشرف</span>':"")}`;const ac=document.createElement("div");ac.className="member-row-btns";if(cr&&!ow&&!sl){const tb=document.createElement("button");tb.type="button";tb.className="mini-action-btn";tb.textContent=ad?"إزالة المشرف":"إضافة مشرف";tb.onclick=async()=>{if(ad)await remove(ref(db,`groups/${selectedChat.id}/admins/${uid}`));else await set(ref(db,`groups/${selectedChat.id}/admins/${uid}`),true);};ac.appendChild(tb);const kb=document.createElement("button");kb.type="button";kb.className="kick-member-btn";kb.textContent="إزالة";kb.onclick=async()=>{await remove(ref(db,`groups/${selectedChat.id}/members/${uid}`));await remove(ref(db,`groups/${selectedChat.id}/admins/${uid}`)).catch(()=>{});await remove(ref(db,`userGroups/${uid}/${selectedChat.id}`)).catch(()=>{});await renderGroupMembersManageList();};ac.appendChild(kb);}if(sl){const lb=document.createElement("button");lb.type="button";lb.className="leave-group-btn";lb.textContent="خروج";lb.onclick=async()=>{const g=selectedChat.id;await remove(ref(db,`groups/${g}/members/${me.uid}`));await remove(ref(db,`userGroups/${me.uid}/${g}`));delete groupsCache[g];delete groupsDataCache[g];hide("groupManageModal");cleanupChatListeners();selectedChat=null;activeChatId=null;hide("chatPanel");show("welcomePanel");$("appView").classList.remove("chat-open");await renderChatSidebarList();};ac.appendChild(lb);}row.append(info,ac);box.appendChild(row);}}
+$("manageAddMemberBtn").onclick=async()=>{if(!selectedChat||selectedChat.kind!=="group")return;const f=await findUidByInputUsername($("manageAddMemberHandle").value);if(!f){$("groupManageMsg").textContent="غير موجود.";return;}await update(ref(db),{[`groups/${selectedChat.id}/members/${f.uid}`]:true,[`userGroups/${f.uid}/${selectedChat.id}`]:{name:selectedChat.name,joinedAt:Date.now()}});$("manageAddMemberHandle").value="";toast(`تمت إضافة @${f.username}`);};
+
+function listenRequests(){if(requestUnsub)try{requestUnsub();}catch{}requestUnsub=onValue(ref(db,`friendRequests/${me.uid}`),async s=>{requestCache=s.exists()?s.val():{};const l=$("requestsList"),inc=Object.entries(requestCache).filter(([,r])=>r?.status==="pending");$("requestCount").textContent=inc.length;l.innerHTML="";for(const[fUid]of inc){const p=await getUserProfileCached(fUid,true);if(!p)continue;const row=document.createElement("div");row.className="person-row";const av=document.createElement("div");av.className="avatar";renderAvatarElement(av,p,"ص");const info=document.createElement("div");info.className="person-info";info.innerHTML=`<b>${esc(p.displayName||p.username)}</b><small>@${esc(p.username)}</small><div class="request-actions"><button class="accept-small modern-btn" type="button">قبول</button><button class="reject-small modern-btn" type="button">رفض</button></div>`;info.querySelector(".accept-small").onclick=()=>acceptRequest(fUid);info.querySelector(".reject-small").onclick=()=>remove(ref(db,`friendRequests/${me.uid}/${fUid}`));row.append(av,info);l.appendChild(row);}if(!inc.length)l.innerHTML='<div class="empty-state">لا توجد طلبات إضافة جديدة.</div>';},()=>{});}
+function openAddFriendModal(){closeFabMenu();hide("settingsModal");$("friendError").textContent="";$("friendUsername").value="";show("addFriendModal");$("friendUsername").focus();}
+$("fabAddFriendBtn")?.addEventListener("click",openAddFriendModal);$("welcomeAdd").onclick=openAddFriendModal;$("settingsAddFriendBtn")?.addEventListener("click",openAddFriendModal);
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>hide(b.dataset.close));
+async function sendFriendRequest(){const raw=$("friendUsername").value.trim();$("friendError").textContent="";if(!isValidHandle(raw)){$("friendError").textContent="اكتب يوزر صحيح.";return;}const k=usernameKey(raw),s=await get(ref(db,`usernames/${k}`));if(!s.exists()){$("friendError").textContent="اليوزر غير موجود.";return;}const tUid=s.val();if(tUid===me.uid){$("friendError").textContent="مينفعش تضيف نفسك.";return;}await set(ref(db,`friendRequests/${tUid}/${me.uid}`),{from:me.uid,to:tUid,status:"pending",createdAt:Date.now()});toast("تم إرسال طلب الإضافة.");hide("addFriendModal");$("friendUsername").value="";}
+$("sendRequest").addEventListener("click",sendFriendRequest);$("friendUsername").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();sendFriendRequest();}});
+async function acceptRequest(fUid){await update(ref(db),{[`friends/${me.uid}/${fUid}`]:{status:"accepted",since:Date.now()},[`friends/${fUid}/${me.uid}`]:{status:"accepted",since:Date.now()},[`friendRequests/${me.uid}/${fUid}`]:null,[`friendRequests/${fUid}/${me.uid}`]:null});toast("تمت إضافة الصديق.");renderChatSidebarList();}
+document.querySelectorAll(".tab").forEach(tab=>tab.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===tab));$("friendsList").classList.toggle("hidden",tab.dataset.tab!=="friends");$("requestsList").classList.toggle("hidden",tab.dataset.tab!=="requests");}));
+
+function openSettingsModal(){if(!profile)return;$("settingsError").textContent="";$("devStatusMsg").textContent="";$("settingsDisplayName").value=profile.displayName||"";$("settingsUsernameInput").value=profile.username||"";if($("hideOnlinePrivacyToggle"))$("hideOnlinePrivacyToggle").checked=Boolean(profile.hideOnline);renderAvatarElement($("settingsAvatarPreview"),profile,"W");syncNotifyButtonUI();showSettingsMainMenu();show("settingsModal");}
+$("settingsOpenBtn").onclick=openSettingsModal;$("profileCardTrigger").onclick=openSettingsModal;
+$("avatarFileInput").addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f||!me)return;try{$("settingsError").textContent="جاري رفع الصورة...";const u=await uploadMediaToStorageFirst(`avatars/${me.uid}/${Date.now()}_av.jpg`,f,{allowTinyAvatarFallback:true});profile={...profile,photoURL:u};await update(ref(db,`users/${me.uid}`),{photoURL:u});usersCache[me.uid]=profile;renderAvatarElement($("settingsAvatarPreview"),profile,"W");refreshMyProfileHeader();$("settingsError").textContent="";toast("تم تحديث الصورة.");}catch{$("settingsError").textContent="تعذر تحديث الصورة.";}e.target.value="";});
+$("removeAvatarBtn").onclick=async()=>{profile={...profile,photoURL:""};await update(ref(db,`users/${me.uid}`),{photoURL:""});renderAvatarElement($("settingsAvatarPreview"),profile,"W");refreshMyProfileHeader();toast("تمت إزالة الصورة.");};
+$("saveSettingsBtn").onclick=async()=>{
+  const nd=$("settingsDisplayName").value.trim(),nu=$("settingsUsernameInput").value.trim(),ho=Boolean($("hideOnlinePrivacyToggle")?.checked);$("settingsError").textContent="";
+  if(!isValidHandle(nu)){$("settingsError").textContent="اليوزر لازم يكون من 2 إلى 40 حرفًا.";return;}
+  const nk=usernameKey(nu),ok=profile.usernameKey||usernameKey(profile.username||"");
+  try{
+    if(nk!==ok){const tx=await runTransaction(ref(db,`usernames/${nk}`),c=>(c===null||c===me.uid)?me.uid:undefined);if(!tx.committed){$("settingsError").textContent="اليوزر الجديد محجوز.";return;}if(ok)await remove(ref(db,`usernames/${ok}`)).catch(()=>{});}
+    const upd={...profile,displayName:nd||nu,username:nu,usernameKey:nk,hideOnline:ho};
+    await update(ref(db,`users/${me.uid}`),{displayName:upd.displayName,username:upd.username,usernameKey:upd.usernameKey,hideOnline:upd.hideOnline});
+    set(ref(db,`presence/${me.uid}`),{online:true,hidden:ho,lastSeen:Date.now(),username:upd.username}).catch(()=>{});
+    profile=upd;usersCache[me.uid]=upd;refreshMyProfileHeader();renderChatSidebarList();hide("settingsModal");toast("تم حفظ الإعدادات.");
+  }catch{$("settingsError").textContent="فشل حفظ الإعدادات.";}
+};
+
+// Developer & Acting Lead Controls
+$("devAddLeadBtn").onclick=async()=>{if(!isDeveloper)return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f){$("devStatusMsg").textContent="غير موجود.";return;}await update(ref(db),{[`actingLeads/${f.uid}`]:{uid:f.uid,username:f.username,addedBy:me.email,addedAt:Date.now()},[`users/${f.uid}/role`]:"actingLead"});$("devStatusMsg").textContent=`تم تعيين @${f.username} قائدًا بالنيابة`;toast("تمت إضافة قائد بالنيابة");};
+$("devRemoveLeadBtn").onclick=async()=>{if(!isDeveloper)return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f){$("devStatusMsg").textContent="غير موجود.";return;}await update(ref(db),{[`actingLeads/${f.uid}`]:null,[`users/${f.uid}/role`]:"user"});$("devStatusMsg").textContent=`تمت إزالة القائد بالنيابة @${f.username}`;toast("تمت إزالة القائد بالنيابة");};
+$("devVerifyBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f){$("devStatusMsg").textContent="غير موجود.";return;}await set(ref(db,`verifiedUsers/${f.uid}`),{verified:true,username:f.username,verifiedBy:me.email,verifiedAt:Date.now()});$("devStatusMsg").textContent=`تم توثيق @${f.username}`;toast("تم التوثيق");};
+$("devUnverifyBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f){$("devStatusMsg").textContent="غير موجود.";return;}await remove(ref(db,`verifiedUsers/${f.uid}`));$("devStatusMsg").textContent=`تم إلغاء توثيق @${f.username}`;toast("تم إلغاء التوثيق");};
+$("devAddModBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f){$("devStatusMsg").textContent="غير موجود.";return;}await update(ref(db),{[`moderators/${f.uid}`]:{uid:f.uid,username:f.username,addedAt:Date.now()},[`users/${f.uid}/role`]:"moderator"});$("devStatusMsg").textContent=`تمت إضافة @${f.username} كمشرف`;toast("تمت إضافة المشرف");};
+$("devRemoveModBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f){$("devStatusMsg").textContent="غير موجود.";return;}await update(ref(db),{[`moderators/${f.uid}`]:null,[`users/${f.uid}/role`]:"user"});$("devStatusMsg").textContent=`تمت إزالة الإشراف عن @${f.username}`;toast("تمت الإزالة");};
+
+$("devBanTempBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f||!f.deviceId){$("devStatusMsg").textContent="لم يتم العثور على معرف الجهاز.";return;}const mins=Number($("deviceBanMinutesInput").value||0);if(mins<=0){$("devStatusMsg").textContent="اكتب مدة الحظر المؤقت بالدقائق.";return;}const expiresAt=Date.now()+mins*60000;await set(ref(db,`bannedDevices/${f.deviceId}`),{bannedAt:Date.now(),expiresAt,permanent:false,username:f.username});$("devStatusMsg").textContent=`تم حظر جهاز @${f.username} لمدة ${mins} دقيقة.`;toast("تم الحظر المؤقت");};
+$("devBanPermBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f||!f.deviceId){$("devStatusMsg").textContent="لم يتم العثور على معرف الجهاز.";return;}await set(ref(db,`bannedDevices/${f.deviceId}`),{bannedAt:Date.now(),expiresAt:0,permanent:true,username:f.username});$("devStatusMsg").textContent=`تم حظر جهاز @${f.username} دائمًا.`;toast("تم الحظر الدائم");};
+$("devUnbanDeviceBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f||!f.deviceId){$("devStatusMsg").textContent="لم يتم العثور على معرف الجهاز.";return;}await remove(ref(db,`bannedDevices/${f.deviceId}`));$("devStatusMsg").textContent=`تم فك حظر جهاز @${f.username}.`;toast("تم فك الحظر");};
+
+$("toggleMaintenanceBtn").onclick=async()=>{
+  if(!hasAdminPanelAccess())return;
+  if(isMaintenanceActive){await set(ref(db,"siteSettings"),{maintenanceMode:false,maintenanceEndTime:0});$("devStatusMsg").textContent="تم تشغيل التطبيق للجميع.";toast("تم إنهاء الصيانة");}
+  else{const mins=Number($("maintMinutesInput").value||0);const endTime=mins>0?(Date.now()+mins*60000):0;await set(ref(db,"siteSettings"),{maintenanceMode:true,maintenanceEndTime:endTime});$("devStatusMsg").textContent=mins>0?`تم تفعيل الصيانة لمدة ${mins} دقيقة.`:"تم تفعيل الصيانة.";toast("تم تفعيل وضع الصيانة");}
+};
+$("devDeleteUserBtn").onclick=async()=>{if(!hasAdminPanelAccess())return;const f=await findUidByInputUsername($("devTargetUsername").value);if(!f){$("devStatusMsg").textContent="غير موجود.";return;}await remove(ref(db,`usernames/${f.key}`)).catch(()=>{});await remove(ref(db,`verifiedUsers/${f.uid}`)).catch(()=>{});await remove(ref(db,`presence/${f.uid}`)).catch(()=>{});await remove(ref(db,`users/${f.uid}`)).catch(()=>{});delete usersCache[f.uid];$("devStatusMsg").textContent=`تم حذف @${f.username}`;toast("تم الحذف");};
+
+// Typing & Recording Activity
+function updateTypingActivity(state){if(!activeChatId||!me||lastActivityState===state)return;lastActivityState=state;const r=ref(db,`chats/${activeChatId}/typing/${me.uid}`);if(state){set(r,{state,updatedAt:Date.now()}).catch(()=>{});onDisconnect(r).remove().catch(()=>{});}else remove(r).catch(()=>{});}
+$("messageInput").addEventListener("input",()=>{autoResizeComposer();if(!activeChatId||!me)return;if($("messageInput").value.trim().length>0){updateTypingActivity("typing");clearTimeout(typingTimeout);typingTimeout=setTimeout(()=>updateTypingActivity(""),2200);}else updateTypingActivity("");});
+
+// Selection Mode Helpers
+function syncSelectionBar(){
+  const cnt=selectedMsgIds.size;
+  if(cnt>0){show("selectionActionBar");$("selectedCountLabel").textContent=String(cnt);$("selEditBtn").classList.toggle("hidden",!(cnt===1&&messagesCache[[...selectedMsgIds][0]]?.sender===me?.uid&&messagesCache[[...selectedMsgIds][0]]?.type==="text"));}
+  else{hide("selectionActionBar");hide("selMoreMenu");}
+}
+function toggleMessageSelection(msgId){
+  if(selectedMsgIds.has(msgId))selectedMsgIds.delete(msgId);else selectedMsgIds.add(msgId);
+  const el=$("messages")?.querySelector(`[data-msg-id="${CSS.escape(msgId)}"]`);
+  if(el)el.classList.toggle("selected-msg",selectedMsgIds.has(msgId));
+  syncSelectionBar();
+}
+$("cancelSelectionBtn").onclick=()=>{selectedMsgIds.clear();$("messages")?.querySelectorAll(".selected-msg").forEach(e=>e.classList.remove("selected-msg"));syncSelectionBar();};
+
+$("selReplyBtn").onclick=()=>{
+  const id=[...selectedMsgIds][0];if(!id||!messagesCache[id])return;
+  const m=messagesCache[id];
+  replyingToMsg={id,sender:m.sender,text:m.type==="audio"?"مقطع صوتي":m.type==="file"?(m.fileName||"مرفق"):(m.text||"رسالة")};
+  syncReplyPreviewBar();$("cancelSelectionBtn").click();$("messageInput").focus();
+};
+function syncReplyPreviewBar(){
+  if(!replyingToMsg){hide("replyPreviewBar");return;}
+  const sp=usersCache[replyingToMsg.sender];
+  $("replyPreviewSender").textContent=replyingToMsg.sender===me?.uid?"أنت":getContactDisplayName(replyingToMsg.sender,sp);
+  $("replyPreviewText").textContent=replyingToMsg.text;
+  show("replyPreviewBar");
+}
+$("cancelReplyBtn").onclick=()=>{replyingToMsg=null;syncReplyPreviewBar();};
+
+$("selStarBtn").onclick=async()=>{
+  if(!activeChatId||!me||!selectedMsgIds.size)return;
+  const upd={};for(const id of selectedMsgIds)upd[`${id}/starred/${me.uid}`]=true;
+  await update(ref(db,`chats/${activeChatId}/messages`),upd).catch(()=>{});
+  toast("تمت الإضافة للمفضلة.");$("cancelSelectionBtn").click();
+};
+$("selDeleteBtn").onclick=()=>{
+  if(!selectedMsgIds.size)return;
+  const anyOther=[...selectedMsgIds].some(id=>messagesCache[id]?.sender!==me?.uid);
+  $("deleteForEveryoneBtn").classList.toggle("hidden",anyOther);
+  show("deleteMessageModal");
+};
+$("deleteForMeBtn").onclick=async()=>{
+  if(!activeChatId||!selectedMsgIds.size)return;
+  const upd={};for(const id of selectedMsgIds)upd[`${id}/deletedFor/${me.uid}`]=true;
+  await update(ref(db,`chats/${activeChatId}/messages`),upd).catch(()=>{});
+  hide("deleteMessageModal");$("cancelSelectionBtn").click();
+};
+$("deleteForEveryoneBtn").onclick=async()=>{
+  if(!activeChatId||!selectedMsgIds.size)return;
+  const upd={};for(const id of selectedMsgIds){if(messagesCache[id]?.sender===me.uid){upd[`${id}/deletedForEveryone`]=true;upd[`${id}/text`]="";upd[`${id}/url`]="";}}
+  await update(ref(db,`chats/${activeChatId}/messages`),upd).catch(()=>{});
+  hide("deleteMessageModal");$("cancelSelectionBtn").click();
+};
+
+$("selForwardBtn").onclick=()=>{
+  if(!selectedMsgIds.size)return;
+  const box=$("forwardTargetsList");box.innerHTML="";
+  for(const[gid]of Object.entries(groupsCache||{})){const g=groupsDataCache[gid];if(!g)continue;const row=document.createElement("div");row.className="forward-user-row";row.innerHTML=`<b>${esc(g.name||"مجموعة")}</b><button type="button" class="secondary-btn modern-btn">إرسال</button>`;row.querySelector("button").onclick=()=>forwardSelectedToChat(groupChatId(gid));box.appendChild(row);}
+  for(const[uid,v]of Object.entries(friendsCache||{})){if(v?.status!=="accepted")continue;const p=usersCache[uid];if(!p)continue;const row=document.createElement("div");row.className="forward-user-row";row.innerHTML=`<b>${esc(getContactDisplayName(uid,p))}</b><button type="button" class="secondary-btn modern-btn">إرسال</button>`;row.querySelector("button").onclick=()=>forwardSelectedToChat(directChatId(me.uid,uid));box.appendChild(row);}
+  show("forwardModal");
+};
+async function forwardSelectedToChat(targetCid){
+  for(const id of selectedMsgIds){
+    const m=messagesCache[id];if(!m||m.deletedForEveryone)continue;
+    await push(ref(db,`chats/${targetCid}/messages`),{sender:me.uid,type:m.type||"text",text:m.text||"",url:m.url||"",localMediaId:m.localMediaId||"",fileName:m.fileName||"",contentType:m.contentType||"",forwarded:true,read:false,createdAt:Date.now()});
+  }
+  hide("forwardModal");toast("تمت إعادة التوجيه.");$("cancelSelectionBtn").click();
+}
+
+$("selMoreBtn").onclick=e=>{e.stopPropagation();const m=$("selMoreMenu");m.classList.toggle("hidden");};
+$("selCopyBtn").onclick=()=>{
+  const texts=[...selectedMsgIds].map(id=>messagesCache[id]?.text||"").filter(Boolean).join("\n");
+  if(texts&&navigator.clipboard)navigator.clipboard.writeText(texts).catch(()=>{});
+  toast("تم النسخ.");hide("selMoreMenu");$("cancelSelectionBtn").click();
+};
+$("selPinBtn").onclick=()=>{hide("selMoreMenu");show("pinDurationModal");};
+document.querySelectorAll("[data-pin-days]").forEach(btn=>{
+  btn.addEventListener("click",async()=>{
+    const id=[...selectedMsgIds][0];if(!id||!activeChatId||!messagesCache[id])return;
+    const days=Number(btn.dataset.pinDays||0);
+    const expiresAt=days>0?Date.now()+days*86400000:0;
+    const m=messagesCache[id];
+    await set(ref(db,`chats/${activeChatId}/pinnedMessage`),{msgId:id,text:m.type==="audio"?"مقطع صوتي":m.type==="file"?(m.fileName||"مرفق"):(m.text||"رسالة"),sender:m.sender,expiresAt,pinnedAt:Date.now()});
+    hide("pinDurationModal");toast("تم تثبيت الرسالة.");$("cancelSelectionBtn").click();
+  });
+});
+$("selEditBtn").onclick=()=>{
+  const id=[...selectedMsgIds][0];if(!id||!messagesCache[id])return;
+  hide("selMoreMenu");$("editMessageInput").value=messagesCache[id].text||"";show("editMessageModal");
+};
+$("confirmEditMessageBtn").onclick=async()=>{
+  const id=[...selectedMsgIds][0];if(!id||!activeChatId)return;
+  const t=$("editMessageInput").value.trim();if(!t)return;
+  await update(ref(db,`chats/${activeChatId}/messages/${id}`),{text:t,edited:true,editedAt:Date.now()});
+  hide("editMessageModal");toast("تم التعديل.");$("cancelSelectionBtn").click();
+};
+$("selClearChatBtn").onclick=async()=>{
+  if(!activeChatId||!me)return;
+  const cutoff=Date.now();
+  await set(ref(db,`chats/${activeChatId}/clearedAt/${me.uid}`),cutoff);
+  clearChatCutoff=cutoff;
+  $("messages").innerHTML='<div class="empty-state">ابدأ المحادثة الآن</div>';
+  hide("selMoreMenu");toast("تم حذف المحادثة لديك فقط.");$("cancelSelectionBtn").click();
+};
+
+function syncPinnedBanner(){
+  const banner=$("pinnedMessageBanner");
+  if(!pinnedMsgData||(pinnedMsgData.expiresAt&&Date.now()>Number(pinnedMsgData.expiresAt))){banner?.classList.add("hidden");return;}
+  $("pinnedBannerText").textContent=pinnedMsgData.text||"رسالة مثبتة";
+  const lbl=pinnedMsgData.expiresAt?`مثبتة حتى ${new Date(pinnedMsgData.expiresAt).toLocaleDateString("ar-EG")}`:"رسالة مثبتة دائمًا";
+  $("pinnedBannerMeta").textContent=lbl;
+  banner?.classList.remove("hidden");
+}
+$("pinnedMessageBanner")?.addEventListener("click",()=>{
+  if(!pinnedMsgData?.msgId)return;
+  const el=$("messages")?.querySelector(`[data-msg-id="${CSS.escape(pinnedMsgData.msgId)}"]`);
+  if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("selected-msg");setTimeout(()=>el.classList.remove("selected-msg"),1200);}
+});
+$("unpinMessageBtn")?.addEventListener("click",async e=>{e.stopPropagation();if(!activeChatId)return;await remove(ref(db,`chats/${activeChatId}/pinnedMessage`)).catch(()=>{});});
+
+async function openDirectChat(uid,p){
+  cleanupChatListeners();selectedChat={kind:"user",uid,...p};activeChatId=directChatId(me.uid,uid);unreadCounts[activeChatId]=0;if(unreadMsgSets[activeChatId])unreadMsgSets[activeChatId].clear();lastActivityState="";
+  hide("groupAdminsBtn");syncGroupWritePermissionUI();show("videoCall");show("voiceCall");
+  await Promise.all([set(ref(db,`chats/${activeChatId}/members/${me.uid}`),true),set(ref(db,`chats/${activeChatId}/members/${uid}`),true)]).catch(()=>{});
+  $("chatName").textContent=getContactDisplayName(uid,p);$("chatHandle").textContent="@"+p.username;renderAvatarElement($("chatAvatar"),p,"ص");updateActiveChatPresenceBadge();syncVerifiedBadges();attachPeerBlockListener(uid);syncDirectBlockUI();
+  show("chatPanel");hide("welcomePanel");$("appView").classList.add("chat-open");await renderChatSidebarList();attachChatMessageListeners(p.displayName||p.username||"مستخدم");
+}
+async function openGroupChat(g){
+  cleanupChatListeners();selectedChat={kind:"group",...g};activeChatId=groupChatId(g.id);unreadCounts[activeChatId]=0;if(unreadMsgSets[activeChatId])unreadMsgSets[activeChatId].clear();lastActivityState="";
+  show("groupAdminsBtn");hide("videoCall");hide("voiceCall");$("chatName").textContent=g.name||"مجموعة";$("chatHandle").textContent="مجموعة دردشة";$("chatAvatar").className="avatar group-avatar";renderGroupAvatarElement($("chatAvatar"),g);updateActiveChatPresenceBadge();syncVerifiedBadges();
+  show("chatPanel");hide("welcomePanel");$("appView").classList.add("chat-open");syncGroupWritePermissionUI();await renderChatSidebarList();
+  groupDetailUnsub=onValue(ref(db,`groups/${g.id}`),s=>{if(!s.exists()||!s.val().members?.[me.uid]){delete groupsCache[g.id];delete groupsDataCache[g.id];if(activeChatId===groupChatId(g.id)){cleanupChatListeners();selectedChat=null;activeChatId=null;hide("chatPanel");show("welcomePanel");$("appView").classList.remove("chat-open");}renderChatSidebarList();return;}selectedChat={kind:"group",id:g.id,...s.val()};groupsDataCache[g.id]={id:g.id,...s.val()};$("chatName").textContent=selectedChat.name||"مجموعة";renderGroupAvatarElement($("chatAvatar"),selectedChat);syncGroupWritePermissionUI();});
+  attachChatMessageListeners(g.name||"مجموعة");
+}
+
+function attachChatMessageListeners(lbl){
+  const area=$("messages");area.innerHTML='<div class="empty-state">ابدأ المحادثة الآن</div>';
+  pinnedMsgUnsub=onValue(ref(db,`chats/${activeChatId}/pinnedMessage`),s=>{pinnedMsgData=s.exists()?s.val():null;syncPinnedBanner();});
+  clearChatCutoffUnsub=onValue(ref(db,`chats/${activeChatId}/clearedAt/${me.uid}`),s=>{clearChatCutoff=Number(s.val()||0);});
+  typingUnsub=onValue(ref(db,`chats/${activeChatId}/typing`),s=>{
+    const bubble=$("floatingActivityBubble");
+    if(!s.exists()){bubble.classList.add("hidden");return;}
+    const e=Object.entries(s.val()||{}).filter(([u,v])=>u!==me.uid&&v?.state&&(Date.now()-(v.updatedAt||0)<8000));
+    if(!e.length){bubble.classList.add("hidden");return;}
+    if(e[0][1].state==="recording")bubble.innerHTML='<svg viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>';
+    else bubble.innerHTML='<span class="typing-dots"><span></span><span></span><span></span></span>';
+    bubble.classList.remove("hidden");
+  });
+  const mr=query(ref(db,`chats/${activeChatId}/messages`),limitToLast(120));
+  chatListeners.push(
+    onChildAdded(mr,async s=>{const m=s.val();if(!m)return;messagesCache[s.key]=m;notifiedMsgIds.add(s.key);unreadCounts[activeChatId]=0;if(m.sender!==me.uid&&!m.read&&!document.hidden&&document.hasFocus())update(ref(db,`chats/${activeChatId}/messages/${s.key}`),{read:true,readAt:Date.now()}).catch(()=>{});else if(m.sender!==me.uid&&notificationsEnabled&&(document.hidden||!document.hasFocus())&&(m.createdAt||0)>=appBootedAt-15000){const sp=await getUserProfileCached(m.sender);triggerIncomingMessageAlert(sp||{displayName:lbl},m);}upsertMessageBubble(s.key,m);}),
+    onChildChanged(mr,s=>{if(s.val()){messagesCache[s.key]=s.val();upsertMessageBubble(s.key,s.val());}}),
+    onChildRemoved(mr,s=>{delete messagesCache[s.key];const el=area.querySelector(`[data-msg-id="${CSS.escape(s.key)}"]`);if(el)el.remove();})
+  );
+}
+window.addEventListener("focus",()=>{if(!activeChatId||!me)return;unreadCounts[activeChatId]=0;renderChatSidebarList();get(ref(db,`chats/${activeChatId}/messages`)).then(s=>{if(!s.exists())return;if(unreadMsgSets[activeChatId])unreadMsgSets[activeChatId].clear();s.forEach(c=>{const m=c.val();if(m&&m.sender!==me.uid&&!m.read)update(ref(db,`chats/${activeChatId}/messages/${c.key}`),{read:true,readAt:Date.now()}).catch(()=>{});});}).catch(()=>{});});
+
+function buildMessageBubbleContent(msgId,m){
+  const mine=m.sender===me.uid;
+  if(m.deletedFor?.[me.uid])return null;
+  if(clearChatCutoff&&(m.createdAt||0)<=clearChatCutoff)return null;
+  const div=document.createElement("div");
+  div.className="message"+(mine?" mine":"")+(selectedMsgIds.has(msgId)?" selected-msg":"");
+  div.dataset.msgId=msgId;
+  const so=usersCache[m.sender]||(selectedChat?.kind==="user"?selectedChat:null),sb=!mine?getUserBadgeInfo(m.sender,so):null,sn=getContactDisplayName(m.sender,so);
+  const sbh=!mine?`<div class="msg-sender-row"><span class="msg-sender-name">${esc(sn)}</span><span class="${sb?esc(sb.cls):"role-badge hidden"} msg-sender-role-badge" data-uid="${esc(m.sender)}"></span></div>`:"";
+  if(m.deletedForEveryone){div.classList.add("deleted-msg");div.innerHTML=`${sbh}<p class="deleted-text">تم حذف هذه الرسالة</p><time>${esc(new Date(m.createdAt||Date.now()).toLocaleTimeString("ar-EG",{hour:"2-digit",minute:"2-digit"}))}</time>`;return div;}
+  const fwdHtml=m.forwarded?`<div class="fwd-label">↪ محولة</div>`:"";
+  const replyHtml=m.replyTo?`<div class="reply-quote-box"><b>${esc(m.replyTo.sender===me.uid?"أنت":getContactDisplayName(m.replyTo.sender,usersCache[m.replyTo.sender]))}</b><span>${esc(m.replyTo.text||"")}</span></div>`:"";
+  let body="";
+  if(m.type==="audio")body=`<audio class="msg-audio" controls preload="metadata" src="${esc(m.url)}"></audio>`;
+  else if(m.type==="file"){const u=esc(isSafeMediaUrl(m.url)?m.url:"#");if(m.contentType?.startsWith("image/"))body=`<img src="${u}" alt="صورة">`;else if(m.contentType?.startsWith("video/"))body=`<video class="msg-video" controls preload="metadata" src="${u}"></video>`;else body=`<a href="${u}" target="_blank" rel="noopener">ملف: ${esc(m.fileName||"مرفق")}</a>`;}
+  else if(m.type==="call"){const isVid=m.callKind==="video";const ico=isVid?"📹":"📞";const lbl=m.callStatus==="missed"?(isVid?"مكالمة فيديو فائتة":"مكالمة صوتية فائتة"):m.callStatus==="rejected"?(isVid?"تم رفض مكالمة فيديو":"تم رفض مكالمة صوتية"):(isVid?"مكالمة فيديو":"مكالمة صوتية");body=`<p class="${m.callStatus==="missed"||m.callStatus==="rejected"?"deleted-text":""}">${ico} ${esc(lbl)}</p>`;}
+  else body=`<p>${esc(m.text)}${m.edited?' <span class="edited-tag">(معدّلة)</span>':""}</p>`;
+  const ts=new Date(m.createdAt||Date.now()).toLocaleTimeString("ar-EG",{hour:"2-digit",minute:"2-digit"}),rr=mine?(()=>{const online=(typeof navigator==="undefined"||navigator.onLine!==false)&&!m.pending;const cls=m.read?"seen":"sent";const txt=m.read?"✓✓":(online?"✓✓":"✓");return`<span class="read-receipt ${cls}">${txt}</span>`;})():"";
+  const starredHtml=m.starred?.[me.uid]?`<span class="pinned-tag-inline">★</span>`:"";
+  const ro=m.reactions&&typeof m.reactions==="object"?m.reactions:{};let rs=[];
+  for(const[em,um]of Object.entries(ro)){if(!um||typeof um!=="object")continue;const uids=Object.keys(um).filter(u=>Boolean(um[u]));if(uids.length)rs.push({em,cnt:uids.length,i:Boolean(me&&uids.includes(me.uid))});}
+  const rsh=rs.length?`<div class="msg-reactions-row">${rs.map(r=>`<button type="button" class="msg-react-pill ${r.i?"my-react":""}" data-react-emoji="${esc(r.em)}">${esc(r.em)} <span>${r.cnt}</span></button>`).join("")}</div>`:"";
+  div.innerHTML=`${sbh}${fwdHtml}${replyHtml}${body}${rsh}<div class="msg-meta">${starredHtml}<time>${ts}</time>${rr}</div>`;
+
+  // Hydrate media from local IndexedDB if available
+  if(m.localMediaId&&(m.type==="audio"||m.type==="file")){
+    getLocalMediaUrl(m.localMediaId).then(localUrl=>{
+      if(!localUrl)return;
+      const aud=div.querySelector("audio");if(aud)aud.src=localUrl;
+      const img=div.querySelector("img");if(img)img.src=localUrl;
+      const vid=div.querySelector("video");if(vid)vid.src=localUrl;
+    }).catch(()=>{});
+  }
+
+  // Double-tap & Long-press for WhatsApp reaction popup; single click toggles selection when in selection mode
+  let lastTap=0,lpTimer=null;
+  div.addEventListener("pointerdown",e=>{
+    if(e.target.closest(".msg-react-pill,audio,video"))return;
+    lpTimer=setTimeout(()=>{lpTimer=null;openWhatsAppReactionPopup(msgId,div);if(!selectedMsgIds.has(msgId))toggleMessageSelection(msgId);},520);
+  });
+  div.addEventListener("pointerup",e=>{
+    if(lpTimer){clearTimeout(lpTimer);lpTimer=null;}
+    if(e.target.closest(".msg-react-pill,audio,video"))return;
+    if(selectedMsgIds.size>0){toggleMessageSelection(msgId);return;}
+    const now=Date.now();
+    if(now-lastTap<320){openWhatsAppReactionPopup(msgId,div);lastTap=0;}
+    else lastTap=now;
+  });
+  div.addEventListener("pointercancel",()=>{if(lpTimer){clearTimeout(lpTimer);lpTimer=null;}});
+  div.querySelectorAll(".msg-react-pill").forEach(b=>b.addEventListener("click",ev=>{ev.stopPropagation();toggleMessageReaction(msgId,b.dataset.reactEmoji);}));
+  return div;
+}
+function upsertMessageBubble(msgId,m){const a=$("messages");if(!a)return;a.querySelector(".empty-state")?.remove();const ex=a.querySelector(`[data-msg-id="${CSS.escape(msgId)}"]`),fr=buildMessageBubbleContent(msgId,m);if(!fr){ex?.remove();return;}if(ex)ex.replaceWith(fr);else{a.appendChild(fr);a.scrollTop=a.scrollHeight;}}
+
+async function sendText(){
+  if(isBlockedInDirectChat()){toast(BLOCKED_MSG_TEXT);syncDirectBlockUI();return;}
+  if(!canSendInSelectedChat()){toast("الكتابة للمشرفين فقط.");return;}
+  const t=$("messageInput").value.trim();if(!t||!activeChatId)return;
+  $("messageInput").value="";autoResizeComposer();updateTypingActivity("");
+  const payload={sender:me.uid,text:t,type:"text",read:false,createdAt:Date.now()};
+  if(replyingToMsg){payload.replyTo=replyingToMsg;replyingToMsg=null;syncReplyPreviewBar();}
+  await push(ref(db,`chats/${activeChatId}/messages`),payload);
+}
+$("sendMessage").onclick=sendText;
+$("messageInput").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendText();}});
+
+const fmtSec=s=>`${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
+function pickSupportedAudioMime(){
+  if(typeof MediaRecorder==="undefined"||!MediaRecorder.isTypeSupported)return "";
+  for(const t of["audio/webm;codecs=opus","audio/webm","audio/mp4","audio/ogg;codecs=opus","audio/aac"]){if(MediaRecorder.isTypeSupported(t))return t;}
+  return "";
+}
+async function startVoiceRecording(){
+  if(isBlockedInDirectChat()){toast(BLOCKED_MSG_TEXT);syncDirectBlockUI();return;}
+  if(!activeChatId||!canSendInSelectedChat()||!isSecure()||!navigator.mediaDevices?.getUserMedia){toast("غير متاح.");return;}
+  try{
+    const st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});
+    audioChunks=[];
+    const mime=pickSupportedAudioMime();
+    mediaRecorder=mime?new MediaRecorder(st,{mimeType:mime}):new MediaRecorder(st);
+    mediaRecorder.ondataavailable=e=>{if(e.data&&e.data.size>0)audioChunks.push(e.data);};
+    mediaRecorder.onstop=async()=>{
+      st.getTracks().forEach(t=>t.stop());clearInterval(recInterval);updateTypingActivity("");
+      const ss=isRecordingVoice==="send";isRecordingVoice=false;
+      hide("voiceRecordingBar");show("composerPill");syncComposerSendMicButton();
+      if(!ss||!audioChunks.length)return;
+      const bl=new Blob(audioChunks,{type:mediaRecorder.mimeType||mime||"audio/webm"});
+      if(bl.size>MAX_VOICE_BYTES){toast("المقطع كبير جدًا.");return;}
+      const localId=`voice_${activeChatId}_${Date.now()}`;
+      const u=await uploadMediaToStorageFirst(`chatUploads/${activeChatId}/${me.uid}/${Date.now()}_v.webm`,bl,{localMediaId:localId});
+      await push(ref(db,`chats/${activeChatId}/messages`),{sender:me.uid,type:"audio",url:u,localMediaId:localId,fileName:"voice.webm",contentType:bl.type||"audio/webm",read:false,createdAt:Date.now()});
+    };
+    isRecordingVoice=true;recSeconds=0;$("recTimer").textContent="00:00";
+    hide("composerPill");hide("voiceRecordBtn");hide("sendMessage");show("voiceRecordingBar");
+    updateTypingActivity("recording");
+    mediaRecorder.start(250);
+    recInterval=setInterval(()=>{recSeconds++;$("recTimer").textContent=fmtSec(recSeconds);},1000);
+  }catch{toast("تعذر الوصول للميكروفون.");}
+}
+function showComposerPill(){$("composerPill")?.classList.remove("hidden");}
+function hideComposerPill(){$("composerPill")?.classList.add("hidden");}
+// Wrap composer pill ID safely
+document.querySelector(".composer-pill")?.setAttribute("id","composerPill");
+$("voiceRecordBtn").onclick=startVoiceRecording;
+$("cancelVoiceBtn").onclick=()=>{if(mediaRecorder?.state!=="inactive"){isRecordingVoice="cancel";mediaRecorder.stop();}};
+$("sendVoiceBtn").onclick=()=>{if(mediaRecorder?.state!=="inactive"){isRecordingVoice="send";mediaRecorder.stop();}};
+
+async function handleSelectedMediaFile(f){
+  if(!f||!activeChatId||f.size>MAX_CHAT_FILE_BYTES)return;
+  if(isBlockedInDirectChat()){toast(BLOCKED_MSG_TEXT);syncDirectBlockUI();return;}
+  if(!canSendInSelectedChat())return;
+  try{
+    toast("جاري حفظ وإرسال الملف...");
+    const localId=`media_${activeChatId}_${Date.now()}_${f.name.replace(/[^\w.\-]/g,"_")}`;
+    const u=await uploadMediaToStorageFirst(`chatUploads/${activeChatId}/${me.uid}/${Date.now()}_${f.name.replace(/[^\w.\-]/g,"_")}`,f,{localMediaId:localId});
+    await push(ref(db,`chats/${activeChatId}/messages`),{sender:me.uid,type:"file",url:u,localMediaId:localId,fileName:f.name,contentType:f.type||"application/octet-stream",read:false,createdAt:Date.now()});
+    toast("تم الإرسال.");
+  }catch(er){toast(er.message);}
+}
+$("fileInput").addEventListener("change",async e=>{await handleSelectedMediaFile(e.target.files?.[0]);e.target.value="";});
+$("cameraInput").addEventListener("change",async e=>{await handleSelectedMediaFile(e.target.files?.[0]);e.target.value="";});
+(()=>{
+  let waCamStream=null,waCamFacing="environment",waCamTorch=false,waCamMode="photo",waCamRecorder=null,waCamChunks=[],waCamRecording=false;
+  let waCamRotation=0,waCamFilter="none",waCamDraftItems=[],waGalleryPickedUrls=[];
+  const waCamModal=$("waCameraModal"),waCamVideo=$("waCamVideo"),waCamPreviewImg=$("waCamPreviewImg"),waCamPreviewVideo=$("waCamPreviewVideo");
+  if(!waCamModal)return;
+  function stopWaCamStream(){
+    if(waCamStream){waCamStream.getTracks().forEach(t=>t.stop());waCamStream=null;}
+    if(waCamRecorder&&waCamRecorder.state!=="inactive"){try{waCamRecorder.stop();}catch{}}
+    waCamRecording=false;$("waCamShutterBtn")?.classList.remove("recording");
+  }
+  async function startWaCamStream(){
+    stopWaCamStream();
+    if(!navigator.mediaDevices?.getUserMedia)return;
+    try{
+      waCamStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:waCamFacing},audio:waCamMode==="video"});
+      waCamVideo.srcObject=waCamStream;waCamVideo.style.transform=waCamFacing==="user"?"scaleX(-1)":"none";
+      await waCamVideo.play().catch(()=>{});
+    }catch{toast("تعذر فتح الكاميرا، يمكنك الاختيار من المعرض.");}
+  }
+  function renderWaGalleryStrip(){
+    const strip=$("waCamGalleryStrip");if(!strip)return;strip.innerHTML="";
+    waGalleryPickedUrls.forEach(item=>{
+      const div=document.createElement("div");
+      div.className="wa-cam-thumb"+(waCamDraftItems.some(d=>d.url===item.url)?" selected":"");
+      div.innerHTML=item.type.startsWith("video/")?`<video src="${esc(item.url)}" muted></video>`:`<img src="${esc(item.url)}" alt="">`;
+      div.onclick=()=>{waCamDraftItems=[{...item,caption:""}];openWaEditorForCurrent();};
+      strip.appendChild(div);
+    });
+  }
+  function openWaEditorForCurrent(){
+    const cur=waCamDraftItems[0];if(!cur)return;
+    hide("waCamCapturePanel");show("waCamEditPanel");hide("waCamVideo");
+    waCamRotation=0;waCamFilter="none";$("waCaptionInput").value="";
+    if(cur.type.startsWith("video/")){hide("waCamPreviewImg");show("waCamPreviewVideo");waCamPreviewVideo.src=cur.url;}
+    else{hide("waCamPreviewVideo");show("waCamPreviewImg");waCamPreviewImg.src=cur.url;waCamPreviewImg.style.filter="none";waCamPreviewImg.style.transform="none";}
+    $("waCamModeBadge").textContent="معاينة وتعديل قبل الإرسال";
+  }
+  function openWhatsAppCameraModal(){
+    if(!activeChatId)return toast("افتح محادثة أولًا.");
+    if(isBlockedInDirectChat())return toast(BLOCKED_MSG_TEXT);
+    if(!canSendInSelectedChat())return toast("الكتابة للمشرفين فقط.");
+    waCamDraftItems=[];hide("waCamEditPanel");show("waCamCapturePanel");hide("waCamPreviewImg");hide("waCamPreviewVideo");show("waCamVideo");
+    waCamModal.classList.remove("hidden");renderWaGalleryStrip();startWaCamStream();
+  }
+  function closeWhatsAppCameraModal(){stopWaCamStream();waCamModal.classList.add("hidden");}
+  const composerCamLabel=$("cameraInput")?.closest("label");
+  if(composerCamLabel)composerCamLabel.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();openWhatsAppCameraModal();});
+  $("waCamCloseBtn")?.addEventListener("click",closeWhatsAppCameraModal);
+  $("waCamSwitchBtn")?.addEventListener("click",()=>{waCamFacing=waCamFacing==="environment"?"user":"environment";startWaCamStream();});
+  $("waCamFlashBtn")?.addEventListener("click",async()=>{
+    waCamTorch=!waCamTorch;const tr=waCamStream?.getVideoTracks?.()[0];
+    if(tr?.applyConstraints){try{await tr.applyConstraints({advanced:[{torch:waCamTorch}]});}catch{}}
+    toast(waCamTorch?"تم تفعيل الفلاش":"تم إيقاف الفلاش");
+  });
+  $("waTabPhoto")?.addEventListener("click",()=>{waCamMode="photo";$("waTabPhoto").classList.add("active");$("waTabVideo").classList.remove("active");startWaCamStream();});
+  $("waTabVideo")?.addEventListener("click",()=>{waCamMode="video";$("waTabVideo").classList.add("active");$("waTabPhoto").classList.remove("active");startWaCamStream();});
+  $("waCamShutterBtn")?.addEventListener("click",()=>{
+    if(waCamMode==="photo"){
+      if(!waCamVideo.videoWidth)return $("waCamGalleryInput")?.click();
+      const c=document.createElement("canvas");c.width=waCamVideo.videoWidth;c.height=waCamVideo.videoHeight;
+      const ctx=c.getContext("2d");if(waCamFacing==="user"){ctx.translate(c.width,0);ctx.scale(-1,1);}
+      ctx.drawImage(waCamVideo,0,0);
+      c.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob);const item={blob,url,type:"image/jpeg",name:`photo_${Date.now()}.jpg`};waGalleryPickedUrls.unshift(item);waCamDraftItems=[item];stopWaCamStream();openWaEditorForCurrent();},"image/jpeg",0.88);
+    }else if(!waCamRecording&&waCamStream){
+      waCamChunks=[];waCamRecorder=new MediaRecorder(waCamStream);
+      waCamRecorder.ondataavailable=e=>{if(e.data?.size)waCamChunks.push(e.data);};
+      waCamRecorder.onstop=()=>{const blob=new Blob(waCamChunks,{type:"video/webm"});const url=URL.createObjectURL(blob);waCamDraftItems=[{blob,url,type:"video/webm",name:`video_${Date.now()}.webm`}];stopWaCamStream();openWaEditorForCurrent();};
+      waCamRecorder.start();waCamRecording=true;$("waCamShutterBtn").classList.add("recording");
+    }else if(waCamRecorder){waCamRecorder.stop();waCamRecording=false;}
+  });
+  $("waCamGalleryInput")?.addEventListener("change",e=>{
+    const files=Array.from(e.target.files||[]);if(!files.length)return;
+    const mapped=files.map(f=>({blob:f,url:URL.createObjectURL(f),type:f.type||"image/jpeg",name:f.name}));
+    waGalleryPickedUrls=[...mapped,...waGalleryPickedUrls].slice(0,24);waCamDraftItems=mapped;
+    stopWaCamStream();openWaEditorForCurrent();renderWaGalleryStrip();e.target.value="";
+  });
+  document.querySelectorAll("#waFilterRow .wa-filter-chip[data-filter]").forEach(btn=>{
+    btn.addEventListener("click",()=>{waCamFilter=btn.dataset.filter;waCamPreviewImg.style.filter=waCamFilter;});
+  });
+  $("waRotateBtn")?.addEventListener("click",()=>{waCamRotation=(waCamRotation+90)%360;waCamPreviewImg.style.transform=`rotate(${waCamRotation}deg)`;});
+  $("waRetakeBtn")?.addEventListener("click",()=>{hide("waCamEditPanel");show("waCamCapturePanel");hide("waCamPreviewImg");hide("waCamPreviewVideo");show("waCamVideo");startWaCamStream();});
+  $("waSendMediaBtn")?.addEventListener("click",async()=>{
+    if(!waCamDraftItems.length||!activeChatId)return;
+    const caption=$("waCaptionInput").value.trim(),items=[...waCamDraftItems];
+    closeWhatsAppCameraModal();toast("جاري الإرسال...");
+    for(const item of items){
+      try{
+        const localId=`media_${activeChatId}_${Date.now()}_${(item.name||"file").replace(/[^\w.\-]/g,"_")}`;
+        const u=await uploadMediaToStorageFirst(`chatUploads/${activeChatId}/${me.uid}/${Date.now()}_${(item.name||"file").replace(/[^\w.\-]/g,"_")}`,item.blob,{localMediaId:localId});
+        await push(ref(db,`chats/${activeChatId}/messages`),{sender:me.uid,type:"file",url:u,localMediaId:localId,fileName:item.name||"media.jpg",contentType:item.type||"image/jpeg",text:caption,read:false,createdAt:Date.now()});
+      }catch(err){toast(err.message||"تعذر إرسال أحد الملفات.");}
+    }
+    toast("تم الإرسال.");
+  });
+})();
+
+
+// WebRTC with STUN + TURN servers
+const RTC_ICE_SERVERS=[
+  {urls:"stun:stun.l.google.com:19302"},
+  {urls:"stun:stun1.l.google.com:19302"},
+  {urls:"turn:openrelay.metered.ca:80",username:"openrelayproject",credential:"openrelayproject"},
+  {urls:"turn:openrelay.metered.ca:443",username:"openrelayproject",credential:"openrelayproject"},
+  {urls:"turns:openrelay.metered.ca:443",username:"openrelayproject",credential:"openrelayproject"}
+];
+
+async function logCallRecordInChat(peerUid,kind,callStatus,senderUid=me?.uid){if(!peerUid||!senderUid)return;const cid=directChatId(me.uid,peerUid);try{await Promise.all([set(ref(db,`chats/${cid}/members/${me.uid}`),true),set(ref(db,`chats/${cid}/members/${peerUid}`),true)]).catch(()=>{});await push(ref(db,`chats/${cid}/messages`),{sender:senderUid,type:"call",callKind:kind==="video"?"video":"audio",callStatus,read:false,createdAt:Date.now()});}catch{}}
+function clearActiveCallPeerListeners(){activeCallListeners.forEach(fn=>{try{fn();}catch{}});activeCallListeners=[];}
+async function startCall(kind){
+  if(!selectedChat||selectedChat.kind!=="user"||!isSecure()){toast("اختر صديقًا للمكالمة.");return;}
+  if(isBlockedInDirectChat()){toast(BLOCKED_MSG_TEXT);return;}
+  const peerUid=selectedChat.uid;let stream=null;
+  try{stream=await navigator.mediaDevices.getUserMedia({audio:true,video:kind==="video"});}
+  catch{if(kind==="video"){try{stream=await navigator.mediaDevices.getUserMedia({audio:true,video:false});kind="audio";}catch{toast("تعذر الوصول للميكروفون أو الكاميرا.");return;}}else{toast("تعذر الوصول للميكروفون.");return;}}
+  localStream=stream;const cp=`calls/${peerUid}/${me.uid}`;currentCall={kind,peer:peerUid,role:"caller",callPath:cp,earlyCandidates:[],wasConnected:false,callLogged:false};
+  pc=createPeer();localStream.getTracks().forEach(t=>pc.addTrack(t,localStream));
+  $("localVideo").srcObject=localStream;$("localVideo").style.display=$("remoteVideo").style.display=kind==="video"?"block":"none";$("callAudioAvatar").style.display=kind==="audio"?"flex":"none";
+  if($("callPeerPhoto"))$("callPeerPhoto").src=selectedChat.photoURL||"logo.jpg";if($("callPeerNameLabel"))$("callPeerNameLabel").textContent=selectedChat.displayName||selectedChat.username;
+  show("activeCall");$("callStatus").textContent="جاري الرنين...";
+  await remove(ref(db,cp)).catch(()=>{});
+  const o=await pc.createOffer();await pc.setLocalDescription(o);
+  await set(ref(db,cp),{signalId:`${Date.now()}_${Math.random().toString(36).slice(2,8)}`,from:me.uid,to:peerUid,kind,status:"ringing",offer:{type:o.type,sdp:o.sdp},createdAt:Date.now()});
+  listenCallAnswer(cp);
+}
+function createPeer(){
+  const p=new RTCPeerConnection({iceServers:RTC_ICE_SERVERS,iceCandidatePoolSize:4});
+  p.onicecandidate=e=>{if(e.candidate&&currentCall?.callPath)push(ref(db,`${currentCall.callPath}/${currentCall.role==="caller"?"callerCandidates":"calleeCandidates"}`),e.candidate.toJSON()).catch(()=>{});};
+  p.onconnectionstatechange=()=>{if(p.connectionState==="connected"&&currentCall){currentCall.wasConnected=true;$("callStatus").textContent="متصل الآن";}};
+  p.ontrack=e=>{const s=e.streams?.[0];if(!s)return;if(currentCall)currentCall.wasConnected=true;if(currentCall?.kind==="video"){$("remoteVideo").srcObject=s;$("remoteVideo").play?.().catch(()=>{});}else{$("remoteAudio").srcObject=s;$("remoteAudio").play?.().catch(()=>{});}$("callStatus").textContent="متصل الآن";};
+  return p;
+}
+async function flushEarlyIceCandidates(){if(!pc?.remoteDescription||!currentCall?.earlyCandidates?.length)return;for(const c of currentCall.earlyCandidates.splice(0))await pc.addIceCandidate(new RTCIceCandidate(c)).catch(()=>{});}
+function listenCallAnswer(path){clearActiveCallPeerListeners();activeCallListeners.push(onValue(ref(db,path),async s=>{if(!currentCall)return;const d=s.val();if(!d)return;if(d.status==="accepted"&&!currentCall.wasConnected){$("callStatus").textContent="جاري توصيل المكالمة...";if(currentCall.role==="caller")currentCall.wasConnected=true;}if(d.answer&&pc&&!pc.currentRemoteDescription){await pc.setRemoteDescription(new RTCSessionDescription(d.answer));await flushEarlyIceCandidates();}if(d.status==="rejected"||d.status==="ended"){if(currentCall.role==="caller"&&!currentCall.callLogged){currentCall.callLogged=true;await logCallRecordInChat(currentCall.peer,currentCall.kind,d.status==="rejected"?"rejected":(currentCall.wasConnected?"ended":"missed"),me.uid);}toast(d.status==="rejected"?"تم رفض المكالمة.":"تم إنهاء المكالمة.");endCall(false);}}),onChildAdded(ref(db,path+"/callerCandidates"),s=>{if(s.exists()&&pc&&currentCall){if(pc.remoteDescription)pc.addIceCandidate(new RTCIceCandidate(s.val())).catch(()=>{});else(currentCall.earlyCandidates||=[]).push(s.val());}}),onChildAdded(ref(db,path+"/calleeCandidates"),s=>{if(s.exists()&&pc&&currentCall){if(pc.remoteDescription)pc.addIceCandidate(new RTCIceCandidate(s.val())).catch(()=>{});else(currentCall.earlyCandidates||=[]).push(s.val());}}));}
+function listenIncomingCalls(){if(incomingCallUnsub)try{incomingCallUnsub();}catch{}const r=ref(db,`calls/${me.uid}`);incomingCallUnsub=onValue(r,async snap=>{if(!snap.exists()){if(pendingCall){pendingCall=null;hide("incomingCallModal");}return;}const all=snap.val()||{};let foundRinging=null;for(const[callerKey,d]of Object.entries(all)){if(!d||d.status!=="ringing"||!d.offer)continue;if(d.createdAt&&(Date.now()-Number(d.createdAt)>120000))continue;foundRinging={...d,key:callerKey,path:`calls/${me.uid}/${callerKey}`};break;}if(!foundRinging){if(pendingCall){pendingCall=null;hide("incomingCallModal");}return;}const sk=foundRinging.signalId||`${foundRinging.key}_${foundRinging.createdAt||""}`;if(pendingCall?.signalId===sk)return;pendingCall={...foundRinging,signalId:sk};const sp=await getUserProfileCached(foundRinging.from,true)||{username:"مستخدم"};$("incomingCallTitle").textContent=foundRinging.kind==="video"?"مكالمة فيديو واردة":"مكالمة صوتية واردة";$("incomingCallFrom").textContent=`${sp.displayName||sp.username} (@${sp.username})`;playNotifyBeep();show("incomingCallModal");});}
+$("acceptCall").onclick=async()=>{if(!pendingCall)return;const d=pendingCall;let st=null;try{st=await navigator.mediaDevices.getUserMedia({audio:true,video:d.kind==="video"});}catch{try{st=await navigator.mediaDevices.getUserMedia({audio:true,video:false});d.kind="audio";}catch{toast("تعذر الوصول للميكروفون.");return;}}localStream=st;currentCall={kind:d.kind,peer:d.from,role:"callee",callPath:d.path,earlyCandidates:[],wasConnected:true,callLogged:false};pc=createPeer();localStream.getTracks().forEach(t=>pc.addTrack(t,localStream));await pc.setRemoteDescription(new RTCSessionDescription(d.offer));await flushEarlyIceCandidates();const ans=await pc.createAnswer();await pc.setLocalDescription(ans);await update(ref(db,d.path),{answer:{type:ans.type,sdp:ans.sdp},status:"accepted"});$("localVideo").srcObject=localStream;$("localVideo").style.display=$("remoteVideo").style.display=d.kind==="video"?"block":"none";$("callAudioAvatar").style.display=d.kind==="audio"?"flex":"none";hide("incomingCallModal");show("activeCall");listenCallAnswer(d.path);pendingCall=null;};
+$("rejectCall").onclick=async()=>{if(pendingCall){const d=pendingCall;await update(ref(db,d.path),{status:"rejected"}).catch(()=>{});await logCallRecordInChat(d.from,d.kind,"rejected",d.from);pendingCall=null;}hide("incomingCallModal");};
+async function endCall(u=true){const cc=currentCall;const p=cc?.callPath;if(cc&&!cc.callLogged){cc.callLogged=true;const st=cc.wasConnected?"ended":"missed";await logCallRecordInChat(cc.peer,cc.kind,st,me.uid);}if(u&&p){await update(ref(db,p),{status:"ended"}).catch(()=>{});setTimeout(()=>remove(ref(db,p)).catch(()=>{}),1500);}clearActiveCallPeerListeners();try{pc?.close();localStream?.getTracks().forEach(t=>t.stop());}catch{}pc=localStream=currentCall=pendingCall=null;$("localVideo").srcObject=$("remoteVideo").srcObject=$("remoteAudio").srcObject=null;hide("activeCall");hide("incomingCallModal");}
+$("endCall").onclick=()=>endCall(true);$("voiceCall").onclick=()=>startCall("audio");$("videoCall").onclick=()=>startCall("video");
+
+function syncNotifyButtonUI(){$("notifyBtn")?.classList.toggle("notify-active",notificationsEnabled);if($("settingsToggleNotifyBtn"))$("settingsToggleNotifyBtn").textContent=notificationsEnabled?"الإشعارات: مفعّلة":"الإشعارات: متوقفة";}
+function triggerIncomingMessageAlert(sp,m){playNotifyBeep();const b=m.type==="audio"?"أرسل مقطعًا صوتيًا":m.type==="file"?`أرسل ملفًا: ${m.fileName||"مرفق"}`:(m.text||"رسالة جديدة");toast(`${sp?.displayName||sp?.username||"رسالة"}: ${b}`);if("Notification"in window&&Notification.permission==="granted"&&(document.hidden||!document.hasFocus()))try{new Notification(`whatt chatt • ${sp?.displayName||""}`,{body:b});}catch{}}
+async function toggleNotificationsState(){notificationsEnabled=!notificationsEnabled;localStorage.setItem("whatt_chatt_notify",String(notificationsEnabled));syncNotifyButtonUI();if(notificationsEnabled&&"Notification"in window&&Notification.permission==="default"&&isSecure())await Notification.requestPermission().catch(()=>{});toast(notificationsEnabled?"تم تفعيل الإشعارات.":"تم إيقاف الإشعارات.");}
+$("notifyBtn").onclick=toggleNotificationsState;$("settingsToggleNotifyBtn")?.addEventListener("click",toggleNotificationsState);
+window.addEventListener("beforeunload",()=>{if(activeChatId&&me)remove(ref(db,`chats/${activeChatId}/typing/${me.uid}`)).catch(()=>{});if(me)set(ref(db,`presence/${me.uid}`),{online:false,lastSeen:Date.now()}).catch(()=>{});});
+$("backToList").onclick=()=>{updateTypingActivity("");$("appView").classList.remove("chat-open");hide("chatPanel");show("welcomePanel");};
+$("maintLoginBtn")?.addEventListener("click",async()=>{try{await signInWithPopup(auth,provider);}catch{toast("تعذر تسجيل الدخول.");}});
+syncNotifyButtonUI();listenMaintenanceMode();
+
+(function initIntroSplash(){const s=document.getElementById("introSplashScreen"),v=document.getElementById("introBgVideo"),b=document.getElementById("skipIntroBtn");if(!s)return;let d=false;const f=()=>{if(d)return;d=true;s.classList.add("intro-fade-out");setTimeout(()=>s.remove(),600);};if(v){v.muted=true;v.play().catch(()=>{});}const t=setTimeout(f,5000);b?.addEventListener("click",()=>{clearTimeout(t);f();});})();
+
+if("serviceWorker" in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{});});}
+</script>
+</body>
+</html>
