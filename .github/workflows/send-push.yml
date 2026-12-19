@@ -30,7 +30,7 @@ jobs:
         id: auth
         uses: google-github-actions/auth@v2
         with:
-          workload_identity_provider: "projects/530256948322/locations/global/workloadIdentityPools/whatt-chatt/providers/github"
+          workload_identity_provider: "projects/530256948322/locations/global/workloadIdentityPools/whatt-chatt/providers/whatt-chatt"
           service_account: "firebase-adminsdk-fbsvc@what-chatt.iam.gserviceaccount.com"
 
       - name: Send FCM v1 message
