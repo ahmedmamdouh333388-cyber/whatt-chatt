@@ -1,0 +1,27 @@
+{
+  "name": "whatt chatt",
+  "short_name": "whatt chatt",
+  "description": "محادثات، مجموعات، مكالمات، وإشعارات لحظية.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06110e",
+  "theme_color": "#075e54",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
