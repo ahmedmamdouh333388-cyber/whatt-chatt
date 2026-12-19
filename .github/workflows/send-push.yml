@@ -1,4 +1,5 @@
 name: Send Push Notification
+
 on:
   workflow_dispatch:
     inputs:
@@ -16,9 +17,11 @@ on:
         required: false
         type: string
         default: "رسالة جديدة"
+
 permissions:
   id-token: write
   contents: read
+
 jobs:
   send-push:
     runs-on: ubuntu-latest
@@ -29,8 +32,17 @@ jobs:
         with:
           workload_identity_provider: "projects/530256948322/locations/global/workloadIdentityPools/whatt-chatt/providers/github"
           service_account: "firebase-adminsdk-fbsvc@what-chatt.iam.gserviceaccount.com"
+
       - name: Send FCM v1 message
         env:
           ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          FCM_TOKEN: ${{ inputs.token }}
+          NOTIF_TITLE: ${{ inputs.title }}
+          NOTIF_BODY: ${{ inputs.body }}
         run: |
-          curl -s -X POST -H "Authorization: Bearer ${ACCESS_TOKEN}" -H "Content-Type: application/json; UTF-8" -d "{\"message\":{\"token\":\"${{ inputs.token }}\",\"notification\":{\"title\":\"${{ inputs.title }}\",\"body\":\"${{ inputs.body }}\"}}}" "https://fcm.googleapis.com/v1/projects/what-chatt/messages:send"
+          PAYLOAD=$(printf '{"message":{"token":"%s","notification":{"title":"%s","body":"%s"}}}' "$FCM_TOKEN" "$NOTIF_TITLE" "$NOTIF_BODY")
+          curl -sS -X POST \
+            -H "Authorization: Bearer ${ACCESS_TOKEN}" \
+            -H "Content-Type: application/json; charset=UTF-8" \
+            -d "$PAYLOAD" \
+            "https://fcm.googleapis.com/v1/projects/ahmedmamdouh333388-org/messages:send"
