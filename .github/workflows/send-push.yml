@@ -1,1 +1,36 @@
-
+name: Send Push Notification
+on:
+  workflow_dispatch:
+    inputs:
+      token:
+        description: "Android FCM registration token"
+        required: true
+        type: string
+      title:
+        description: "Notification title"
+        required: false
+        type: string
+        default: "whatt chatt"
+      body:
+        description: "Notification body"
+        required: false
+        type: string
+        default: "رسالة جديدة"
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  send-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Authenticate to Google Cloud via OIDC
+        id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: "projects/530256948322/locations/global/workloadIdentityPools/whatt-chatt/providers/github"
+          service_account: "firebase-adminsdk-fbsvc@what-chatt.iam.gserviceaccount.com"
+      - name: Send FCM v1 message
+        env:
+          ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          curl -s -X POST -H "Authorization: Bearer ${ACCESS_TOKEN}" -H "Content-Type: application/json; UTF-8" -d "{\"message\":{\"token\":\"${{ inputs.token }}\",\"notification\":{\"title\":\"${{ inputs.title }}\",\"body\":\"${{ inputs.body }}\"}}}" "https://fcm.googleapis.com/v1/projects/what-chatt/messages:send"
